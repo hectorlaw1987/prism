@@ -1,0 +1,1484 @@
+{
+  "schema_version": 1,
+  "stage": "PRISM-3A.1",
+  "audit_date": "2026-12-23",
+  "timestamp_provenance": "擷取時間、CSS 視窗及 DPR 沿用原案證據索引的擷取紀錄。PNG 本身沒有可交叉驗證的時間戳；審查時重讀檔案、核對實際像素並計算雜湊。",
+  "counts": {
+    "files": 37,
+    "distinct_sha256": 36,
+    "viewport_files": 27,
+    "interaction_files": 10
+  },
+  "association_semantics": {
+    "direct_rule_ids": "全文直接引用該截圖證據 ID。",
+    "case_context_rule_ids": "全文引用同一案例的文字或另一張圖。此檔僅補充案例脈絡。"
+  },
+  "licensing_profiles": {
+    "OWID": {
+      "policy_url": "https://ourworldindata.org/faqs",
+      "notes": "OWID FAQ 訂有標示 CC BY 的原創圖表之重用與署名條件，第三方素材與資料依各自條款。單張圖的條款沒有涵蓋整頁瀏覽器截圖。"
+    },
+    "PUDDING": {
+      "notes": "本次沒有查得整頁截圖的再散布授權。文章、圖片、品牌及個案素材分別處理，公開 Svelte Starter 的 MIT 授權不延伸至截圖。",
+      "reference_url": "https://pudding.cool/resources/"
+    },
+    "HUMAN_TERRAIN": {
+      "notes": "此頁含 The Pudding 作品、Mapbox、OpenStreetMap 與人口資料來源。畫面元素涉及多方權利，須分別核對，不視即時地圖署名為整頁截圖授權。",
+      "reference_url": "https://pudding.cool/2018/10/city_3d/"
+    },
+    "IIB": {
+      "policy_url": "https://informationisbeautiful.net/licensing/",
+      "notes": "IIB 對指定圖像、使用情境及署名有條件，商用等用途可需許可。整頁截圖與其中的第三方內容尚未取得再散布確認。"
+    },
+    "IIB_VIZSWEET": {
+      "policy_url": "https://informationisbeautiful.net/licensing/",
+      "additional_policy_url": "https://vizsweet.com/terms-of-service",
+      "notes": "除 IIB 的圖像授權條件外，VizSweet 條款對該網站材料的複製、公開展示與轉移有額外限制。嵌入瀏覽與整頁截圖的再散布權利須分開審查。"
+    }
+  },
+  "recapture_instructions": "research/phase-3a/INDEPENDENT_AUDIT.md#recapture",
+  "evidence": [
+    {
+      "evidence_id": "DS01-C01-D",
+      "relative_file_path": "research/phase-3a/DS01-OWID/evidence/DS01-C01-desktop.png",
+      "sha256": "7de4afc669956854fb7228e6edcffe6c0a359ba558fff0d7fdbcf954da8deaa2",
+      "source_url": "https://ourworldindata.org/grapher/life-expectancy",
+      "capture_timestamp": "2026-12-23T15:05:53.520+08:00",
+      "viewport": {
+        "profile": "desktop",
+        "width_css_px": 1440,
+        "height_css_px": 900,
+        "device_pixel_ratio": 1
+      },
+      "case_id": "DS01-C01",
+      "evidence_index": "research/phase-3a/DS01-OWID/EVIDENCE_INDEX.md#ds01-c01-d",
+      "local_availability": "available",
+      "git_tracking_status": "ignored_untracked",
+      "git_ignore_rule": "research/phase-3a/*/evidence/*.png",
+      "scroll_offset_css_px": 0,
+      "associated_rule_ids": [
+        "DS-DAT-004",
+        "DS-ENC-002",
+        "DS-INT-002",
+        "DS-INT-006",
+        "DS-INT-007",
+        "DS-VIS-001"
+      ],
+      "direct_rule_ids": [
+        "DS-ENC-002",
+        "DS-INT-002",
+        "DS-VIS-001"
+      ],
+      "case_context_rule_ids": [
+        "DS-DAT-004",
+        "DS-INT-006",
+        "DS-INT-007"
+      ],
+      "license_profile": "OWID",
+      "redistribution": {
+        "cleared": false,
+        "handling": "local_review_only"
+      }
+    },
+    {
+      "evidence_id": "DS01-C01-T",
+      "relative_file_path": "research/phase-3a/DS01-OWID/evidence/DS01-C01-tablet.png",
+      "sha256": "3d5f6067562d4be4eaa3f543b3d35ca40e8edd6c4aab91d50ef4252c10a921ab",
+      "source_url": "https://ourworldindata.org/grapher/life-expectancy",
+      "capture_timestamp": "2026-12-23T15:05:53.619+08:00",
+      "viewport": {
+        "profile": "tablet",
+        "width_css_px": 1024,
+        "height_css_px": 768,
+        "device_pixel_ratio": 1
+      },
+      "case_id": "DS01-C01",
+      "evidence_index": "research/phase-3a/DS01-OWID/EVIDENCE_INDEX.md#ds01-c01-t",
+      "local_availability": "available",
+      "git_tracking_status": "ignored_untracked",
+      "git_ignore_rule": "research/phase-3a/*/evidence/*.png",
+      "scroll_offset_css_px": 0,
+      "associated_rule_ids": [
+        "DS-DAT-004",
+        "DS-ENC-002",
+        "DS-INT-002",
+        "DS-INT-006",
+        "DS-INT-007",
+        "DS-VIS-001"
+      ],
+      "direct_rule_ids": [],
+      "case_context_rule_ids": [
+        "DS-DAT-004",
+        "DS-ENC-002",
+        "DS-INT-002",
+        "DS-INT-006",
+        "DS-INT-007",
+        "DS-VIS-001"
+      ],
+      "license_profile": "OWID",
+      "redistribution": {
+        "cleared": false,
+        "handling": "local_review_only"
+      }
+    },
+    {
+      "evidence_id": "DS01-C01-M",
+      "relative_file_path": "research/phase-3a/DS01-OWID/evidence/DS01-C01-mobile.png",
+      "sha256": "652c65778a589ab91535a1e9e445941e1044ce63a1fddcdae2090789d41fec3d",
+      "source_url": "https://ourworldindata.org/grapher/life-expectancy",
+      "capture_timestamp": "2026-12-23T15:05:53.379+08:00",
+      "viewport": {
+        "profile": "mobile",
+        "width_css_px": 390,
+        "height_css_px": 844,
+        "device_pixel_ratio": 1
+      },
+      "case_id": "DS01-C01",
+      "evidence_index": "research/phase-3a/DS01-OWID/EVIDENCE_INDEX.md#ds01-c01-m",
+      "local_availability": "available",
+      "git_tracking_status": "ignored_untracked",
+      "git_ignore_rule": "research/phase-3a/*/evidence/*.png",
+      "scroll_offset_css_px": 0,
+      "associated_rule_ids": [
+        "DS-DAT-004",
+        "DS-ENC-002",
+        "DS-INT-002",
+        "DS-INT-006",
+        "DS-INT-007",
+        "DS-VIS-001"
+      ],
+      "direct_rule_ids": [],
+      "case_context_rule_ids": [
+        "DS-DAT-004",
+        "DS-ENC-002",
+        "DS-INT-002",
+        "DS-INT-006",
+        "DS-INT-007",
+        "DS-VIS-001"
+      ],
+      "license_profile": "OWID",
+      "redistribution": {
+        "cleared": false,
+        "handling": "local_review_only"
+      }
+    },
+    {
+      "evidence_id": "DS01-C01-BEFORE",
+      "relative_file_path": "research/phase-3a/DS01-OWID/evidence/DS01-C01-before.png",
+      "sha256": "a4e61f19bd7bed09eb59ff3da318088a1f65cac9cccc030e4b64a0ed49e4b291",
+      "source_url": "https://ourworldindata.org/grapher/life-expectancy",
+      "capture_timestamp": "2026-12-23T15:05:54.039+08:00",
+      "viewport": {
+        "profile": "desktop",
+        "width_css_px": 1440,
+        "height_css_px": 900,
+        "device_pixel_ratio": 1
+      },
+      "case_id": "DS01-C01",
+      "evidence_index": "research/phase-3a/DS01-OWID/EVIDENCE_INDEX.md#ds01-c01-before",
+      "local_availability": "available",
+      "git_tracking_status": "ignored_untracked",
+      "git_ignore_rule": "research/phase-3a/*/evidence/*.png",
+      "scroll_offset_css_px": null,
+      "associated_rule_ids": [
+        "DS-DAT-004",
+        "DS-ENC-002",
+        "DS-INT-002",
+        "DS-INT-006",
+        "DS-INT-007",
+        "DS-VIS-001"
+      ],
+      "direct_rule_ids": [
+        "DS-INT-006"
+      ],
+      "case_context_rule_ids": [
+        "DS-DAT-004",
+        "DS-ENC-002",
+        "DS-INT-002",
+        "DS-INT-007",
+        "DS-VIS-001"
+      ],
+      "license_profile": "OWID",
+      "redistribution": {
+        "cleared": false,
+        "handling": "local_review_only"
+      }
+    },
+    {
+      "evidence_id": "DS01-C01-DURING",
+      "relative_file_path": "research/phase-3a/DS01-OWID/evidence/DS01-C01-during.png",
+      "sha256": "4be177d6c009651f9be9c83d72b0ad5ef59001dbee86eed16f8f2a1b79c4509f",
+      "source_url": "https://ourworldindata.org/grapher/life-expectancy",
+      "capture_timestamp": "2026-12-23T15:05:54.112+08:00",
+      "viewport": {
+        "profile": "desktop",
+        "width_css_px": 1440,
+        "height_css_px": 900,
+        "device_pixel_ratio": 1
+      },
+      "case_id": "DS01-C01",
+      "evidence_index": "research/phase-3a/DS01-OWID/EVIDENCE_INDEX.md#ds01-c01-during",
+      "local_availability": "available",
+      "git_tracking_status": "ignored_untracked",
+      "git_ignore_rule": "research/phase-3a/*/evidence/*.png",
+      "scroll_offset_css_px": null,
+      "associated_rule_ids": [
+        "DS-DAT-004",
+        "DS-ENC-002",
+        "DS-INT-002",
+        "DS-INT-006",
+        "DS-INT-007",
+        "DS-VIS-001"
+      ],
+      "direct_rule_ids": [
+        "DS-INT-006"
+      ],
+      "case_context_rule_ids": [
+        "DS-DAT-004",
+        "DS-ENC-002",
+        "DS-INT-002",
+        "DS-INT-007",
+        "DS-VIS-001"
+      ],
+      "license_profile": "OWID",
+      "redistribution": {
+        "cleared": false,
+        "handling": "local_review_only"
+      }
+    },
+    {
+      "evidence_id": "DS01-C01-AFTER",
+      "relative_file_path": "research/phase-3a/DS01-OWID/evidence/DS01-C01-after.png",
+      "sha256": "4b4152156c3ef505d0642bfe2d41ee2bf323a8623212e94f88deb474cd2c3a3b",
+      "source_url": "https://ourworldindata.org/grapher/life-expectancy",
+      "capture_timestamp": "2026-12-23T15:05:54.589+08:00",
+      "viewport": {
+        "profile": "desktop",
+        "width_css_px": 1440,
+        "height_css_px": 900,
+        "device_pixel_ratio": 1
+      },
+      "case_id": "DS01-C01",
+      "evidence_index": "research/phase-3a/DS01-OWID/EVIDENCE_INDEX.md#ds01-c01-after",
+      "local_availability": "available",
+      "git_tracking_status": "ignored_untracked",
+      "git_ignore_rule": "research/phase-3a/*/evidence/*.png",
+      "scroll_offset_css_px": null,
+      "associated_rule_ids": [
+        "DS-DAT-004",
+        "DS-ENC-002",
+        "DS-INT-002",
+        "DS-INT-006",
+        "DS-INT-007",
+        "DS-VIS-001"
+      ],
+      "direct_rule_ids": [
+        "DS-DAT-004",
+        "DS-INT-006"
+      ],
+      "case_context_rule_ids": [
+        "DS-ENC-002",
+        "DS-INT-002",
+        "DS-INT-007",
+        "DS-VIS-001"
+      ],
+      "license_profile": "OWID",
+      "redistribution": {
+        "cleared": false,
+        "handling": "local_review_only"
+      }
+    },
+    {
+      "evidence_id": "DS01-C02-D",
+      "relative_file_path": "research/phase-3a/DS01-OWID/evidence/DS01-C02-desktop.png",
+      "sha256": "e462beb8a89a75e97502c3174b3b2b5f634f570ec81e3f3ab87324008b09ab60",
+      "source_url": "https://ourworldindata.org/grapher/co2-emissions-vs-gdp",
+      "capture_timestamp": "2026-12-23T15:05:58.776+08:00",
+      "viewport": {
+        "profile": "desktop",
+        "width_css_px": 1440,
+        "height_css_px": 900,
+        "device_pixel_ratio": 1
+      },
+      "case_id": "DS01-C02",
+      "evidence_index": "research/phase-3a/DS01-OWID/EVIDENCE_INDEX.md#ds01-c02-d",
+      "local_availability": "available",
+      "git_tracking_status": "ignored_untracked",
+      "git_ignore_rule": "research/phase-3a/*/evidence/*.png",
+      "scroll_offset_css_px": 64,
+      "associated_rule_ids": [
+        "DS-DAT-001",
+        "DS-DAT-006",
+        "DS-ENC-005",
+        "DS-INT-003",
+        "DS-NAR-003"
+      ],
+      "direct_rule_ids": [
+        "DS-DAT-006",
+        "DS-ENC-005",
+        "DS-INT-003"
+      ],
+      "case_context_rule_ids": [
+        "DS-DAT-001",
+        "DS-NAR-003"
+      ],
+      "license_profile": "OWID",
+      "redistribution": {
+        "cleared": false,
+        "handling": "local_review_only"
+      }
+    },
+    {
+      "evidence_id": "DS01-C02-T",
+      "relative_file_path": "research/phase-3a/DS01-OWID/evidence/DS01-C02-tablet.png",
+      "sha256": "808ecb2099b7846a285dccaa8ce6f49d83f63ee048c910554c6b42be4852566d",
+      "source_url": "https://ourworldindata.org/grapher/co2-emissions-vs-gdp",
+      "capture_timestamp": "2026-12-23T15:05:58.702+08:00",
+      "viewport": {
+        "profile": "tablet",
+        "width_css_px": 1024,
+        "height_css_px": 768,
+        "device_pixel_ratio": 1
+      },
+      "case_id": "DS01-C02",
+      "evidence_index": "research/phase-3a/DS01-OWID/EVIDENCE_INDEX.md#ds01-c02-t",
+      "local_availability": "available",
+      "git_tracking_status": "ignored_untracked",
+      "git_ignore_rule": "research/phase-3a/*/evidence/*.png",
+      "scroll_offset_css_px": 64,
+      "associated_rule_ids": [
+        "DS-DAT-001",
+        "DS-DAT-006",
+        "DS-ENC-005",
+        "DS-INT-003",
+        "DS-NAR-003"
+      ],
+      "direct_rule_ids": [],
+      "case_context_rule_ids": [
+        "DS-DAT-001",
+        "DS-DAT-006",
+        "DS-ENC-005",
+        "DS-INT-003",
+        "DS-NAR-003"
+      ],
+      "license_profile": "OWID",
+      "redistribution": {
+        "cleared": false,
+        "handling": "local_review_only"
+      }
+    },
+    {
+      "evidence_id": "DS01-C02-M",
+      "relative_file_path": "research/phase-3a/DS01-OWID/evidence/DS01-C02-mobile.png",
+      "sha256": "90c43c2a228c67f40edba215a0cb93e08174d9fa0978f49265c1796c5be9dcf9",
+      "source_url": "https://ourworldindata.org/grapher/co2-emissions-vs-gdp",
+      "capture_timestamp": "2026-12-23T15:05:58.841+08:00",
+      "viewport": {
+        "profile": "mobile",
+        "width_css_px": 390,
+        "height_css_px": 844,
+        "device_pixel_ratio": 1
+      },
+      "case_id": "DS01-C02",
+      "evidence_index": "research/phase-3a/DS01-OWID/EVIDENCE_INDEX.md#ds01-c02-m",
+      "local_availability": "available",
+      "git_tracking_status": "ignored_untracked",
+      "git_ignore_rule": "research/phase-3a/*/evidence/*.png",
+      "scroll_offset_css_px": 56,
+      "associated_rule_ids": [
+        "DS-DAT-001",
+        "DS-DAT-006",
+        "DS-ENC-005",
+        "DS-INT-003",
+        "DS-NAR-003"
+      ],
+      "direct_rule_ids": [],
+      "case_context_rule_ids": [
+        "DS-DAT-001",
+        "DS-DAT-006",
+        "DS-ENC-005",
+        "DS-INT-003",
+        "DS-NAR-003"
+      ],
+      "license_profile": "OWID",
+      "redistribution": {
+        "cleared": false,
+        "handling": "local_review_only"
+      }
+    },
+    {
+      "evidence_id": "DS01-C03-D",
+      "relative_file_path": "research/phase-3a/DS01-OWID/evidence/DS01-C03-desktop.png",
+      "sha256": "0dd828f84076797531248b1608f3fe1f99bc7b0d8c3e216992e302f7509b42b1",
+      "source_url": "https://ourworldindata.org/grapher/share-of-the-population-with-access-to-electricity",
+      "capture_timestamp": "2026-12-23T15:06:03.173+08:00",
+      "viewport": {
+        "profile": "desktop",
+        "width_css_px": 1440,
+        "height_css_px": 900,
+        "device_pixel_ratio": 1
+      },
+      "case_id": "DS01-C03",
+      "evidence_index": "research/phase-3a/DS01-OWID/EVIDENCE_INDEX.md#ds01-c03-d",
+      "local_availability": "available",
+      "git_tracking_status": "ignored_untracked",
+      "git_ignore_rule": "research/phase-3a/*/evidence/*.png",
+      "scroll_offset_css_px": 0,
+      "associated_rule_ids": [
+        "DS-DAT-002",
+        "DS-DAT-007",
+        "DS-ENC-003",
+        "DS-VIS-005"
+      ],
+      "direct_rule_ids": [
+        "DS-ENC-003",
+        "DS-VIS-005"
+      ],
+      "case_context_rule_ids": [
+        "DS-DAT-002",
+        "DS-DAT-007"
+      ],
+      "license_profile": "OWID",
+      "redistribution": {
+        "cleared": false,
+        "handling": "local_review_only"
+      }
+    },
+    {
+      "evidence_id": "DS01-C03-T",
+      "relative_file_path": "research/phase-3a/DS01-OWID/evidence/DS01-C03-tablet.png",
+      "sha256": "db4e5fc0b0d0aae50b5889e3c58e3e4e45ba0c5c96cdc5a3e37647072ae38c05",
+      "source_url": "https://ourworldindata.org/grapher/share-of-the-population-with-access-to-electricity",
+      "capture_timestamp": "2026-12-23T15:06:03.171+08:00",
+      "viewport": {
+        "profile": "tablet",
+        "width_css_px": 1024,
+        "height_css_px": 768,
+        "device_pixel_ratio": 1
+      },
+      "case_id": "DS01-C03",
+      "evidence_index": "research/phase-3a/DS01-OWID/EVIDENCE_INDEX.md#ds01-c03-t",
+      "local_availability": "available",
+      "git_tracking_status": "ignored_untracked",
+      "git_ignore_rule": "research/phase-3a/*/evidence/*.png",
+      "scroll_offset_css_px": 0,
+      "associated_rule_ids": [
+        "DS-DAT-002",
+        "DS-DAT-007",
+        "DS-ENC-003",
+        "DS-VIS-005"
+      ],
+      "direct_rule_ids": [],
+      "case_context_rule_ids": [
+        "DS-DAT-002",
+        "DS-DAT-007",
+        "DS-ENC-003",
+        "DS-VIS-005"
+      ],
+      "license_profile": "OWID",
+      "redistribution": {
+        "cleared": false,
+        "handling": "local_review_only"
+      }
+    },
+    {
+      "evidence_id": "DS01-C03-M",
+      "relative_file_path": "research/phase-3a/DS01-OWID/evidence/DS01-C03-mobile.png",
+      "sha256": "10e8e77fdc207dee7713aa7fcfa5736ff1e9d55fa38ed5bc49d79a48610dcaaa",
+      "source_url": "https://ourworldindata.org/grapher/share-of-the-population-with-access-to-electricity",
+      "capture_timestamp": "2026-12-23T15:06:03.168+08:00",
+      "viewport": {
+        "profile": "mobile",
+        "width_css_px": 390,
+        "height_css_px": 844,
+        "device_pixel_ratio": 1
+      },
+      "case_id": "DS01-C03",
+      "evidence_index": "research/phase-3a/DS01-OWID/EVIDENCE_INDEX.md#ds01-c03-m",
+      "local_availability": "available",
+      "git_tracking_status": "ignored_untracked",
+      "git_ignore_rule": "research/phase-3a/*/evidence/*.png",
+      "scroll_offset_css_px": 0,
+      "associated_rule_ids": [
+        "DS-DAT-002",
+        "DS-DAT-007",
+        "DS-ENC-003",
+        "DS-VIS-005"
+      ],
+      "direct_rule_ids": [],
+      "case_context_rule_ids": [
+        "DS-DAT-002",
+        "DS-DAT-007",
+        "DS-ENC-003",
+        "DS-VIS-005"
+      ],
+      "license_profile": "OWID",
+      "redistribution": {
+        "cleared": false,
+        "handling": "local_review_only"
+      }
+    },
+    {
+      "evidence_id": "DS02-C01-D",
+      "relative_file_path": "research/phase-3a/DS02-PUDDING/evidence/DS02-C01-desktop.png",
+      "sha256": "389040ef721f3c8cd496bbdfc1f4ab1b62547f2383fb92161eed5d518281e6bc",
+      "source_url": "https://pudding.cool/2022/12/yard-sale/",
+      "capture_timestamp": "2026-12-23T15:06:08.522+08:00",
+      "viewport": {
+        "profile": "desktop",
+        "width_css_px": 1440,
+        "height_css_px": 900,
+        "device_pixel_ratio": 1
+      },
+      "case_id": "DS02-C01",
+      "evidence_index": "research/phase-3a/DS02-PUDDING/EVIDENCE_INDEX.md#ds02-c01-d",
+      "local_availability": "available",
+      "git_tracking_status": "ignored_untracked",
+      "git_ignore_rule": "research/phase-3a/*/evidence/*.png",
+      "scroll_offset_css_px": 25245,
+      "associated_rule_ids": [
+        "DS-DAT-003",
+        "DS-INT-004",
+        "DS-INT-005",
+        "DS-NAR-001",
+        "DS-NAR-002",
+        "DS-NAR-005",
+        "DS-VIS-004"
+      ],
+      "direct_rule_ids": [
+        "DS-VIS-004"
+      ],
+      "case_context_rule_ids": [
+        "DS-DAT-003",
+        "DS-INT-004",
+        "DS-INT-005",
+        "DS-NAR-001",
+        "DS-NAR-002",
+        "DS-NAR-005"
+      ],
+      "license_profile": "PUDDING",
+      "redistribution": {
+        "cleared": false,
+        "handling": "local_review_only"
+      }
+    },
+    {
+      "evidence_id": "DS02-C01-T",
+      "relative_file_path": "research/phase-3a/DS02-PUDDING/evidence/DS02-C01-tablet.png",
+      "sha256": "0f0a271d52095e09ff7446271d636f97d53cabaf87260340ad1ee65cb49245bb",
+      "source_url": "https://pudding.cool/2022/12/yard-sale/",
+      "capture_timestamp": "2026-12-23T15:06:08.521+08:00",
+      "viewport": {
+        "profile": "tablet",
+        "width_css_px": 1024,
+        "height_css_px": 768,
+        "device_pixel_ratio": 1
+      },
+      "case_id": "DS02-C01",
+      "evidence_index": "research/phase-3a/DS02-PUDDING/EVIDENCE_INDEX.md#ds02-c01-t",
+      "local_availability": "available",
+      "git_tracking_status": "ignored_untracked",
+      "git_ignore_rule": "research/phase-3a/*/evidence/*.png",
+      "scroll_offset_css_px": 21755,
+      "associated_rule_ids": [
+        "DS-DAT-003",
+        "DS-INT-004",
+        "DS-INT-005",
+        "DS-NAR-001",
+        "DS-NAR-002",
+        "DS-NAR-005",
+        "DS-VIS-004"
+      ],
+      "direct_rule_ids": [],
+      "case_context_rule_ids": [
+        "DS-DAT-003",
+        "DS-INT-004",
+        "DS-INT-005",
+        "DS-NAR-001",
+        "DS-NAR-002",
+        "DS-NAR-005",
+        "DS-VIS-004"
+      ],
+      "license_profile": "PUDDING",
+      "redistribution": {
+        "cleared": false,
+        "handling": "local_review_only"
+      }
+    },
+    {
+      "evidence_id": "DS02-C01-M",
+      "relative_file_path": "research/phase-3a/DS02-PUDDING/evidence/DS02-C01-mobile.png",
+      "sha256": "da137920099f7ba6b4cf5b6c43624cad7ff6508d486043cbb1fb7add491fd529",
+      "source_url": "https://pudding.cool/2022/12/yard-sale/",
+      "capture_timestamp": "2026-12-23T15:06:08.521+08:00",
+      "viewport": {
+        "profile": "mobile",
+        "width_css_px": 390,
+        "height_css_px": 844,
+        "device_pixel_ratio": 1
+      },
+      "case_id": "DS02-C01",
+      "evidence_index": "research/phase-3a/DS02-PUDDING/EVIDENCE_INDEX.md#ds02-c01-m",
+      "local_availability": "available",
+      "git_tracking_status": "ignored_untracked",
+      "git_ignore_rule": "research/phase-3a/*/evidence/*.png",
+      "scroll_offset_css_px": 22946,
+      "associated_rule_ids": [
+        "DS-DAT-003",
+        "DS-INT-004",
+        "DS-INT-005",
+        "DS-NAR-001",
+        "DS-NAR-002",
+        "DS-NAR-005",
+        "DS-VIS-004"
+      ],
+      "direct_rule_ids": [
+        "DS-VIS-004"
+      ],
+      "case_context_rule_ids": [
+        "DS-DAT-003",
+        "DS-INT-004",
+        "DS-INT-005",
+        "DS-NAR-001",
+        "DS-NAR-002",
+        "DS-NAR-005"
+      ],
+      "license_profile": "PUDDING",
+      "redistribution": {
+        "cleared": false,
+        "handling": "local_review_only"
+      }
+    },
+    {
+      "evidence_id": "DS02-C02-D",
+      "relative_file_path": "research/phase-3a/DS02-PUDDING/evidence/DS02-C02-desktop.png",
+      "sha256": "c5cc4ed438bd620439ebdf298385f3a2b2064fe7af0e287d868c099ab58aa4fa",
+      "source_url": "https://pudding.cool/2018/10/city_3d/",
+      "capture_timestamp": "2026-12-23T15:11:58.019+08:00",
+      "viewport": {
+        "profile": "desktop",
+        "width_css_px": 1440,
+        "height_css_px": 900,
+        "device_pixel_ratio": 1
+      },
+      "case_id": "DS02-C02",
+      "evidence_index": "research/phase-3a/DS02-PUDDING/EVIDENCE_INDEX.md#ds02-c02-d",
+      "local_availability": "available",
+      "git_tracking_status": "ignored_untracked",
+      "git_ignore_rule": "research/phase-3a/*/evidence/*.png",
+      "scroll_offset_css_px": 0,
+      "associated_rule_ids": [
+        "DS-A11Y-005",
+        "DS-ENC-003"
+      ],
+      "direct_rule_ids": [
+        "DS-ENC-003"
+      ],
+      "case_context_rule_ids": [
+        "DS-A11Y-005"
+      ],
+      "license_profile": "HUMAN_TERRAIN",
+      "redistribution": {
+        "cleared": false,
+        "handling": "local_review_only"
+      }
+    },
+    {
+      "evidence_id": "DS02-C02-T",
+      "relative_file_path": "research/phase-3a/DS02-PUDDING/evidence/DS02-C02-tablet.png",
+      "sha256": "01f13670bffd44e510f866e31405e16f46f55ee2562bf445ad940eaa50413916",
+      "source_url": "https://pudding.cool/2018/10/city_3d/",
+      "capture_timestamp": "2026-12-23T15:11:58.011+08:00",
+      "viewport": {
+        "profile": "tablet",
+        "width_css_px": 1024,
+        "height_css_px": 768,
+        "device_pixel_ratio": 1
+      },
+      "case_id": "DS02-C02",
+      "evidence_index": "research/phase-3a/DS02-PUDDING/EVIDENCE_INDEX.md#ds02-c02-t",
+      "local_availability": "available",
+      "git_tracking_status": "ignored_untracked",
+      "git_ignore_rule": "research/phase-3a/*/evidence/*.png",
+      "scroll_offset_css_px": 0,
+      "associated_rule_ids": [
+        "DS-A11Y-005",
+        "DS-ENC-003"
+      ],
+      "direct_rule_ids": [],
+      "case_context_rule_ids": [
+        "DS-A11Y-005",
+        "DS-ENC-003"
+      ],
+      "license_profile": "HUMAN_TERRAIN",
+      "redistribution": {
+        "cleared": false,
+        "handling": "local_review_only"
+      }
+    },
+    {
+      "evidence_id": "DS02-C02-M",
+      "relative_file_path": "research/phase-3a/DS02-PUDDING/evidence/DS02-C02-mobile.png",
+      "sha256": "adc94c57f1081f649bf185b5e997ad85db8e9f699177595fdefaba65bf7a9b0d",
+      "source_url": "https://pudding.cool/2018/10/city_3d/",
+      "capture_timestamp": "2026-12-23T15:11:58.198+08:00",
+      "viewport": {
+        "profile": "mobile",
+        "width_css_px": 390,
+        "height_css_px": 844,
+        "device_pixel_ratio": 1
+      },
+      "case_id": "DS02-C02",
+      "evidence_index": "research/phase-3a/DS02-PUDDING/EVIDENCE_INDEX.md#ds02-c02-m",
+      "local_availability": "available",
+      "git_tracking_status": "ignored_untracked",
+      "git_ignore_rule": "research/phase-3a/*/evidence/*.png",
+      "scroll_offset_css_px": 0,
+      "associated_rule_ids": [
+        "DS-A11Y-005",
+        "DS-ENC-003"
+      ],
+      "direct_rule_ids": [
+        "DS-A11Y-005"
+      ],
+      "case_context_rule_ids": [
+        "DS-ENC-003"
+      ],
+      "license_profile": "HUMAN_TERRAIN",
+      "redistribution": {
+        "cleared": false,
+        "handling": "local_review_only"
+      }
+    },
+    {
+      "evidence_id": "DS02-C03-D",
+      "relative_file_path": "research/phase-3a/DS02-PUDDING/evidence/DS02-C03-desktop.png",
+      "sha256": "1529aa9632467e24ff03c54adeae9665fc88613b2256176b425cf5da88fcc171",
+      "source_url": "https://pudding.cool/2024/07/ai/",
+      "capture_timestamp": "2026-12-23T15:06:27.311+08:00",
+      "viewport": {
+        "profile": "desktop",
+        "width_css_px": 1440,
+        "height_css_px": 900,
+        "device_pixel_ratio": 1
+      },
+      "case_id": "DS02-C03",
+      "evidence_index": "research/phase-3a/DS02-PUDDING/EVIDENCE_INDEX.md#ds02-c03-d",
+      "local_availability": "available",
+      "git_tracking_status": "ignored_untracked",
+      "git_ignore_rule": "research/phase-3a/*/evidence/*.png",
+      "scroll_offset_css_px": 0,
+      "associated_rule_ids": [
+        "DS-A11Y-003",
+        "DS-A11Y-004",
+        "DS-DAT-005",
+        "DS-DAT-008",
+        "DS-NAR-004",
+        "DS-NAR-006"
+      ],
+      "direct_rule_ids": [],
+      "case_context_rule_ids": [
+        "DS-A11Y-003",
+        "DS-A11Y-004",
+        "DS-DAT-005",
+        "DS-DAT-008",
+        "DS-NAR-004",
+        "DS-NAR-006"
+      ],
+      "license_profile": "PUDDING",
+      "redistribution": {
+        "cleared": false,
+        "handling": "local_review_only"
+      }
+    },
+    {
+      "evidence_id": "DS02-C03-T",
+      "relative_file_path": "research/phase-3a/DS02-PUDDING/evidence/DS02-C03-tablet.png",
+      "sha256": "f1480768270447a9d9f326db3a2cdfb6be9637598f6128ef954354c8c653d71e",
+      "source_url": "https://pudding.cool/2024/07/ai/",
+      "capture_timestamp": "2026-12-23T15:06:25.568+08:00",
+      "viewport": {
+        "profile": "tablet",
+        "width_css_px": 1024,
+        "height_css_px": 768,
+        "device_pixel_ratio": 1
+      },
+      "case_id": "DS02-C03",
+      "evidence_index": "research/phase-3a/DS02-PUDDING/EVIDENCE_INDEX.md#ds02-c03-t",
+      "local_availability": "available",
+      "git_tracking_status": "ignored_untracked",
+      "git_ignore_rule": "research/phase-3a/*/evidence/*.png",
+      "scroll_offset_css_px": 0,
+      "associated_rule_ids": [
+        "DS-A11Y-003",
+        "DS-A11Y-004",
+        "DS-DAT-005",
+        "DS-DAT-008",
+        "DS-NAR-004",
+        "DS-NAR-006"
+      ],
+      "direct_rule_ids": [],
+      "case_context_rule_ids": [
+        "DS-A11Y-003",
+        "DS-A11Y-004",
+        "DS-DAT-005",
+        "DS-DAT-008",
+        "DS-NAR-004",
+        "DS-NAR-006"
+      ],
+      "license_profile": "PUDDING",
+      "redistribution": {
+        "cleared": false,
+        "handling": "local_review_only"
+      }
+    },
+    {
+      "evidence_id": "DS02-C03-M",
+      "relative_file_path": "research/phase-3a/DS02-PUDDING/evidence/DS02-C03-mobile.png",
+      "sha256": "e856c0ceaa2ff0db3a3f23170276114b3a3be86f16c29785cd47a3fc50413c50",
+      "source_url": "https://pudding.cool/2024/07/ai/",
+      "capture_timestamp": "2026-12-23T15:06:26.962+08:00",
+      "viewport": {
+        "profile": "mobile",
+        "width_css_px": 390,
+        "height_css_px": 844,
+        "device_pixel_ratio": 1
+      },
+      "case_id": "DS02-C03",
+      "evidence_index": "research/phase-3a/DS02-PUDDING/EVIDENCE_INDEX.md#ds02-c03-m",
+      "local_availability": "available",
+      "git_tracking_status": "ignored_untracked",
+      "git_ignore_rule": "research/phase-3a/*/evidence/*.png",
+      "scroll_offset_css_px": 0,
+      "associated_rule_ids": [
+        "DS-A11Y-003",
+        "DS-A11Y-004",
+        "DS-DAT-005",
+        "DS-DAT-008",
+        "DS-NAR-004",
+        "DS-NAR-006"
+      ],
+      "direct_rule_ids": [],
+      "case_context_rule_ids": [
+        "DS-A11Y-003",
+        "DS-A11Y-004",
+        "DS-DAT-005",
+        "DS-DAT-008",
+        "DS-NAR-004",
+        "DS-NAR-006"
+      ],
+      "license_profile": "PUDDING",
+      "redistribution": {
+        "cleared": false,
+        "handling": "local_review_only"
+      }
+    },
+    {
+      "evidence_id": "DS02-C03-BEFORE",
+      "relative_file_path": "research/phase-3a/DS02-PUDDING/evidence/DS02-C03-before.png",
+      "sha256": "1529aa9632467e24ff03c54adeae9665fc88613b2256176b425cf5da88fcc171",
+      "source_url": "https://pudding.cool/2024/07/ai/",
+      "capture_timestamp": "2026-12-23T15:06:27.892+08:00",
+      "viewport": {
+        "profile": "desktop",
+        "width_css_px": 1440,
+        "height_css_px": 900,
+        "device_pixel_ratio": 1
+      },
+      "case_id": "DS02-C03",
+      "evidence_index": "research/phase-3a/DS02-PUDDING/EVIDENCE_INDEX.md#ds02-c03-before",
+      "local_availability": "available",
+      "git_tracking_status": "ignored_untracked",
+      "git_ignore_rule": "research/phase-3a/*/evidence/*.png",
+      "scroll_offset_css_px": null,
+      "associated_rule_ids": [
+        "DS-A11Y-003",
+        "DS-A11Y-004",
+        "DS-DAT-005",
+        "DS-DAT-008",
+        "DS-NAR-004",
+        "DS-NAR-006"
+      ],
+      "direct_rule_ids": [
+        "DS-NAR-004"
+      ],
+      "case_context_rule_ids": [
+        "DS-A11Y-003",
+        "DS-A11Y-004",
+        "DS-DAT-005",
+        "DS-DAT-008",
+        "DS-NAR-006"
+      ],
+      "license_profile": "PUDDING",
+      "redistribution": {
+        "cleared": false,
+        "handling": "local_review_only"
+      },
+      "same_content_as": "DS02-C03-D"
+    },
+    {
+      "evidence_id": "DS02-C03-DURING",
+      "relative_file_path": "research/phase-3a/DS02-PUDDING/evidence/DS02-C03-during.png",
+      "sha256": "f557310fb69d07fd84bef3fa8aa04e25013c4bd0d5380b8918a41309f1df6755",
+      "source_url": "https://pudding.cool/2024/07/ai/",
+      "capture_timestamp": "2026-12-23T15:06:28.088+08:00",
+      "viewport": {
+        "profile": "desktop",
+        "width_css_px": 1440,
+        "height_css_px": 900,
+        "device_pixel_ratio": 1
+      },
+      "case_id": "DS02-C03",
+      "evidence_index": "research/phase-3a/DS02-PUDDING/EVIDENCE_INDEX.md#ds02-c03-during",
+      "local_availability": "available",
+      "git_tracking_status": "ignored_untracked",
+      "git_ignore_rule": "research/phase-3a/*/evidence/*.png",
+      "scroll_offset_css_px": null,
+      "associated_rule_ids": [
+        "DS-A11Y-003",
+        "DS-A11Y-004",
+        "DS-DAT-005",
+        "DS-DAT-008",
+        "DS-NAR-004",
+        "DS-NAR-006"
+      ],
+      "direct_rule_ids": [
+        "DS-A11Y-003",
+        "DS-NAR-004"
+      ],
+      "case_context_rule_ids": [
+        "DS-A11Y-004",
+        "DS-DAT-005",
+        "DS-DAT-008",
+        "DS-NAR-006"
+      ],
+      "license_profile": "PUDDING",
+      "redistribution": {
+        "cleared": false,
+        "handling": "local_review_only"
+      }
+    },
+    {
+      "evidence_id": "DS02-C03-AFTER",
+      "relative_file_path": "research/phase-3a/DS02-PUDDING/evidence/DS02-C03-after.png",
+      "sha256": "c608fc15ad508f2c4445491c3a990520d6274c1ff852180576519f81c56b3b18",
+      "source_url": "https://pudding.cool/2024/07/ai/",
+      "capture_timestamp": "2026-12-23T15:06:28.936+08:00",
+      "viewport": {
+        "profile": "desktop",
+        "width_css_px": 1440,
+        "height_css_px": 900,
+        "device_pixel_ratio": 1
+      },
+      "case_id": "DS02-C03",
+      "evidence_index": "research/phase-3a/DS02-PUDDING/EVIDENCE_INDEX.md#ds02-c03-after",
+      "local_availability": "available",
+      "git_tracking_status": "ignored_untracked",
+      "git_ignore_rule": "research/phase-3a/*/evidence/*.png",
+      "scroll_offset_css_px": null,
+      "associated_rule_ids": [
+        "DS-A11Y-003",
+        "DS-A11Y-004",
+        "DS-DAT-005",
+        "DS-DAT-008",
+        "DS-NAR-004",
+        "DS-NAR-006"
+      ],
+      "direct_rule_ids": [
+        "DS-NAR-004"
+      ],
+      "case_context_rule_ids": [
+        "DS-A11Y-003",
+        "DS-A11Y-004",
+        "DS-DAT-005",
+        "DS-DAT-008",
+        "DS-NAR-006"
+      ],
+      "license_profile": "PUDDING",
+      "redistribution": {
+        "cleared": false,
+        "handling": "local_review_only"
+      }
+    },
+    {
+      "evidence_id": "DS03-C01-D",
+      "relative_file_path": "research/phase-3a/DS03-IIB/evidence/DS03-C01-desktop.png",
+      "sha256": "c47039381894ef11abc9d5199396ed369448b43e82fb908d86f0cc14f46d3c20",
+      "source_url": "https://informationisbeautiful.net/visualizations/worlds-biggest-data-breaches-hacks/",
+      "capture_timestamp": "2026-12-23T15:12:04.363+08:00",
+      "viewport": {
+        "profile": "desktop",
+        "width_css_px": 1440,
+        "height_css_px": 900,
+        "device_pixel_ratio": 1
+      },
+      "case_id": "DS03-C01",
+      "evidence_index": "research/phase-3a/DS03-IIB/EVIDENCE_INDEX.md#ds03-c01-d",
+      "local_availability": "available",
+      "git_tracking_status": "ignored_untracked",
+      "git_ignore_rule": "research/phase-3a/*/evidence/*.png",
+      "scroll_offset_css_px": 114,
+      "associated_rule_ids": [
+        "DS-ENC-001",
+        "DS-INT-001",
+        "DS-INT-002",
+        "DS-VIS-003"
+      ],
+      "direct_rule_ids": [
+        "DS-ENC-001",
+        "DS-INT-001",
+        "DS-VIS-003"
+      ],
+      "case_context_rule_ids": [
+        "DS-INT-002"
+      ],
+      "license_profile": "IIB_VIZSWEET",
+      "redistribution": {
+        "cleared": false,
+        "handling": "local_review_only"
+      },
+      "historical_embed_url": "https://vizsweet.com/api/embed/8c5feaaaa7a9f978"
+    },
+    {
+      "evidence_id": "DS03-C01-T",
+      "relative_file_path": "research/phase-3a/DS03-IIB/evidence/DS03-C01-tablet.png",
+      "sha256": "167f007b9b35b9723ed5b07e265d8bd27a01f17ee056518c2770b4d048d8023e",
+      "source_url": "https://informationisbeautiful.net/visualizations/worlds-biggest-data-breaches-hacks/",
+      "capture_timestamp": "2026-12-23T15:08:22.801+08:00",
+      "viewport": {
+        "profile": "tablet",
+        "width_css_px": 1024,
+        "height_css_px": 768,
+        "device_pixel_ratio": 1
+      },
+      "case_id": "DS03-C01",
+      "evidence_index": "research/phase-3a/DS03-IIB/EVIDENCE_INDEX.md#ds03-c01-t",
+      "local_availability": "available",
+      "git_tracking_status": "ignored_untracked",
+      "git_ignore_rule": "research/phase-3a/*/evidence/*.png",
+      "scroll_offset_css_px": 80,
+      "associated_rule_ids": [
+        "DS-ENC-001",
+        "DS-INT-001",
+        "DS-INT-002",
+        "DS-VIS-003"
+      ],
+      "direct_rule_ids": [],
+      "case_context_rule_ids": [
+        "DS-ENC-001",
+        "DS-INT-001",
+        "DS-INT-002",
+        "DS-VIS-003"
+      ],
+      "license_profile": "IIB_VIZSWEET",
+      "redistribution": {
+        "cleared": false,
+        "handling": "local_review_only"
+      },
+      "historical_embed_url": "https://vizsweet.com/api/embed/8c5feaaaa7a9f978"
+    },
+    {
+      "evidence_id": "DS03-C01-M",
+      "relative_file_path": "research/phase-3a/DS03-IIB/evidence/DS03-C01-mobile.png",
+      "sha256": "6960fc3b6e093f1fd3c3540da85640520d4b1671a912e31af4030a9c36f5a3ba",
+      "source_url": "https://informationisbeautiful.net/visualizations/worlds-biggest-data-breaches-hacks/",
+      "capture_timestamp": "2026-12-23T15:08:22.763+08:00",
+      "viewport": {
+        "profile": "mobile",
+        "width_css_px": 390,
+        "height_css_px": 844,
+        "device_pixel_ratio": 1
+      },
+      "case_id": "DS03-C01",
+      "evidence_index": "research/phase-3a/DS03-IIB/EVIDENCE_INDEX.md#ds03-c01-m",
+      "local_availability": "available",
+      "git_tracking_status": "ignored_untracked",
+      "git_ignore_rule": "research/phase-3a/*/evidence/*.png",
+      "scroll_offset_css_px": 72,
+      "associated_rule_ids": [
+        "DS-ENC-001",
+        "DS-INT-001",
+        "DS-INT-002",
+        "DS-VIS-003"
+      ],
+      "direct_rule_ids": [],
+      "case_context_rule_ids": [
+        "DS-ENC-001",
+        "DS-INT-001",
+        "DS-INT-002",
+        "DS-VIS-003"
+      ],
+      "license_profile": "IIB_VIZSWEET",
+      "redistribution": {
+        "cleared": false,
+        "handling": "local_review_only"
+      },
+      "historical_embed_url": "https://vizsweet.com/api/embed/8c5feaaaa7a9f978"
+    },
+    {
+      "evidence_id": "DS03-C01-BEFORE",
+      "relative_file_path": "research/phase-3a/DS03-IIB/evidence/DS03-C01-before.png",
+      "sha256": "0d080b56b2e10574b00a097fb74bde9cf18a30f202b428a8cd2ae146ad6b4c18",
+      "source_url": "https://informationisbeautiful.net/visualizations/worlds-biggest-data-breaches-hacks/",
+      "capture_timestamp": "2026-12-23T15:12:05.782+08:00",
+      "viewport": {
+        "profile": "desktop",
+        "width_css_px": 1440,
+        "height_css_px": 900,
+        "device_pixel_ratio": 1
+      },
+      "case_id": "DS03-C01",
+      "evidence_index": "research/phase-3a/DS03-IIB/EVIDENCE_INDEX.md#ds03-c01-before",
+      "local_availability": "available",
+      "git_tracking_status": "ignored_untracked",
+      "git_ignore_rule": "research/phase-3a/*/evidence/*.png",
+      "scroll_offset_css_px": null,
+      "associated_rule_ids": [
+        "DS-ENC-001",
+        "DS-INT-001",
+        "DS-INT-002",
+        "DS-VIS-003"
+      ],
+      "direct_rule_ids": [],
+      "case_context_rule_ids": [
+        "DS-ENC-001",
+        "DS-INT-001",
+        "DS-INT-002",
+        "DS-VIS-003"
+      ],
+      "license_profile": "IIB_VIZSWEET",
+      "redistribution": {
+        "cleared": false,
+        "handling": "local_review_only"
+      },
+      "historical_embed_url": "https://vizsweet.com/api/embed/8c5feaaaa7a9f978"
+    },
+    {
+      "evidence_id": "DS03-C01-DURING",
+      "relative_file_path": "research/phase-3a/DS03-IIB/evidence/DS03-C01-during.png",
+      "sha256": "69b1a1d1054c6b817e900865d66a401d18a7fd60146497884f365cc0abd9f161",
+      "source_url": "https://informationisbeautiful.net/visualizations/worlds-biggest-data-breaches-hacks/",
+      "capture_timestamp": "2026-12-23T15:12:07.470+08:00",
+      "viewport": {
+        "profile": "desktop",
+        "width_css_px": 1440,
+        "height_css_px": 900,
+        "device_pixel_ratio": 1
+      },
+      "case_id": "DS03-C01",
+      "evidence_index": "research/phase-3a/DS03-IIB/EVIDENCE_INDEX.md#ds03-c01-during",
+      "local_availability": "available",
+      "git_tracking_status": "ignored_untracked",
+      "git_ignore_rule": "research/phase-3a/*/evidence/*.png",
+      "scroll_offset_css_px": null,
+      "associated_rule_ids": [
+        "DS-ENC-001",
+        "DS-INT-001",
+        "DS-INT-002",
+        "DS-VIS-003"
+      ],
+      "direct_rule_ids": [],
+      "case_context_rule_ids": [
+        "DS-ENC-001",
+        "DS-INT-001",
+        "DS-INT-002",
+        "DS-VIS-003"
+      ],
+      "license_profile": "IIB_VIZSWEET",
+      "redistribution": {
+        "cleared": false,
+        "handling": "local_review_only"
+      },
+      "historical_embed_url": "https://vizsweet.com/api/embed/8c5feaaaa7a9f978"
+    },
+    {
+      "evidence_id": "DS03-C01-AFTER",
+      "relative_file_path": "research/phase-3a/DS03-IIB/evidence/DS03-C01-after.png",
+      "sha256": "2de5301dccd84d705c891891d9a1548c5679088791421fa1e0c9c30db93cf22a",
+      "source_url": "https://informationisbeautiful.net/visualizations/worlds-biggest-data-breaches-hacks/",
+      "capture_timestamp": "2026-12-23T15:12:09.306+08:00",
+      "viewport": {
+        "profile": "desktop",
+        "width_css_px": 1440,
+        "height_css_px": 900,
+        "device_pixel_ratio": 1
+      },
+      "case_id": "DS03-C01",
+      "evidence_index": "research/phase-3a/DS03-IIB/EVIDENCE_INDEX.md#ds03-c01-after",
+      "local_availability": "available",
+      "git_tracking_status": "ignored_untracked",
+      "git_ignore_rule": "research/phase-3a/*/evidence/*.png",
+      "scroll_offset_css_px": null,
+      "associated_rule_ids": [
+        "DS-ENC-001",
+        "DS-INT-001",
+        "DS-INT-002",
+        "DS-VIS-003"
+      ],
+      "direct_rule_ids": [],
+      "case_context_rule_ids": [
+        "DS-ENC-001",
+        "DS-INT-001",
+        "DS-INT-002",
+        "DS-VIS-003"
+      ],
+      "license_profile": "IIB_VIZSWEET",
+      "redistribution": {
+        "cleared": false,
+        "handling": "local_review_only"
+      },
+      "historical_embed_url": "https://vizsweet.com/api/embed/8c5feaaaa7a9f978"
+    },
+    {
+      "evidence_id": "DS03-C01-FILTERED",
+      "relative_file_path": "research/phase-3a/DS03-IIB/evidence/DS03-C01-filtered.png",
+      "sha256": "f3712bfb6bb5111f355653d542c6e24bc43fbf2fc9164de456f0540e98b18313",
+      "source_url": "https://informationisbeautiful.net/visualizations/worlds-biggest-data-breaches-hacks/",
+      "capture_timestamp": "2026-12-23T15:12:12.168+08:00",
+      "viewport": {
+        "profile": "desktop",
+        "width_css_px": 1440,
+        "height_css_px": 900,
+        "device_pixel_ratio": 1
+      },
+      "case_id": "DS03-C01",
+      "evidence_index": "research/phase-3a/DS03-IIB/EVIDENCE_INDEX.md#ds03-c01-filtered",
+      "local_availability": "available",
+      "git_tracking_status": "ignored_untracked",
+      "git_ignore_rule": "research/phase-3a/*/evidence/*.png",
+      "scroll_offset_css_px": null,
+      "associated_rule_ids": [
+        "DS-ENC-001",
+        "DS-INT-001",
+        "DS-INT-002",
+        "DS-VIS-003"
+      ],
+      "direct_rule_ids": [
+        "DS-INT-002"
+      ],
+      "case_context_rule_ids": [
+        "DS-ENC-001",
+        "DS-INT-001",
+        "DS-VIS-003"
+      ],
+      "license_profile": "IIB_VIZSWEET",
+      "redistribution": {
+        "cleared": false,
+        "handling": "local_review_only"
+      },
+      "historical_embed_url": "https://vizsweet.com/api/embed/8c5feaaaa7a9f978"
+    },
+    {
+      "evidence_id": "DS03-C02-D",
+      "relative_file_path": "research/phase-3a/DS03-IIB/evidence/DS03-C02-desktop.png",
+      "sha256": "b71f09378af19eac3c85f0fd1a3b94daa29a14bbf66865303c4d3b2b1255134c",
+      "source_url": "https://informationisbeautiful.net/visualizations/the-billion-dollar-gram/",
+      "capture_timestamp": "2026-12-23T15:08:34.662+08:00",
+      "viewport": {
+        "profile": "desktop",
+        "width_css_px": 1440,
+        "height_css_px": 900,
+        "device_pixel_ratio": 1
+      },
+      "case_id": "DS03-C02",
+      "evidence_index": "research/phase-3a/DS03-IIB/EVIDENCE_INDEX.md#ds03-c02-d",
+      "local_availability": "available",
+      "git_tracking_status": "ignored_untracked",
+      "git_ignore_rule": "research/phase-3a/*/evidence/*.png",
+      "scroll_offset_css_px": 4155,
+      "associated_rule_ids": [
+        "DS-A11Y-001",
+        "DS-ENC-004"
+      ],
+      "direct_rule_ids": [
+        "DS-A11Y-001",
+        "DS-ENC-004"
+      ],
+      "case_context_rule_ids": [],
+      "license_profile": "IIB",
+      "redistribution": {
+        "cleared": false,
+        "handling": "local_review_only"
+      }
+    },
+    {
+      "evidence_id": "DS03-C02-T",
+      "relative_file_path": "research/phase-3a/DS03-IIB/evidence/DS03-C02-tablet.png",
+      "sha256": "5aa9b0bb5b72b3b27f872161f427a0dc5904530d9af124c8f1773324df97758c",
+      "source_url": "https://informationisbeautiful.net/visualizations/the-billion-dollar-gram/",
+      "capture_timestamp": "2026-12-23T15:08:35.305+08:00",
+      "viewport": {
+        "profile": "tablet",
+        "width_css_px": 1024,
+        "height_css_px": 768,
+        "device_pixel_ratio": 1
+      },
+      "case_id": "DS03-C02",
+      "evidence_index": "research/phase-3a/DS03-IIB/EVIDENCE_INDEX.md#ds03-c02-t",
+      "local_availability": "available",
+      "git_tracking_status": "ignored_untracked",
+      "git_ignore_rule": "research/phase-3a/*/evidence/*.png",
+      "scroll_offset_css_px": 5431,
+      "associated_rule_ids": [
+        "DS-A11Y-001",
+        "DS-ENC-004"
+      ],
+      "direct_rule_ids": [],
+      "case_context_rule_ids": [
+        "DS-A11Y-001",
+        "DS-ENC-004"
+      ],
+      "license_profile": "IIB",
+      "redistribution": {
+        "cleared": false,
+        "handling": "local_review_only"
+      }
+    },
+    {
+      "evidence_id": "DS03-C02-M",
+      "relative_file_path": "research/phase-3a/DS03-IIB/evidence/DS03-C02-mobile.png",
+      "sha256": "5eeb63e55716bdda3055f8f346e230ff07a9d230845312f10e469c07a1940872",
+      "source_url": "https://informationisbeautiful.net/visualizations/the-billion-dollar-gram/",
+      "capture_timestamp": "2026-12-23T15:08:35.595+08:00",
+      "viewport": {
+        "profile": "mobile",
+        "width_css_px": 390,
+        "height_css_px": 844,
+        "device_pixel_ratio": 1
+      },
+      "case_id": "DS03-C02",
+      "evidence_index": "research/phase-3a/DS03-IIB/EVIDENCE_INDEX.md#ds03-c02-m",
+      "local_availability": "available",
+      "git_tracking_status": "ignored_untracked",
+      "git_ignore_rule": "research/phase-3a/*/evidence/*.png",
+      "scroll_offset_css_px": 8213,
+      "associated_rule_ids": [
+        "DS-A11Y-001",
+        "DS-ENC-004"
+      ],
+      "direct_rule_ids": [],
+      "case_context_rule_ids": [
+        "DS-A11Y-001",
+        "DS-ENC-004"
+      ],
+      "license_profile": "IIB",
+      "redistribution": {
+        "cleared": false,
+        "handling": "local_review_only"
+      }
+    },
+    {
+      "evidence_id": "DS03-C03-D",
+      "relative_file_path": "research/phase-3a/DS03-IIB/evidence/DS03-C03-desktop.png",
+      "sha256": "f1c70439a36f2355751a4fc3aad727a32e97f08cdc7b28dd3aeb4beeeb02ad24",
+      "source_url": "https://informationisbeautiful.net/visualizations/colours-in-cultures/",
+      "capture_timestamp": "2026-12-23T15:07:03.210+08:00",
+      "viewport": {
+        "profile": "desktop",
+        "width_css_px": 1440,
+        "height_css_px": 900,
+        "device_pixel_ratio": 1
+      },
+      "case_id": "DS03-C03",
+      "evidence_index": "research/phase-3a/DS03-IIB/EVIDENCE_INDEX.md#ds03-c03-d",
+      "local_availability": "available",
+      "git_tracking_status": "ignored_untracked",
+      "git_ignore_rule": "research/phase-3a/*/evidence/*.png",
+      "scroll_offset_css_px": 174,
+      "associated_rule_ids": [
+        "DS-A11Y-002",
+        "DS-A11Y-005",
+        "DS-ENC-006",
+        "DS-VIS-002"
+      ],
+      "direct_rule_ids": [
+        "DS-A11Y-002",
+        "DS-ENC-006"
+      ],
+      "case_context_rule_ids": [
+        "DS-A11Y-005",
+        "DS-VIS-002"
+      ],
+      "license_profile": "IIB",
+      "redistribution": {
+        "cleared": false,
+        "handling": "local_review_only"
+      }
+    },
+    {
+      "evidence_id": "DS03-C03-T",
+      "relative_file_path": "research/phase-3a/DS03-IIB/evidence/DS03-C03-tablet.png",
+      "sha256": "ea429f81a44cab80c3175364309b0dfbc231570bad7baae0b46ccafb4f799ac1",
+      "source_url": "https://informationisbeautiful.net/visualizations/colours-in-cultures/",
+      "capture_timestamp": "2026-12-23T15:07:03.384+08:00",
+      "viewport": {
+        "profile": "tablet",
+        "width_css_px": 1024,
+        "height_css_px": 768,
+        "device_pixel_ratio": 1
+      },
+      "case_id": "DS03-C03",
+      "evidence_index": "research/phase-3a/DS03-IIB/EVIDENCE_INDEX.md#ds03-c03-t",
+      "local_availability": "available",
+      "git_tracking_status": "ignored_untracked",
+      "git_ignore_rule": "research/phase-3a/*/evidence/*.png",
+      "scroll_offset_css_px": 140,
+      "associated_rule_ids": [
+        "DS-A11Y-002",
+        "DS-A11Y-005",
+        "DS-ENC-006",
+        "DS-VIS-002"
+      ],
+      "direct_rule_ids": [],
+      "case_context_rule_ids": [
+        "DS-A11Y-002",
+        "DS-A11Y-005",
+        "DS-ENC-006",
+        "DS-VIS-002"
+      ],
+      "license_profile": "IIB",
+      "redistribution": {
+        "cleared": false,
+        "handling": "local_review_only"
+      }
+    },
+    {
+      "evidence_id": "DS03-C03-M",
+      "relative_file_path": "research/phase-3a/DS03-IIB/evidence/DS03-C03-mobile.png",
+      "sha256": "05d0e1a509fe164734d77d9c5f917c954a60f4a4814da778d8def56bff6edda2",
+      "source_url": "https://informationisbeautiful.net/visualizations/colours-in-cultures/",
+      "capture_timestamp": "2026-12-23T15:07:03.384+08:00",
+      "viewport": {
+        "profile": "mobile",
+        "width_css_px": 390,
+        "height_css_px": 844,
+        "device_pixel_ratio": 1
+      },
+      "case_id": "DS03-C03",
+      "evidence_index": "research/phase-3a/DS03-IIB/EVIDENCE_INDEX.md#ds03-c03-m",
+      "local_availability": "available",
+      "git_tracking_status": "ignored_untracked",
+      "git_ignore_rule": "research/phase-3a/*/evidence/*.png",
+      "scroll_offset_css_px": 132,
+      "associated_rule_ids": [
+        "DS-A11Y-002",
+        "DS-A11Y-005",
+        "DS-ENC-006",
+        "DS-VIS-002"
+      ],
+      "direct_rule_ids": [
+        "DS-A11Y-005"
+      ],
+      "case_context_rule_ids": [
+        "DS-A11Y-002",
+        "DS-ENC-006",
+        "DS-VIS-002"
+      ],
+      "license_profile": "IIB",
+      "redistribution": {
+        "cleared": false,
+        "handling": "local_review_only"
+      }
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+# PRISM
+
+PRISM（Personal Reusable Intelligence & Style Modules）是 Hector 的獨立設計研究與規格儲存庫。長期研究目標是多風格 HTML 簡報及互動報告，日後可封裝為可重用的 Codex Skill。
+
+目前停在 Phase 3A.1。三個資料敘事來源的選案與採納建議見[研究總結](research/phase-3a/SYNTHESIS.md)。本輪複查以[獨立稽核](research/phase-3a/INDEPENDENT_AUDIT.md)為準，先前[驗收稽核](research/phase-3a/AUDIT_REPORT.md)保留原判定。工作可從[按需載入規格](governance/CONTEXT_LOADING_PROTOCOL.md)、[規則索引](design-system/data-storytelling/RULE_INDEX.md)及[選圖指南](design-system/data-storytelling/CHART_SELECTION.md)開始。
+
+- [專案章程](governance/PROJECT_CHARTER.md)
+- [美學評分與判讀](governance/AESTHETIC_DNA.md)
+- [風格登錄](governance/STYLE_REGISTRY.md)
+- [研究方法](governance/RESEARCH_PROTOCOL.md)
+- [路線圖](ROADMAP.md)
+
+研究截圖是本機查核資料，受各來源的權利條件約束。Git 忽略證據目錄下的 PNG；來源、雜湊及追蹤狀態見[證據清單](research/phase-3a/EVIDENCE_MANIFEST.json)。
