@@ -1,0 +1,72 @@
+{
+  "initial": {
+    "scrollY": 0,
+    "scrollHeight": 16502,
+    "viewport": 900,
+    "headings": [
+      30,
+      0,
+      2653,
+      3749,
+      6013,
+      8380,
+      9404,
+      10479,
+      12393,
+      14240,
+      14204,
+      14933,
+      14897,
+      15301
+    ]
+  },
+  "intermediate": {
+    "scrollY": 640,
+    "isTrusted": true
+  },
+  "final": {
+    "scrollY": 640,
+    "scrollHeight": 15338,
+    "viewport": 900,
+    "headings": [
+      670,
+      640,
+      2653,
+      3749,
+      6013,
+      8380,
+      9446,
+      10520,
+      11161,
+      13076,
+      13040,
+      13769,
+      13733,
+      14137
+    ]
+  },
+  "classification": "interaction",
+  "event_scope": "product page",
+  "trigger": "wheel deltaY 640 CSS px",
+  "measurement_classification": "MEASURED",
+  "evidence_id": "CI01-C01-SCROLL",
+  "case_id": "CI01-C01",
+  "requested_url": "https://www.porsche.com/usa/models/911/911-gt3-models/911-gt3/",
+  "url": "https://www.porsche.com/usa/models/911/911-gt3-models/911-gt3/",
+  "redirect_destination": null,
+  "evidence_classification": "OBSERVED",
+  "capture_timestamp": "2026-12-28T09:35:51.077Z",
+  "browser": "Chrome/159.0.8154.113",
+  "viewport": {
+    "width": 1440,
+    "height": 900,
+    "dpr": 1
+  },
+  "capture_kind": "interaction",
+  "interaction_state": "after normal scroll",
+  "limitations": "單一桌面 Chrome 模擬 CSS 視窗、DPR 1；依地區、時間及網站狀態變動。Cookie 提示若出現，採必要 Cookie 的公開界面選項。",
+  "licensing": "第三方版權；僅本機查核，未確認可再散布",
+  "path": "CI01-PORSCHE/evidence/CI01-C01-SCROLL.png",
+  "measurement": "CI01-PORSCHE/measurements/CI01-C01-SCROLL.json",
+  "sha256": "2ae9b369548ff8dddb0b70b3d99c90756effa659d10ecaa8198a1bbeb1ddf569"
+}

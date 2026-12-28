@@ -1,0 +1,242 @@
+{
+  "url": "https://www.porsche.com/stories/mobility/porsche-models-explained-a-guide-to-the-porsche-range/",
+  "title": "Porsche models explained: a guide to the Porsche range",
+  "viewport": {
+    "width": 1024,
+    "height": 768,
+    "dpr": 1
+  },
+  "measurements": {
+    "hero": {
+      "classification": "MEASURED",
+      "selector": "main picture img",
+      "tag": "IMG",
+      "css": {
+        "fontFamily": "\"Porsche Next\", \"Arial Narrow\", Arial, \"Heiti SC\", SimHei, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "marginBlockStart": "0px",
+        "marginBlockEnd": "0px",
+        "display": "block",
+        "columnCount": "auto",
+        "gridTemplateColumns": "none",
+        "maxWidth": "none",
+        "paddingInlineStart": "0px",
+        "objectFit": "cover",
+        "objectPosition": "50% 50%",
+        "opacity": "1",
+        "transform": "none",
+        "transitionDuration": "0s",
+        "transitionDelay": "0s",
+        "transitionTimingFunction": "ease",
+        "animationDuration": "0s",
+        "animationDelay": "0s",
+        "animationTimingFunction": "ease"
+      },
+      "rect": {
+        "x": 36,
+        "y": 482.25,
+        "width": 952,
+        "height": 365.921875
+      }
+    },
+    "headline": {
+      "classification": "NOT_AVAILABLE"
+    },
+    "subheading": {
+      "classification": "NOT_AVAILABLE"
+    },
+    "body": {
+      "classification": "NOT_AVAILABLE"
+    },
+    "caption": {
+      "classification": "MEASURED",
+      "selector": "figcaption",
+      "tag": "FIGCAPTION",
+      "css": {
+        "fontFamily": "\"Porsche Next\", \"Arial Narrow\", Arial, \"Heiti SC\", SimHei, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "marginBlockStart": "0px",
+        "marginBlockEnd": "0px",
+        "display": "table-caption",
+        "columnCount": "auto",
+        "gridTemplateColumns": "none",
+        "maxWidth": "none",
+        "paddingInlineStart": "0px",
+        "objectFit": "fill",
+        "objectPosition": "50% 50%",
+        "opacity": "1",
+        "transform": "none",
+        "transitionDuration": "0s",
+        "transitionDelay": "0s",
+        "transitionTimingFunction": "ease",
+        "animationDuration": "0s",
+        "animationDelay": "0s",
+        "animationTimingFunction": "ease"
+      },
+      "rect": {
+        "x": 96.34375,
+        "y": 2210.34375,
+        "width": 831.3125,
+        "height": 44
+      }
+    },
+    "footnote": {
+      "classification": "NOT_AVAILABLE"
+    },
+    "article": {
+      "classification": "MEASURED",
+      "selector": "article",
+      "tag": "ARTICLE",
+      "css": {
+        "fontFamily": "\"Porsche Next\", \"Arial Narrow\", Arial, \"Heiti SC\", SimHei, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "marginBlockStart": "0px",
+        "marginBlockEnd": "0px",
+        "display": "block",
+        "columnCount": "auto",
+        "gridTemplateColumns": "none",
+        "maxWidth": "none",
+        "paddingInlineStart": "0px",
+        "objectFit": "fill",
+        "objectPosition": "50% 50%",
+        "opacity": "1",
+        "transform": "none",
+        "transitionDuration": "0s",
+        "transitionDelay": "0s",
+        "transitionTimingFunction": "ease",
+        "animationDuration": "0s",
+        "animationDelay": "0s",
+        "animationTimingFunction": "ease"
+      },
+      "rect": {
+        "x": 0,
+        "y": 176,
+        "width": 1024,
+        "height": 8004.453125
+      }
+    },
+    "navigation": {
+      "classification": "MEASURED",
+      "selector": "nav",
+      "tag": "NAV",
+      "css": {
+        "fontFamily": "\"Porsche Next\", \"Arial Narrow\", Arial, \"Heiti SC\", SimHei, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "marginBlockStart": "0px",
+        "marginBlockEnd": "0px",
+        "display": "block",
+        "columnCount": "auto",
+        "gridTemplateColumns": "none",
+        "maxWidth": "1536px",
+        "paddingInlineStart": "36px",
+        "objectFit": "fill",
+        "objectPosition": "50% 50%",
+        "opacity": "1",
+        "transform": "none",
+        "transitionDuration": "0s",
+        "transitionDelay": "0s",
+        "transitionTimingFunction": "ease",
+        "animationDuration": "0s",
+        "animationDelay": "0s",
+        "animationTimingFunction": "ease"
+      },
+      "rect": {
+        "x": 0,
+        "y": 76,
+        "width": 1024,
+        "height": 100
+      }
+    },
+    "table": {
+      "classification": "NOT_AVAILABLE"
+    },
+    "chart": {
+      "classification": "NOT_AVAILABLE"
+    },
+    "figure": {
+      "classification": "MEASURED",
+      "selector": "figure",
+      "tag": "FIGURE",
+      "css": {
+        "fontFamily": "\"Porsche Next\", \"Arial Narrow\", Arial, \"Heiti SC\", SimHei, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "marginBlockStart": "0px",
+        "marginBlockEnd": "0px",
+        "display": "table",
+        "columnCount": "auto",
+        "gridTemplateColumns": "none",
+        "maxWidth": "1536px",
+        "paddingInlineStart": "0px",
+        "objectFit": "fill",
+        "objectPosition": "50% 50%",
+        "opacity": "1",
+        "transform": "none",
+        "transitionDuration": "0s",
+        "transitionDelay": "0s",
+        "transitionTimingFunction": "ease",
+        "animationDuration": "0s",
+        "animationDelay": "0s",
+        "animationTimingFunction": "ease"
+      },
+      "rect": {
+        "x": 96.34375,
+        "y": 1624.171875,
+        "width": 831.3125,
+        "height": 630.171875
+      }
+    },
+    "callout": {
+      "classification": "NOT_AVAILABLE"
+    },
+    "summary": {
+      "classification": "NOT_AVAILABLE"
+    },
+    "control": {
+      "classification": "NOT_AVAILABLE"
+    }
+  },
+  "bodyLength": 6599,
+  "paragraphs": 0,
+  "scrollHeight": 9192,
+  "status": 200,
+  "evidence_id": "CI01-C02-T",
+  "case_id": "CI01-C02",
+  "requested_url": "https://www.porsche.com/stories/mobility/porsche-models-explained-a-guide-to-the-porsche-range/",
+  "redirect_destination": null,
+  "evidence_classification": "OBSERVED",
+  "capture_timestamp": "2026-12-28T09:35:46.965Z",
+  "browser": "Chrome/159.0.8154.113",
+  "classification": "representative",
+  "capture_kind": "representative",
+  "interaction_state": "initial viewport",
+  "limitations": "單一桌面 Chrome 模擬 CSS 視窗、DPR 1；依地區、時間及網站狀態變動。Cookie 提示若出現，採必要 Cookie 的公開界面選項。",
+  "licensing": "第三方版權；僅本機查核，未確認可再散布",
+  "path": "CI01-PORSCHE/evidence/CI01-C02-T.png",
+  "measurement": "CI01-PORSCHE/measurements/CI01-C02-T.json",
+  "sha256": "7e8ba92c220e9fcea4a202e92bd0dc6cafedd1e3825e71c5e2625c59036ca7fd"
+}

@@ -1,0 +1,6 @@
+# 原始證據索引
+
+[證據與量測索引](../../phase-3b/PT02-RAYCAST/EVIDENCE_INDEX.md) · [原清單](../../phase-3b/EVIDENCE_MANIFEST.json)
+
+- PT02-C01：PT02-C01-M、PT02-C01-D、PT02-C01-T、PT02-C01-SCROLL。
+- PT02-C02：PT02-C02-D、PT02-C02-T、PT02-C02-M。

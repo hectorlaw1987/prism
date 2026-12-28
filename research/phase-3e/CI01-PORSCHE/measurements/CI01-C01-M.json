@@ -1,0 +1,310 @@
+{
+  "url": "https://www.porsche.com/usa/models/911/911-gt3-models/911-gt3/",
+  "title": "Porsche 911 GT3 | Porsche USA",
+  "viewport": {
+    "width": 390,
+    "height": 844,
+    "dpr": 1
+  },
+  "measurements": {
+    "hero": {
+      "classification": "MEASURED",
+      "selector": "main picture img",
+      "tag": "IMG",
+      "css": {
+        "fontFamily": "\"Porsche Next\", \"Arial Narrow\", Arial, \"Heiti SC\", SimHei, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "marginBlockStart": "0px",
+        "marginBlockEnd": "0px",
+        "display": "block",
+        "columnCount": "auto",
+        "gridTemplateColumns": "none",
+        "maxWidth": "100%",
+        "paddingInlineStart": "0px",
+        "objectFit": "cover",
+        "objectPosition": "50% 50%",
+        "opacity": "1",
+        "transform": "none",
+        "transitionDuration": "0s",
+        "transitionDelay": "0s",
+        "transitionTimingFunction": "ease",
+        "animationDuration": "0s",
+        "animationDelay": "0s",
+        "animationTimingFunction": "ease"
+      },
+      "rect": {
+        "x": 29.4375,
+        "y": 2758.265625,
+        "width": 331.125,
+        "height": 496.6875
+      }
+    },
+    "headline": {
+      "classification": "MEASURED",
+      "selector": "main h1",
+      "tag": "H1",
+      "css": {
+        "fontFamily": "\"Porsche Next\", \"Arial Narrow\", Arial, \"Heiti SC\", SimHei, sans-serif",
+        "fontSize": "30.519px",
+        "fontWeight": "400",
+        "lineHeight": "40.3237px",
+        "letterSpacing": "normal",
+        "color": "rgb(1, 2, 5)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "marginBlockStart": "0px",
+        "marginBlockEnd": "0px",
+        "display": "block",
+        "columnCount": "auto",
+        "gridTemplateColumns": "none",
+        "maxWidth": "none",
+        "paddingInlineStart": "0px",
+        "objectFit": "fill",
+        "objectPosition": "50% 50%",
+        "opacity": "1",
+        "transform": "none",
+        "transitionDuration": "0s",
+        "transitionDelay": "0s",
+        "transitionTimingFunction": "ease",
+        "animationDuration": "0s",
+        "animationDelay": "0s",
+        "animationTimingFunction": "ease"
+      },
+      "rect": {
+        "x": 29.4375,
+        "y": 300.515625,
+        "width": 331.125,
+        "height": 40.328125
+      }
+    },
+    "subheading": {
+      "classification": "MEASURED",
+      "selector": "main h2",
+      "tag": "H2",
+      "css": {
+        "fontFamily": "\"Porsche Next\", \"Arial Narrow\", Arial, \"Heiti SC\", SimHei, sans-serif",
+        "fontSize": "23.346px",
+        "fontWeight": "400",
+        "lineHeight": "32.2575px",
+        "letterSpacing": "normal",
+        "color": "rgb(1, 2, 5)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "marginBlockStart": "0px",
+        "marginBlockEnd": "0px",
+        "display": "block",
+        "columnCount": "auto",
+        "gridTemplateColumns": "none",
+        "maxWidth": "none",
+        "paddingInlineStart": "0px",
+        "objectFit": "fill",
+        "objectPosition": "50% 50%",
+        "opacity": "1",
+        "transform": "none",
+        "transitionDuration": "0s",
+        "transitionDelay": "0s",
+        "transitionTimingFunction": "ease",
+        "animationDuration": "0s",
+        "animationDelay": "0s",
+        "animationTimingFunction": "ease"
+      },
+      "rect": {
+        "x": 33.71875,
+        "y": 16.875,
+        "width": 252.5625,
+        "height": 32.25
+      }
+    },
+    "body": {
+      "classification": "MEASURED",
+      "selector": "main p",
+      "tag": "P",
+      "css": {
+        "fontFamily": "\"Porsche Next\", \"Arial Narrow\", Arial, \"Heiti SC\", SimHei, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "lineHeight": "21.75px",
+        "letterSpacing": "normal",
+        "color": "rgba(17, 17, 19, 0.6)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "marginBlockStart": "0px",
+        "marginBlockEnd": "0px",
+        "display": "block",
+        "columnCount": "auto",
+        "gridTemplateColumns": "none",
+        "maxWidth": "none",
+        "paddingInlineStart": "0px",
+        "objectFit": "fill",
+        "objectPosition": "50% 50%",
+        "opacity": "1",
+        "transform": "none",
+        "transitionDuration": "0s",
+        "transitionDelay": "0s",
+        "transitionTimingFunction": "ease",
+        "animationDuration": "0s",
+        "animationDelay": "0s",
+        "animationTimingFunction": "ease"
+      },
+      "rect": {
+        "x": 29.4375,
+        "y": 706.34375,
+        "width": 331.125,
+        "height": 87
+      }
+    },
+    "caption": {
+      "classification": "NOT_AVAILABLE"
+    },
+    "footnote": {
+      "classification": "MEASURED",
+      "selector": "[class*=footnote i]",
+      "tag": "DIV",
+      "css": {
+        "fontFamily": "\"Porsche Next\", \"Arial Narrow\", Arial, \"Heiti SC\", SimHei, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "lineHeight": "21.75px",
+        "letterSpacing": "normal",
+        "color": "rgba(17, 17, 19, 0.6)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "marginBlockStart": "0px",
+        "marginBlockEnd": "0px",
+        "display": "block",
+        "columnCount": "auto",
+        "gridTemplateColumns": "none",
+        "maxWidth": "none",
+        "paddingInlineStart": "0px",
+        "objectFit": "fill",
+        "objectPosition": "50% 50%",
+        "opacity": "1",
+        "transform": "none",
+        "transitionDuration": "0s",
+        "transitionDelay": "0s",
+        "transitionTimingFunction": "ease",
+        "animationDuration": "0s",
+        "animationDelay": "0s",
+        "animationTimingFunction": "ease"
+      },
+      "rect": {
+        "x": 29.4375,
+        "y": 706.34375,
+        "width": 331.125,
+        "height": 87
+      }
+    },
+    "article": {
+      "classification": "MEASURED",
+      "selector": "article",
+      "tag": "ARTICLE",
+      "css": {
+        "fontFamily": "\"Porsche Next\", \"Arial Narrow\", Arial, \"Heiti SC\", SimHei, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "marginBlockStart": "0px",
+        "marginBlockEnd": "0px",
+        "display": "grid",
+        "columnCount": "auto",
+        "gridTemplateColumns": "16px 220px 16px",
+        "maxWidth": "none",
+        "paddingInlineStart": "0px",
+        "objectFit": "fill",
+        "objectPosition": "50% 50%",
+        "opacity": "1",
+        "transform": "none",
+        "transitionDuration": "0s",
+        "transitionDelay": "0s",
+        "transitionTimingFunction": "ease",
+        "animationDuration": "0s",
+        "animationDelay": "0s",
+        "animationTimingFunction": "ease"
+      },
+      "rect": {
+        "x": 21.581253051757812,
+        "y": 9013.15625,
+        "width": 157.125,
+        "height": 846.578125
+      }
+    },
+    "navigation": {
+      "classification": "NOT_AVAILABLE"
+    },
+    "table": {
+      "classification": "NOT_AVAILABLE"
+    },
+    "chart": {
+      "classification": "NOT_AVAILABLE"
+    },
+    "figure": {
+      "classification": "NOT_AVAILABLE"
+    },
+    "callout": {
+      "classification": "NOT_AVAILABLE"
+    },
+    "summary": {
+      "classification": "NOT_AVAILABLE"
+    },
+    "control": {
+      "classification": "MEASURED",
+      "selector": "main button",
+      "tag": "BUTTON",
+      "css": {
+        "fontFamily": "\"Porsche Next\", \"Arial Narrow\", Arial, \"Heiti SC\", SimHei, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "color": "rgb(1, 2, 5)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "marginBlockStart": "0px",
+        "marginBlockEnd": "0px",
+        "display": "block",
+        "columnCount": "auto",
+        "gridTemplateColumns": "none",
+        "maxWidth": "none",
+        "paddingInlineStart": "12px",
+        "objectFit": "fill",
+        "objectPosition": "50% 50%",
+        "opacity": "1",
+        "transform": "none",
+        "transitionDuration": "0.25s",
+        "transitionDelay": "0s",
+        "transitionTimingFunction": "cubic-bezier(0.25, 0.1, 0.25, 1)",
+        "animationDuration": "0s",
+        "animationDelay": "0s",
+        "animationTimingFunction": "ease"
+      },
+      "rect": {
+        "x": 36.71875,
+        "y": 86.875,
+        "width": 67.15625,
+        "height": 30
+      }
+    }
+  },
+  "bodyLength": 6904,
+  "paragraphs": 7,
+  "scrollHeight": 13599,
+  "status": 200,
+  "evidence_id": "CI01-C01-M",
+  "case_id": "CI01-C01",
+  "requested_url": "https://www.porsche.com/usa/models/911/911-gt3-models/911-gt3/",
+  "redirect_destination": null,
+  "evidence_classification": "OBSERVED",
+  "capture_timestamp": "2026-12-28T09:35:48.474Z",
+  "browser": "Chrome/159.0.8154.113",
+  "classification": "representative",
+  "capture_kind": "representative",
+  "interaction_state": "initial viewport",
+  "limitations": "單一桌面 Chrome 模擬 CSS 視窗、DPR 1；依地區、時間及網站狀態變動。Cookie 提示若出現，採必要 Cookie 的公開界面選項。",
+  "licensing": "第三方版權；僅本機查核，未確認可再散布",
+  "path": "CI01-PORSCHE/evidence/CI01-C01-M.png",
+  "measurement": "CI01-PORSCHE/measurements/CI01-C01-M.json",
+  "sha256": "3d4def8fcd1645475fabd8130d069e6c3f09a3a2878d2289546eda3e867b277a"
+}
