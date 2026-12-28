@@ -1,0 +1,189 @@
+{
+  "url": "https://www.kinfolk.com/stories/essay-think-again/",
+  "title": "Essay: Think Again - Kinfolk",
+  "viewport": {
+    "width": 1024,
+    "height": 768,
+    "dpr": 1
+  },
+  "measurements": {
+    "headline": {
+      "classification": "MEASURED",
+      "selector": "main h1",
+      "tag": "H1",
+      "css": {
+        "fontFamily": "Kinfolk-Serif-Deck, serif",
+        "fontSize": "27.2883px",
+        "fontWeight": "400",
+        "lineHeight": "32.4048px",
+        "letterSpacing": "-0.136441px",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "marginBlockStart": "0px",
+        "marginBlockEnd": "17.0193px",
+        "display": "grid",
+        "columnCount": "auto",
+        "gridTemplateColumns": "[full-start] 14px [content-start] 20.6562px 20.6562px 20.6562px 20.6562px 20.6562px 20.6562px 20.6562px 20.6562px 20.6562px 20.6562px 20.6562px 20.6562px 20.6562px 20.6562px 20.6562px 20.6562px 20.6562px 20.6562px 20.6562px 20.6562px 20.6562px 20.6562px 20.6562px 20.6562px [content-end] 14px [full-end]",
+        "maxWidth": "none",
+        "paddingInlineStart": "0px"
+      },
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 1024,
+        "height": 359.046875
+      }
+    },
+    "subheading": {
+      "classification": "NOT_AVAILABLE"
+    },
+    "body": {
+      "classification": "MEASURED",
+      "selector": "article p",
+      "tag": "P",
+      "css": {
+        "fontFamily": "Kinfolk-Sans, sans-serif",
+        "fontSize": "13.6538px",
+        "fontWeight": "400",
+        "lineHeight": "18.205px",
+        "letterSpacing": "0.136538px",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "marginBlockStart": "0px",
+        "marginBlockEnd": "0px",
+        "display": "block",
+        "columnCount": "auto",
+        "gridTemplateColumns": "none",
+        "maxWidth": "none",
+        "paddingInlineStart": "0px"
+      },
+      "rect": {
+        "x": 34,
+        "y": 376.0625,
+        "width": 60.359375,
+        "height": 18.203125
+      }
+    },
+    "caption": {
+      "classification": "NOT_AVAILABLE"
+    },
+    "footnote": {
+      "classification": "MEASURED",
+      "selector": "[class*=footnote i]",
+      "tag": "SECTION",
+      "css": {
+        "fontFamily": "Kinfolk-Serif-Text, serif",
+        "fontSize": "17.3076px",
+        "fontWeight": "400",
+        "lineHeight": "25.9613px",
+        "letterSpacing": "normal",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "marginBlockStart": "0px",
+        "marginBlockEnd": "0px",
+        "display": "grid",
+        "columnCount": "auto",
+        "gridTemplateColumns": "[full-start] 14px [content-start] 20.6562px 20.6562px 20.6562px 20.6562px 20.6562px 20.6562px 20.6562px 20.6562px 20.6562px 20.6562px 20.6562px 20.6562px 20.6562px 20.6562px 20.6562px 20.6562px 20.6562px 20.6562px 20.6562px 20.6562px 20.6562px 20.6562px 20.6562px 20.6562px [content-end] 14px [full-end]",
+        "maxWidth": "none",
+        "paddingInlineStart": "0px"
+      },
+      "rect": {
+        "x": 0,
+        "y": 460.796875,
+        "width": 1024,
+        "height": 986.9375
+      }
+    },
+    "article": {
+      "classification": "MEASURED",
+      "selector": "article",
+      "tag": "ARTICLE",
+      "css": {
+        "fontFamily": "Kinfolk-Serif-Text, serif",
+        "fontSize": "17.3076px",
+        "fontWeight": "400",
+        "lineHeight": "25.9613px",
+        "letterSpacing": "normal",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgb(216, 212, 209)",
+        "marginBlockStart": "0px",
+        "marginBlockEnd": "0px",
+        "display": "block",
+        "columnCount": "auto",
+        "gridTemplateColumns": "none",
+        "maxWidth": "none",
+        "paddingInlineStart": "0px"
+      },
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 1024,
+        "height": 1447.734375
+      }
+    },
+    "navigation": {
+      "classification": "MEASURED",
+      "selector": "nav",
+      "tag": "NAV",
+      "css": {
+        "fontFamily": "Kinfolk-Serif-Text, serif",
+        "fontSize": "17.3076px",
+        "fontWeight": "400",
+        "lineHeight": "25.9613px",
+        "letterSpacing": "normal",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "marginBlockStart": "0px",
+        "marginBlockEnd": "0px",
+        "display": "block",
+        "columnCount": "auto",
+        "gridTemplateColumns": "none",
+        "maxWidth": "none",
+        "paddingInlineStart": "0px"
+      },
+      "rect": {
+        "x": 522,
+        "y": 85.328125,
+        "width": 224,
+        "height": 121.21875
+      }
+    },
+    "table": {
+      "classification": "NOT_AVAILABLE"
+    },
+    "chart": {
+      "classification": "NOT_AVAILABLE"
+    },
+    "figure": {
+      "classification": "NOT_AVAILABLE"
+    },
+    "callout": {
+      "classification": "NOT_AVAILABLE"
+    },
+    "summary": {
+      "classification": "NOT_AVAILABLE"
+    },
+    "control": {
+      "classification": "NOT_AVAILABLE"
+    }
+  },
+  "bodyLength": 3205,
+  "paragraphs": 3,
+  "scrollHeight": 3123,
+  "status": 200,
+  "evidence_id": "IE01-C01-T",
+  "case_id": "IE01-C01",
+  "requested_url": "https://www.kinfolk.com/stories/essay-think-again/",
+  "redirect_destination": null,
+  "capture_timestamp": "2026-12-28T08:39:22.679Z",
+  "browser": "Chrome/159.0.8154.113",
+  "classification": "representative",
+  "capture_kind": "representative",
+  "interaction_state": "initial viewport",
+  "limitations": "單一桌面 Headless Chrome 模擬 CSS 視窗；DPR 1；依網路、地區、網站版本與時間變動。計算樣式未必等於最終像素。",
+  "licensing": "第三方版權；僅本機查核，未確認可再散布",
+  "path": "IE01-KINFOLK/evidence/IE01-C01-T.png",
+  "measurement": "IE01-KINFOLK/measurements/IE01-C01-T.json",
+  "sha256": "a82ea6d892865e7f097b252e48fac2bdb45c559ba9cbd637bb0bca9c2383ad8c",
+  "evidence_classification": "OBSERVED"
+}

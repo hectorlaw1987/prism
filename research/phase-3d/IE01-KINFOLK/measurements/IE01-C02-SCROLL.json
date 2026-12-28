@@ -1,0 +1,39 @@
+{
+  "initial": {
+    "scrollY": 0,
+    "scrollHeight": 3730,
+    "viewport": 900,
+    "headings": []
+  },
+  "intermediate": null,
+  "final": {
+    "scrollY": 640,
+    "scrollHeight": 3778,
+    "viewport": 900,
+    "headings": []
+  },
+  "classification": "interaction",
+  "event_scope": "product page",
+  "trigger": "scrollBy 640 CSS px",
+  "evidence_id": "IE01-C02-SCROLL",
+  "case_id": "IE01-C02",
+  "requested_url": "https://www.kinfolk.com/stories/point-of-view-11/",
+  "url": "https://www.kinfolk.com/stories/point-of-view-11/",
+  "redirect_destination": null,
+  "capture_timestamp": "2026-12-28T08:44:02.309Z",
+  "browser": "Chrome/159.0.8154.113",
+  "viewport": {
+    "width": 1440,
+    "height": 900,
+    "dpr": 1
+  },
+  "capture_kind": "interaction",
+  "interaction_state": "after normal scroll",
+  "limitations": "單一桌面 Headless Chrome 模擬 CSS 視窗；DPR 1；依網路、地區、網站版本與時間變動。計算樣式未必等於最終像素。",
+  "licensing": "第三方版權；僅本機查核，未確認可再散布",
+  "path": "IE01-KINFOLK/evidence/IE01-C02-SCROLL.png",
+  "measurement": "IE01-KINFOLK/measurements/IE01-C02-SCROLL.json",
+  "sha256": "82f4b27b4d905fc3628e525f3f7b1cc646126411520a2d23baf4d2e995e189ca",
+  "evidence_classification": "OBSERVED",
+  "measurement_classification": "MEASURED"
+}

@@ -1,0 +1,165 @@
+{
+  "url": "https://www.kinfolk.com/stories/point-of-view-11/",
+  "title": "Point of View - Kinfolk",
+  "viewport": {
+    "width": 1440,
+    "height": 900,
+    "dpr": 1
+  },
+  "measurements": {
+    "headline": {
+      "classification": "MEASURED",
+      "selector": "main h1",
+      "tag": "H1",
+      "css": {
+        "fontFamily": "Kinfolk-Serif-Deck, serif",
+        "fontSize": "32px",
+        "fontWeight": "400",
+        "lineHeight": "38px",
+        "letterSpacing": "-0.16px",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "marginBlockStart": "0px",
+        "marginBlockEnd": "0px",
+        "display": "block",
+        "columnCount": "auto",
+        "gridTemplateColumns": "none",
+        "maxWidth": "none",
+        "paddingInlineStart": "0px"
+      },
+      "rect": {
+        "x": 34,
+        "y": 285,
+        "width": 1372,
+        "height": 76
+      }
+    },
+    "subheading": {
+      "classification": "NOT_AVAILABLE"
+    },
+    "body": {
+      "classification": "MEASURED",
+      "selector": "article p",
+      "tag": "P",
+      "css": {
+        "fontFamily": "Kinfolk-Serif-Text, serif",
+        "fontSize": "20px",
+        "fontWeight": "400",
+        "lineHeight": "30px",
+        "letterSpacing": "normal",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "marginBlockStart": "0px",
+        "marginBlockEnd": "30px",
+        "display": "block",
+        "columnCount": "auto",
+        "gridTemplateColumns": "none",
+        "maxWidth": "none",
+        "paddingInlineStart": "0px"
+      },
+      "rect": {
+        "x": 730,
+        "y": 694.96875,
+        "width": 676,
+        "height": 210
+      }
+    },
+    "caption": {
+      "classification": "NOT_AVAILABLE"
+    },
+    "footnote": {
+      "classification": "NOT_AVAILABLE"
+    },
+    "article": {
+      "classification": "MEASURED",
+      "selector": "article",
+      "tag": "ARTICLE",
+      "css": {
+        "fontFamily": "Kinfolk-Serif-Text, serif",
+        "fontSize": "20px",
+        "fontWeight": "400",
+        "lineHeight": "30px",
+        "letterSpacing": "normal",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "marginBlockStart": "0px",
+        "marginBlockEnd": "0px",
+        "display": "block",
+        "columnCount": "auto",
+        "gridTemplateColumns": "none",
+        "maxWidth": "none",
+        "paddingInlineStart": "0px"
+      },
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 2064.96875
+      }
+    },
+    "navigation": {
+      "classification": "MEASURED",
+      "selector": "nav",
+      "tag": "NAV",
+      "css": {
+        "fontFamily": "Kinfolk-Serif-Text, serif",
+        "fontSize": "20px",
+        "fontWeight": "400",
+        "lineHeight": "30px",
+        "letterSpacing": "normal",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "marginBlockStart": "0px",
+        "marginBlockEnd": "0px",
+        "display": "block",
+        "columnCount": "auto",
+        "gridTemplateColumns": "none",
+        "maxWidth": "none",
+        "paddingInlineStart": "0px"
+      },
+      "rect": {
+        "x": 730,
+        "y": 120,
+        "width": 328,
+        "height": 131.90625
+      }
+    },
+    "table": {
+      "classification": "NOT_AVAILABLE"
+    },
+    "chart": {
+      "classification": "NOT_AVAILABLE"
+    },
+    "figure": {
+      "classification": "NOT_AVAILABLE"
+    },
+    "callout": {
+      "classification": "NOT_AVAILABLE"
+    },
+    "summary": {
+      "classification": "NOT_AVAILABLE"
+    },
+    "control": {
+      "classification": "NOT_AVAILABLE"
+    }
+  },
+  "bodyLength": 3778,
+  "paragraphs": 6,
+  "scrollHeight": 3778,
+  "status": 200,
+  "evidence_id": "IE01-C02-D",
+  "case_id": "IE01-C02",
+  "requested_url": "https://www.kinfolk.com/stories/point-of-view-11/",
+  "redirect_destination": null,
+  "capture_timestamp": "2026-12-28T08:43:59.262Z",
+  "browser": "Chrome/159.0.8154.113",
+  "classification": "representative",
+  "capture_kind": "representative",
+  "interaction_state": "initial viewport",
+  "limitations": "單一桌面 Headless Chrome 模擬 CSS 視窗；DPR 1；依網路、地區、網站版本與時間變動。計算樣式未必等於最終像素。",
+  "licensing": "第三方版權；僅本機查核，未確認可再散布",
+  "path": "IE01-KINFOLK/evidence/IE01-C02-D.png",
+  "measurement": "IE01-KINFOLK/measurements/IE01-C02-D.json",
+  "sha256": "20b34e3315e83b2f80fa4c4df8685fad27cd818f52c8c4689a99fc8a39ee6f78",
+  "evidence_classification": "OBSERVED"
+}

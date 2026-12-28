@@ -1,0 +1,1402 @@
+{
+  "style": "S04",
+  "schema_version": 2,
+  "reference_syntax": "semantic theme ref -> primitive; component slot ref -> semantic; componentRef -> identical component binding",
+  "themes": [
+    "light",
+    "dark"
+  ],
+  "primitive": {
+    "color.hex.f9f6ef": {
+      "value": "#F9F6EF",
+      "classification": "PROPOSED"
+    },
+    "color.hex.1f1b16": {
+      "value": "#1F1B16",
+      "classification": "PROPOSED"
+    },
+    "color.hex.fffdf8": {
+      "value": "#FFFDF8",
+      "classification": "PROPOSED"
+    },
+    "color.hex.27221c": {
+      "value": "#27221C",
+      "classification": "PROPOSED"
+    },
+    "color.hex.f1ebdf": {
+      "value": "#F1EBDF",
+      "classification": "PROPOSED"
+    },
+    "color.hex.302921": {
+      "value": "#302921",
+      "classification": "PROPOSED"
+    },
+    "color.hex.28231c": {
+      "value": "#28231C",
+      "classification": "PROPOSED"
+    },
+    "color.hex.fff5e5": {
+      "value": "#FFF5E5",
+      "classification": "PROPOSED"
+    },
+    "color.hex.554d41": {
+      "value": "#554D41",
+      "classification": "PROPOSED"
+    },
+    "color.hex.cec0ab": {
+      "value": "#CEC0AB",
+      "classification": "PROPOSED"
+    },
+    "color.hex.d1c8b5": {
+      "value": "#D1C8B5",
+      "classification": "PROPOSED"
+    },
+    "color.hex.544838": {
+      "value": "#544838",
+      "classification": "PROPOSED"
+    },
+    "color.hex.756958": {
+      "value": "#756958",
+      "classification": "PROPOSED"
+    },
+    "color.hex.a49479": {
+      "value": "#A49479",
+      "classification": "PROPOSED"
+    },
+    "color.hex.7a4029": {
+      "value": "#7A4029",
+      "classification": "PROPOSED"
+    },
+    "color.hex.ffc79e": {
+      "value": "#FFC79E",
+      "classification": "PROPOSED"
+    },
+    "color.hex.8e291f": {
+      "value": "#8E291F",
+      "classification": "PROPOSED"
+    },
+    "color.hex.ffb3a8": {
+      "value": "#FFB3A8",
+      "classification": "PROPOSED"
+    },
+    "color.hex.286149": {
+      "value": "#286149",
+      "classification": "PROPOSED"
+    },
+    "color.hex.a6ddc0": {
+      "value": "#A6DDC0",
+      "classification": "PROPOSED"
+    },
+    "color.hex.704a0c": {
+      "value": "#704A0C",
+      "classification": "PROPOSED"
+    },
+    "color.hex.f6d194": {
+      "value": "#F6D194",
+      "classification": "PROPOSED"
+    },
+    "color.hex.214f67": {
+      "value": "#214F67",
+      "classification": "PROPOSED"
+    },
+    "color.hex.a9dbf4": {
+      "value": "#A9DBF4",
+      "classification": "PROPOSED"
+    },
+    "color.hex.733b27": {
+      "value": "#733B27",
+      "classification": "PROPOSED"
+    },
+    "color.hex.f6c09b": {
+      "value": "#F6C09B",
+      "classification": "PROPOSED"
+    },
+    "color.hex.63301f": {
+      "value": "#63301F",
+      "classification": "PROPOSED"
+    },
+    "color.hex.ffd2b1": {
+      "value": "#FFD2B1",
+      "classification": "PROPOSED"
+    },
+    "color.hex.512619": {
+      "value": "#512619",
+      "classification": "PROPOSED"
+    },
+    "color.hex.ffdbbf": {
+      "value": "#FFDBBF",
+      "classification": "PROPOSED"
+    },
+    "color.hex.ffffff": {
+      "value": "#FFFFFF",
+      "classification": "PROPOSED"
+    },
+    "color.hex.302015": {
+      "value": "#302015",
+      "classification": "PROPOSED"
+    },
+    "color.hex.f4eadb": {
+      "value": "#F4EADB",
+      "classification": "PROPOSED"
+    },
+    "color.hex.34291f": {
+      "value": "#34291F",
+      "classification": "PROPOSED"
+    },
+    "color.hex.ebddcb": {
+      "value": "#EBDDCB",
+      "classification": "PROPOSED"
+    },
+    "color.hex.433329": {
+      "value": "#433329",
+      "classification": "PROPOSED"
+    },
+    "color.hex.e1d0ba": {
+      "value": "#E1D0BA",
+      "classification": "PROPOSED"
+    },
+    "color.hex.503a2b": {
+      "value": "#503A2B",
+      "classification": "PROPOSED"
+    },
+    "color.hex.eedcca": {
+      "value": "#EEDCCA",
+      "classification": "PROPOSED"
+    },
+    "color.hex.4e3829": {
+      "value": "#4E3829",
+      "classification": "PROPOSED"
+    },
+    "color.hex.756d61": {
+      "value": "#756D61",
+      "classification": "PROPOSED"
+    },
+    "color.hex.b8a88e": {
+      "value": "#B8A88E",
+      "classification": "PROPOSED"
+    },
+    "color.hex.e5ded2": {
+      "value": "#E5DED2",
+      "classification": "PROPOSED"
+    },
+    "color.hex.3b3227": {
+      "value": "#3B3227",
+      "classification": "PROPOSED"
+    },
+    "typography.heading.hero": {
+      "value": {
+        "size": "clamp(2rem,5vw,4.2rem)",
+        "lineHeight": 1.14,
+        "weight": 600
+      },
+      "classification": "PROPOSED"
+    },
+    "typography.heading.section": {
+      "value": {
+        "size": "clamp(1.35rem,2.6vw,2rem)",
+        "lineHeight": 1.28,
+        "weight": 650
+      },
+      "classification": "PROPOSED"
+    },
+    "typography.body": {
+      "value": {
+        "size": "1.125rem",
+        "lineHeight": 1.7,
+        "weight": 400
+      },
+      "classification": "PROPOSED"
+    },
+    "typography.caption": {
+      "value": {
+        "size": "0.875rem",
+        "lineHeight": 1.5,
+        "weight": 450
+      },
+      "classification": "PROPOSED"
+    },
+    "typography.family.latin": {
+      "value": "Georgia, Cambria, serif",
+      "classification": "PROPOSED"
+    },
+    "typography.family.numeric": {
+      "value": "system-ui, sans-serif",
+      "classification": "PROPOSED"
+    },
+    "typography.family.zhHant": {
+      "value": "\"Noto Serif TC\", \"Songti TC\", \"PMingLiU\", serif",
+      "classification": "PROPOSED"
+    },
+    "typography.family.zhHans": {
+      "value": "\"Noto Serif SC\", \"Songti SC\", \"SimSun\", serif",
+      "classification": "PROPOSED"
+    },
+    "spacing.micro": {
+      "value": "4px",
+      "classification": "PROPOSED"
+    },
+    "spacing.inline": {
+      "value": "8px",
+      "classification": "PROPOSED"
+    },
+    "spacing.block": {
+      "value": "16px",
+      "classification": "PROPOSED"
+    },
+    "spacing.panel": {
+      "value": "1.5rem",
+      "classification": "PROPOSED"
+    },
+    "spacing.section": {
+      "value": "4rem",
+      "classification": "PROPOSED"
+    },
+    "sizing.control": {
+      "value": "40px",
+      "classification": "PROPOSED"
+    },
+    "sizing.targetPreferred": {
+      "value": "44px",
+      "classification": "PROPOSED"
+    },
+    "layout.contentMax": {
+      "value": "76rem",
+      "classification": "PROPOSED"
+    },
+    "layout.proseMax": {
+      "value": "66ch",
+      "classification": "PROPOSED"
+    },
+    "layout.desktopColumns": {
+      "value": 12,
+      "classification": "PROPOSED"
+    },
+    "layout.tabletColumns": {
+      "value": 8,
+      "classification": "PROPOSED"
+    },
+    "layout.mobileColumns": {
+      "value": 4,
+      "classification": "PROPOSED"
+    },
+    "layout.slideSafe": {
+      "value": "5%",
+      "classification": "PROPOSED"
+    },
+    "radius.control": {
+      "value": "3px",
+      "classification": "PROPOSED"
+    },
+    "radius.panel": {
+      "value": "2px",
+      "classification": "PROPOSED"
+    },
+    "border.default": {
+      "value": "1px",
+      "classification": "PROPOSED"
+    },
+    "motion.duration.fast": {
+      "value": "120ms",
+      "classification": "PROPOSED"
+    },
+    "motion.duration.standard": {
+      "value": "160ms",
+      "classification": "PROPOSED"
+    },
+    "motion.duration.entrance": {
+      "value": "0ms",
+      "classification": "PROPOSED"
+    },
+    "motion.easing.exit": {
+      "value": "ease-out",
+      "classification": "PROPOSED"
+    },
+    "breakpoint.compact": {
+      "value": "44rem",
+      "classification": "PROPOSED"
+    },
+    "breakpoint.wide": {
+      "value": "70rem",
+      "classification": "PROPOSED"
+    },
+    "typography.heading.slide": {
+      "value": {
+        "size": "clamp(2rem,3.8vw,3.5rem)",
+        "lineHeight": 1.16,
+        "weight": 650
+      },
+      "classification": "PROPOSED"
+    },
+    "typography.heading.scroll": {
+      "value": {
+        "size": "clamp(1.75rem,3.4vw,3rem)",
+        "lineHeight": 1.24,
+        "weight": 650
+      },
+      "classification": "PROPOSED"
+    },
+    "typography.family.zhHantHK": {
+      "value": "\"Noto Serif HK\", \"Songti TC\", serif",
+      "classification": "PROPOSED"
+    },
+    "typography.family.ja": {
+      "value": "\"Noto Serif JP\", \"Hiragino Mincho ProN\", \"Yu Mincho\", serif",
+      "classification": "PROPOSED"
+    },
+    "typography.family.ko": {
+      "value": "\"Noto Serif KR\", Batang, serif",
+      "classification": "PROPOSED"
+    },
+    "layout.proseMaxCJK": {
+      "value": "38ic",
+      "classification": "PROPOSED"
+    },
+    "layout.noteMax": {
+      "value": "17rem",
+      "classification": "PROPOSED"
+    }
+  },
+  "semantic": {
+    "color.background.primary": {
+      "classification": "PROPOSED",
+      "light": {
+        "ref": "color.hex.f9f6ef"
+      },
+      "dark": {
+        "ref": "color.hex.1f1b16"
+      }
+    },
+    "color.surface.primary": {
+      "classification": "PROPOSED",
+      "light": {
+        "ref": "color.hex.fffdf8"
+      },
+      "dark": {
+        "ref": "color.hex.27221c"
+      }
+    },
+    "color.surface.elevated": {
+      "classification": "PROPOSED",
+      "light": {
+        "ref": "color.hex.f1ebdf"
+      },
+      "dark": {
+        "ref": "color.hex.302921"
+      }
+    },
+    "color.text.primary": {
+      "classification": "PROPOSED",
+      "light": {
+        "ref": "color.hex.28231c"
+      },
+      "dark": {
+        "ref": "color.hex.fff5e5"
+      }
+    },
+    "color.text.secondary": {
+      "classification": "PROPOSED",
+      "light": {
+        "ref": "color.hex.554d41"
+      },
+      "dark": {
+        "ref": "color.hex.cec0ab"
+      }
+    },
+    "color.border.subtle": {
+      "classification": "PROPOSED",
+      "light": {
+        "ref": "color.hex.d1c8b5"
+      },
+      "dark": {
+        "ref": "color.hex.544838"
+      }
+    },
+    "color.border.control": {
+      "classification": "PROPOSED",
+      "light": {
+        "ref": "color.hex.756958"
+      },
+      "dark": {
+        "ref": "color.hex.a49479"
+      }
+    },
+    "color.accent.primary": {
+      "classification": "PROPOSED",
+      "light": {
+        "ref": "color.hex.7a4029"
+      },
+      "dark": {
+        "ref": "color.hex.ffc79e"
+      }
+    },
+    "color.semantic.negative": {
+      "classification": "PROPOSED",
+      "light": {
+        "ref": "color.hex.8e291f"
+      },
+      "dark": {
+        "ref": "color.hex.ffb3a8"
+      }
+    },
+    "color.semantic.positive": {
+      "classification": "PROPOSED",
+      "light": {
+        "ref": "color.hex.286149"
+      },
+      "dark": {
+        "ref": "color.hex.a6ddc0"
+      }
+    },
+    "color.semantic.warning": {
+      "classification": "PROPOSED",
+      "light": {
+        "ref": "color.hex.704a0c"
+      },
+      "dark": {
+        "ref": "color.hex.f6d194"
+      }
+    },
+    "color.semantic.information": {
+      "classification": "PROPOSED",
+      "light": {
+        "ref": "color.hex.214f67"
+      },
+      "dark": {
+        "ref": "color.hex.a9dbf4"
+      }
+    },
+    "color.action.primary.fill": {
+      "classification": "PROPOSED",
+      "light": {
+        "ref": "color.hex.733b27"
+      },
+      "dark": {
+        "ref": "color.hex.f6c09b"
+      }
+    },
+    "color.action.primary.hover": {
+      "classification": "PROPOSED",
+      "light": {
+        "ref": "color.hex.63301f"
+      },
+      "dark": {
+        "ref": "color.hex.ffd2b1"
+      }
+    },
+    "color.action.primary.active": {
+      "classification": "PROPOSED",
+      "light": {
+        "ref": "color.hex.512619"
+      },
+      "dark": {
+        "ref": "color.hex.ffdbbf"
+      }
+    },
+    "color.action.primary.text": {
+      "classification": "PROPOSED",
+      "light": {
+        "ref": "color.hex.ffffff"
+      },
+      "dark": {
+        "ref": "color.hex.302015"
+      }
+    },
+    "color.action.secondary.fill": {
+      "classification": "PROPOSED",
+      "light": {
+        "ref": "color.hex.f4eadb"
+      },
+      "dark": {
+        "ref": "color.hex.34291f"
+      }
+    },
+    "color.action.secondary.hover": {
+      "classification": "PROPOSED",
+      "light": {
+        "ref": "color.hex.ebddcb"
+      },
+      "dark": {
+        "ref": "color.hex.433329"
+      }
+    },
+    "color.action.secondary.active": {
+      "classification": "PROPOSED",
+      "light": {
+        "ref": "color.hex.e1d0ba"
+      },
+      "dark": {
+        "ref": "color.hex.503a2b"
+      }
+    },
+    "color.state.selected.fill": {
+      "classification": "PROPOSED",
+      "light": {
+        "ref": "color.hex.eedcca"
+      },
+      "dark": {
+        "ref": "color.hex.4e3829"
+      }
+    },
+    "color.state.disabled.text": {
+      "classification": "PROPOSED",
+      "light": {
+        "ref": "color.hex.756d61"
+      },
+      "dark": {
+        "ref": "color.hex.b8a88e"
+      }
+    },
+    "color.state.disabled.fill": {
+      "classification": "PROPOSED",
+      "light": {
+        "ref": "color.hex.e5ded2"
+      },
+      "dark": {
+        "ref": "color.hex.3b3227"
+      }
+    },
+    "color.focus.indicator": {
+      "classification": "PROPOSED",
+      "light": {
+        "ref": "color.hex.7a4029"
+      },
+      "dark": {
+        "ref": "color.hex.ffc79e"
+      }
+    },
+    "color.chart.surface": {
+      "classification": "PROPOSED",
+      "light": {
+        "ref": "color.hex.fffdf8"
+      },
+      "dark": {
+        "ref": "color.hex.27221c"
+      }
+    },
+    "color.chart.text": {
+      "classification": "PROPOSED",
+      "light": {
+        "ref": "color.hex.28231c"
+      },
+      "dark": {
+        "ref": "color.hex.fff5e5"
+      }
+    },
+    "color.chart.grid": {
+      "classification": "PROPOSED",
+      "light": {
+        "ref": "color.hex.d1c8b5"
+      },
+      "dark": {
+        "ref": "color.hex.544838"
+      }
+    },
+    "color.chart.reference": {
+      "classification": "PROPOSED",
+      "light": {
+        "ref": "color.hex.756958"
+      },
+      "dark": {
+        "ref": "color.hex.a49479"
+      }
+    },
+    "color.tooltip.surface": {
+      "classification": "PROPOSED",
+      "light": {
+        "ref": "color.hex.f1ebdf"
+      },
+      "dark": {
+        "ref": "color.hex.302921"
+      }
+    },
+    "color.tooltip.text": {
+      "classification": "PROPOSED",
+      "light": {
+        "ref": "color.hex.28231c"
+      },
+      "dark": {
+        "ref": "color.hex.fff5e5"
+      }
+    },
+    "color.tooltip.border": {
+      "classification": "PROPOSED",
+      "light": {
+        "ref": "color.hex.756958"
+      },
+      "dark": {
+        "ref": "color.hex.a49479"
+      }
+    },
+    "typography.heading.hero": {
+      "classification": "PROPOSED",
+      "light": {
+        "ref": "typography.heading.hero"
+      },
+      "dark": {
+        "ref": "typography.heading.hero"
+      }
+    },
+    "typography.heading.section": {
+      "classification": "PROPOSED",
+      "light": {
+        "ref": "typography.heading.section"
+      },
+      "dark": {
+        "ref": "typography.heading.section"
+      }
+    },
+    "typography.body": {
+      "classification": "PROPOSED",
+      "light": {
+        "ref": "typography.body"
+      },
+      "dark": {
+        "ref": "typography.body"
+      }
+    },
+    "typography.caption": {
+      "classification": "PROPOSED",
+      "light": {
+        "ref": "typography.caption"
+      },
+      "dark": {
+        "ref": "typography.caption"
+      }
+    },
+    "typography.family.latin": {
+      "classification": "PROPOSED",
+      "light": {
+        "ref": "typography.family.latin"
+      },
+      "dark": {
+        "ref": "typography.family.latin"
+      }
+    },
+    "typography.family.numeric": {
+      "classification": "PROPOSED",
+      "light": {
+        "ref": "typography.family.numeric"
+      },
+      "dark": {
+        "ref": "typography.family.numeric"
+      }
+    },
+    "typography.family.zhHant": {
+      "classification": "PROPOSED",
+      "light": {
+        "ref": "typography.family.zhHant"
+      },
+      "dark": {
+        "ref": "typography.family.zhHant"
+      }
+    },
+    "typography.family.zhHans": {
+      "classification": "PROPOSED",
+      "light": {
+        "ref": "typography.family.zhHans"
+      },
+      "dark": {
+        "ref": "typography.family.zhHans"
+      }
+    },
+    "spacing.micro": {
+      "classification": "PROPOSED",
+      "light": {
+        "ref": "spacing.micro"
+      },
+      "dark": {
+        "ref": "spacing.micro"
+      }
+    },
+    "spacing.inline": {
+      "classification": "PROPOSED",
+      "light": {
+        "ref": "spacing.inline"
+      },
+      "dark": {
+        "ref": "spacing.inline"
+      }
+    },
+    "spacing.block": {
+      "classification": "PROPOSED",
+      "light": {
+        "ref": "spacing.block"
+      },
+      "dark": {
+        "ref": "spacing.block"
+      }
+    },
+    "spacing.panel": {
+      "classification": "PROPOSED",
+      "light": {
+        "ref": "spacing.panel"
+      },
+      "dark": {
+        "ref": "spacing.panel"
+      }
+    },
+    "spacing.section": {
+      "classification": "PROPOSED",
+      "light": {
+        "ref": "spacing.section"
+      },
+      "dark": {
+        "ref": "spacing.section"
+      }
+    },
+    "sizing.control": {
+      "classification": "PROPOSED",
+      "light": {
+        "ref": "sizing.control"
+      },
+      "dark": {
+        "ref": "sizing.control"
+      }
+    },
+    "sizing.targetPreferred": {
+      "classification": "PROPOSED",
+      "light": {
+        "ref": "sizing.targetPreferred"
+      },
+      "dark": {
+        "ref": "sizing.targetPreferred"
+      }
+    },
+    "layout.contentMax": {
+      "classification": "PROPOSED",
+      "light": {
+        "ref": "layout.contentMax"
+      },
+      "dark": {
+        "ref": "layout.contentMax"
+      }
+    },
+    "layout.proseMax": {
+      "classification": "PROPOSED",
+      "light": {
+        "ref": "layout.proseMax"
+      },
+      "dark": {
+        "ref": "layout.proseMax"
+      }
+    },
+    "layout.desktopColumns": {
+      "classification": "PROPOSED",
+      "light": {
+        "ref": "layout.desktopColumns"
+      },
+      "dark": {
+        "ref": "layout.desktopColumns"
+      }
+    },
+    "layout.tabletColumns": {
+      "classification": "PROPOSED",
+      "light": {
+        "ref": "layout.tabletColumns"
+      },
+      "dark": {
+        "ref": "layout.tabletColumns"
+      }
+    },
+    "layout.mobileColumns": {
+      "classification": "PROPOSED",
+      "light": {
+        "ref": "layout.mobileColumns"
+      },
+      "dark": {
+        "ref": "layout.mobileColumns"
+      }
+    },
+    "layout.slideSafe": {
+      "classification": "PROPOSED",
+      "light": {
+        "ref": "layout.slideSafe"
+      },
+      "dark": {
+        "ref": "layout.slideSafe"
+      }
+    },
+    "radius.control": {
+      "classification": "PROPOSED",
+      "light": {
+        "ref": "radius.control"
+      },
+      "dark": {
+        "ref": "radius.control"
+      }
+    },
+    "radius.panel": {
+      "classification": "PROPOSED",
+      "light": {
+        "ref": "radius.panel"
+      },
+      "dark": {
+        "ref": "radius.panel"
+      }
+    },
+    "border.default": {
+      "classification": "PROPOSED",
+      "light": {
+        "ref": "border.default"
+      },
+      "dark": {
+        "ref": "border.default"
+      }
+    },
+    "border.focus": {
+      "classification": "PROPOSED",
+      "light": {
+        "ref": "radius.panel"
+      },
+      "dark": {
+        "ref": "radius.panel"
+      }
+    },
+    "motion.duration.fast": {
+      "classification": "PROPOSED",
+      "light": {
+        "ref": "motion.duration.fast"
+      },
+      "dark": {
+        "ref": "motion.duration.fast"
+      }
+    },
+    "motion.duration.standard": {
+      "classification": "PROPOSED",
+      "light": {
+        "ref": "motion.duration.standard"
+      },
+      "dark": {
+        "ref": "motion.duration.standard"
+      }
+    },
+    "motion.duration.entrance": {
+      "classification": "PROPOSED",
+      "light": {
+        "ref": "motion.duration.entrance"
+      },
+      "dark": {
+        "ref": "motion.duration.entrance"
+      }
+    },
+    "motion.duration.reduced": {
+      "classification": "PROPOSED",
+      "light": {
+        "ref": "motion.duration.entrance"
+      },
+      "dark": {
+        "ref": "motion.duration.entrance"
+      }
+    },
+    "motion.easing.exit": {
+      "classification": "PROPOSED",
+      "light": {
+        "ref": "motion.easing.exit"
+      },
+      "dark": {
+        "ref": "motion.easing.exit"
+      }
+    },
+    "breakpoint.compact": {
+      "classification": "PROPOSED",
+      "light": {
+        "ref": "breakpoint.compact"
+      },
+      "dark": {
+        "ref": "breakpoint.compact"
+      }
+    },
+    "breakpoint.wide": {
+      "classification": "PROPOSED",
+      "light": {
+        "ref": "breakpoint.wide"
+      },
+      "dark": {
+        "ref": "breakpoint.wide"
+      }
+    },
+    "typography.heading.slide": {
+      "classification": "PROPOSED",
+      "light": {
+        "ref": "typography.heading.slide"
+      },
+      "dark": {
+        "ref": "typography.heading.slide"
+      }
+    },
+    "typography.heading.scroll": {
+      "classification": "PROPOSED",
+      "light": {
+        "ref": "typography.heading.scroll"
+      },
+      "dark": {
+        "ref": "typography.heading.scroll"
+      }
+    },
+    "typography.family.zhHantHK": {
+      "classification": "PROPOSED",
+      "light": {
+        "ref": "typography.family.zhHantHK"
+      },
+      "dark": {
+        "ref": "typography.family.zhHantHK"
+      }
+    },
+    "typography.family.ja": {
+      "classification": "PROPOSED",
+      "light": {
+        "ref": "typography.family.ja"
+      },
+      "dark": {
+        "ref": "typography.family.ja"
+      }
+    },
+    "typography.family.ko": {
+      "classification": "PROPOSED",
+      "light": {
+        "ref": "typography.family.ko"
+      },
+      "dark": {
+        "ref": "typography.family.ko"
+      }
+    },
+    "layout.proseMaxCJK": {
+      "classification": "PROPOSED",
+      "light": {
+        "ref": "layout.proseMaxCJK"
+      },
+      "dark": {
+        "ref": "layout.proseMaxCJK"
+      }
+    },
+    "typography.family.interface": {
+      "classification": "PROPOSED",
+      "light": {
+        "ref": "typography.family.numeric"
+      },
+      "dark": {
+        "ref": "typography.family.numeric"
+      }
+    },
+    "layout.noteMax": {
+      "classification": "PROPOSED",
+      "light": {
+        "ref": "layout.noteMax"
+      },
+      "dark": {
+        "ref": "layout.noteMax"
+      }
+    }
+  },
+  "component": {
+    "primaryButton.default": {
+      "classification": "PROPOSED",
+      "fg": {
+        "ref": "color.action.primary.text"
+      },
+      "bg": {
+        "ref": "color.action.primary.fill"
+      }
+    },
+    "primaryButton.hover": {
+      "classification": "PROPOSED",
+      "fg": {
+        "ref": "color.action.primary.text"
+      },
+      "bg": {
+        "ref": "color.action.primary.hover"
+      }
+    },
+    "primaryButton.active": {
+      "classification": "PROPOSED",
+      "fg": {
+        "ref": "color.action.primary.text"
+      },
+      "bg": {
+        "ref": "color.action.primary.active"
+      }
+    },
+    "primaryButton.focusVisible": {
+      "classification": "PROPOSED",
+      "fg": {
+        "ref": "color.action.primary.text"
+      },
+      "bg": {
+        "ref": "color.action.primary.fill"
+      },
+      "focus": {
+        "ref": "color.focus.indicator"
+      }
+    },
+    "primaryButton.disabled": {
+      "classification": "PROPOSED",
+      "fg": {
+        "ref": "color.state.disabled.text"
+      },
+      "bg": {
+        "ref": "color.state.disabled.fill"
+      }
+    },
+    "secondaryButton.default": {
+      "classification": "PROPOSED",
+      "fg": {
+        "ref": "color.text.primary"
+      },
+      "bg": {
+        "ref": "color.action.secondary.fill"
+      },
+      "border": {
+        "ref": "color.border.control"
+      }
+    },
+    "secondaryButton.hover": {
+      "classification": "PROPOSED",
+      "fg": {
+        "ref": "color.text.primary"
+      },
+      "bg": {
+        "ref": "color.action.secondary.hover"
+      },
+      "border": {
+        "ref": "color.border.control"
+      }
+    },
+    "secondaryButton.active": {
+      "classification": "PROPOSED",
+      "fg": {
+        "ref": "color.text.primary"
+      },
+      "bg": {
+        "ref": "color.action.secondary.active"
+      },
+      "border": {
+        "ref": "color.border.control"
+      }
+    },
+    "secondaryButton.focusVisible": {
+      "classification": "PROPOSED",
+      "fg": {
+        "ref": "color.text.primary"
+      },
+      "bg": {
+        "ref": "color.action.secondary.fill"
+      },
+      "border": {
+        "ref": "color.border.control"
+      },
+      "focus": {
+        "ref": "color.focus.indicator"
+      }
+    },
+    "secondaryButton.disabled": {
+      "classification": "PROPOSED",
+      "componentRef": "primaryButton.disabled"
+    },
+    "textLink.default": {
+      "classification": "PROPOSED",
+      "fg": {
+        "ref": "color.accent.primary"
+      },
+      "bg": {
+        "ref": "color.surface.primary"
+      }
+    },
+    "textLink.hover": {
+      "classification": "PROPOSED",
+      "componentRef": "textLink.default"
+    },
+    "textLink.active": {
+      "classification": "PROPOSED",
+      "componentRef": "textLink.default"
+    },
+    "textLink.focusVisible": {
+      "classification": "PROPOSED",
+      "fg": {
+        "ref": "color.accent.primary"
+      },
+      "bg": {
+        "ref": "color.surface.primary"
+      },
+      "focus": {
+        "ref": "color.focus.indicator"
+      }
+    },
+    "card.default": {
+      "classification": "PROPOSED",
+      "fg": {
+        "ref": "color.text.primary"
+      },
+      "bg": {
+        "ref": "color.surface.elevated"
+      },
+      "separator": {
+        "ref": "color.border.subtle"
+      }
+    },
+    "input.default": {
+      "classification": "PROPOSED",
+      "fg": {
+        "ref": "color.text.primary"
+      },
+      "bg": {
+        "ref": "color.surface.primary"
+      },
+      "border": {
+        "ref": "color.border.control"
+      },
+      "hint": {
+        "ref": "color.text.secondary"
+      }
+    },
+    "input.hover": {
+      "classification": "PROPOSED",
+      "fg": {
+        "ref": "color.text.primary"
+      },
+      "bg": {
+        "ref": "color.action.secondary.hover"
+      },
+      "border": {
+        "ref": "color.border.control"
+      },
+      "hint": {
+        "ref": "color.text.secondary"
+      }
+    },
+    "input.active": {
+      "classification": "PROPOSED",
+      "fg": {
+        "ref": "color.text.primary"
+      },
+      "bg": {
+        "ref": "color.action.secondary.active"
+      },
+      "border": {
+        "ref": "color.border.control"
+      },
+      "hint": {
+        "ref": "color.text.secondary"
+      }
+    },
+    "input.focusVisible": {
+      "classification": "PROPOSED",
+      "fg": {
+        "ref": "color.text.primary"
+      },
+      "bg": {
+        "ref": "color.action.secondary.fill"
+      },
+      "border": {
+        "ref": "color.border.control"
+      },
+      "focus": {
+        "ref": "color.focus.indicator"
+      },
+      "hint": {
+        "ref": "color.text.secondary"
+      }
+    },
+    "input.disabled": {
+      "classification": "PROPOSED",
+      "componentRef": "primaryButton.disabled"
+    },
+    "tab.default": {
+      "classification": "PROPOSED",
+      "componentRef": "secondaryButton.default"
+    },
+    "tab.hover": {
+      "classification": "PROPOSED",
+      "componentRef": "secondaryButton.hover"
+    },
+    "tab.active": {
+      "classification": "PROPOSED",
+      "componentRef": "secondaryButton.active"
+    },
+    "tab.focusVisible": {
+      "classification": "PROPOSED",
+      "componentRef": "secondaryButton.focusVisible"
+    },
+    "tab.disabled": {
+      "classification": "PROPOSED",
+      "componentRef": "primaryButton.disabled"
+    },
+    "tab.selected": {
+      "classification": "PROPOSED",
+      "fg": {
+        "ref": "color.text.primary"
+      },
+      "bg": {
+        "ref": "color.state.selected.fill"
+      },
+      "border": {
+        "ref": "color.border.control"
+      },
+      "marker": {
+        "ref": "color.focus.indicator"
+      }
+    },
+    "badge.default": {
+      "classification": "PROPOSED",
+      "fg": {
+        "ref": "color.text.secondary"
+      },
+      "bg": {
+        "ref": "color.surface.elevated"
+      }
+    },
+    "badge.positive": {
+      "classification": "PROPOSED",
+      "fg": {
+        "ref": "color.semantic.positive"
+      },
+      "bg": {
+        "ref": "color.surface.elevated"
+      }
+    },
+    "badge.warning": {
+      "classification": "PROPOSED",
+      "fg": {
+        "ref": "color.semantic.warning"
+      },
+      "bg": {
+        "ref": "color.surface.elevated"
+      }
+    },
+    "badge.negative": {
+      "classification": "PROPOSED",
+      "fg": {
+        "ref": "color.semantic.negative"
+      },
+      "bg": {
+        "ref": "color.surface.elevated"
+      }
+    },
+    "badge.information": {
+      "classification": "PROPOSED",
+      "fg": {
+        "ref": "color.semantic.information"
+      },
+      "bg": {
+        "ref": "color.surface.elevated"
+      }
+    },
+    "tooltip.default": {
+      "classification": "PROPOSED",
+      "fg": {
+        "ref": "color.tooltip.text"
+      },
+      "bg": {
+        "ref": "color.tooltip.surface"
+      },
+      "border": {
+        "ref": "color.tooltip.border"
+      }
+    },
+    "dataTable.default": {
+      "classification": "PROPOSED",
+      "fg": {
+        "ref": "color.text.primary"
+      },
+      "bg": {
+        "ref": "color.surface.primary"
+      },
+      "separator": {
+        "ref": "color.border.subtle"
+      }
+    },
+    "dataTable.hover": {
+      "classification": "PROPOSED",
+      "fg": {
+        "ref": "color.text.primary"
+      },
+      "bg": {
+        "ref": "color.action.secondary.hover"
+      }
+    },
+    "dataTable.selected": {
+      "classification": "PROPOSED",
+      "fg": {
+        "ref": "color.text.primary"
+      },
+      "bg": {
+        "ref": "color.state.selected.fill"
+      },
+      "marker": {
+        "ref": "color.focus.indicator"
+      }
+    },
+    "dataTable.focusVisible": {
+      "classification": "PROPOSED",
+      "fg": {
+        "ref": "color.text.primary"
+      },
+      "bg": {
+        "ref": "color.surface.primary"
+      },
+      "focus": {
+        "ref": "color.focus.indicator"
+      }
+    },
+    "chartContainer.default": {
+      "classification": "PROPOSED",
+      "fg": {
+        "ref": "color.chart.text"
+      },
+      "bg": {
+        "ref": "color.chart.surface"
+      },
+      "grid": {
+        "ref": "color.chart.grid"
+      },
+      "marker": {
+        "ref": "color.chart.reference"
+      }
+    },
+    "input.error": {
+      "classification": "PROPOSED",
+      "fg": {
+        "ref": "color.text.primary"
+      },
+      "bg": {
+        "ref": "color.surface.primary"
+      },
+      "border": {
+        "ref": "color.semantic.negative"
+      },
+      "marker": {
+        "ref": "color.semantic.negative"
+      },
+      "messageFg": {
+        "ref": "color.semantic.negative"
+      },
+      "messageBg": {
+        "ref": "color.surface.primary"
+      }
+    },
+    "input.errorFocusVisible": {
+      "classification": "PROPOSED",
+      "fg": {
+        "ref": "color.text.primary"
+      },
+      "bg": {
+        "ref": "color.surface.primary"
+      },
+      "border": {
+        "ref": "color.semantic.negative"
+      },
+      "marker": {
+        "ref": "color.semantic.negative"
+      },
+      "messageFg": {
+        "ref": "color.semantic.negative"
+      },
+      "messageBg": {
+        "ref": "color.surface.primary"
+      },
+      "focus": {
+        "ref": "color.focus.indicator"
+      }
+    }
+  },
+  "migrations": {}
+}

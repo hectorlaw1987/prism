@@ -1,0 +1,57 @@
+{
+  "initial": {
+    "scrollY": 0,
+    "scrollHeight": 900,
+    "viewport": 900,
+    "headings": [],
+    "startVisible": true
+  },
+  "immediate": {
+    "events": [
+      {
+        "event": "click",
+        "trusted": true,
+        "tag": "BUTTON"
+      }
+    ],
+    "path": "/climate-game/",
+    "headingCount": 2,
+    "controlCount": 7
+  },
+  "final": {
+    "events": [
+      {
+        "event": "click",
+        "trusted": true,
+        "tag": "BUTTON"
+      }
+    ],
+    "path": "/climate-game/",
+    "headingCount": 1,
+    "controlCount": 3
+  },
+  "event_scope": "product page",
+  "trigger": "Start control",
+  "evidence_id": "IE02-C02-PLAY",
+  "case_id": "IE02-C02",
+  "requested_url": "https://ig.ft.com/climate-game/",
+  "url": "https://ig.ft.com/climate-game/",
+  "redirect_destination": null,
+  "capture_timestamp": "2026-12-28T08:45:56.709Z",
+  "browser": "Chrome/159.0.8154.113",
+  "viewport": {
+    "width": 1440,
+    "height": 900,
+    "dpr": 1
+  },
+  "classification": "interaction",
+  "capture_kind": "interaction",
+  "interaction_state": "after selecting Start",
+  "limitations": "單一桌面 Headless Chrome 模擬 CSS 視窗；DPR 1；依網路、地區、網站版本與時間變動。計算樣式未必等於最終像素。",
+  "licensing": "第三方版權；僅本機查核，未確認可再散布",
+  "path": "IE02-FINANCIAL-TIMES/evidence/IE02-C02-PLAY.png",
+  "measurement": "IE02-FINANCIAL-TIMES/measurements/IE02-C02-PLAY.json",
+  "sha256": "3a5b4d8e3e1c407ccff4a360b1f3068681d3f0cb9e149072e8eaf1b451898b26",
+  "evidence_classification": "OBSERVED",
+  "measurement_classification": "MEASURED"
+}

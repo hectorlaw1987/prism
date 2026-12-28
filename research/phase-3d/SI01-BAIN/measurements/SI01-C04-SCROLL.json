@@ -1,0 +1,59 @@
+{
+  "initial": {
+    "scrollY": 0,
+    "scrollHeight": 18672,
+    "viewport": 900,
+    "headings": [
+      480,
+      1350,
+      4050,
+      6750,
+      10050,
+      11850,
+      14562
+    ]
+  },
+  "intermediate": {
+    "scrollY": 640,
+    "isTrusted": true,
+    "initialY": 0
+  },
+  "final": {
+    "scrollY": 640,
+    "scrollHeight": 18672,
+    "viewport": 900,
+    "headings": [
+      480,
+      1350,
+      4050,
+      6750,
+      10050,
+      11850,
+      14562
+    ]
+  },
+  "classification": "interaction",
+  "event_scope": "product page",
+  "trigger": "scrollBy 640 CSS px",
+  "evidence_id": "SI01-C04-SCROLL",
+  "case_id": "SI01-C04",
+  "requested_url": "https://media.bain.com/bain-beliefs-in-strategy/",
+  "url": "https://media.bain.com/bain-beliefs-in-strategy/",
+  "redirect_destination": null,
+  "capture_timestamp": "2026-12-28T08:40:53.294Z",
+  "browser": "Chrome/159.0.8154.113",
+  "viewport": {
+    "width": 1440,
+    "height": 900,
+    "dpr": 1
+  },
+  "capture_kind": "interaction",
+  "interaction_state": "after normal scroll",
+  "limitations": "單一桌面 Headless Chrome 模擬 CSS 視窗；DPR 1；依網路、地區、網站版本與時間變動。計算樣式未必等於最終像素。",
+  "licensing": "第三方版權；僅本機查核，未確認可再散布",
+  "path": "SI01-BAIN/evidence/SI01-C04-SCROLL.png",
+  "measurement": "SI01-BAIN/measurements/SI01-C04-SCROLL.json",
+  "sha256": "db7d1ec5f035257f2a763bb368f786ad2898c03ba2c1b9507431efcae6c183b6",
+  "evidence_classification": "OBSERVED",
+  "measurement_classification": "MEASURED"
+}

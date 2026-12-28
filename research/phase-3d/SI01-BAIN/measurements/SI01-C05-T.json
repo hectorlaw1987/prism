@@ -1,0 +1,117 @@
+{
+  "url": "https://media.bain.com/financial-excellence/",
+  "title": "Financial Excellence Diagnostic - Bain & Company Insights",
+  "viewport": {
+    "width": 1024,
+    "height": 768,
+    "dpr": 1
+  },
+  "measurements": {
+    "headline": {
+      "classification": "MEASURED",
+      "selector": "h1",
+      "tag": "H1",
+      "css": {
+        "fontFamily": "futura-pt, futura, sans-serif",
+        "fontSize": "48px",
+        "fontWeight": "400",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "color": "rgb(149, 149, 149)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "marginBlockStart": "0px",
+        "marginBlockEnd": "0px",
+        "display": "block",
+        "columnCount": "auto",
+        "gridTemplateColumns": "none",
+        "maxWidth": "none",
+        "paddingInlineStart": "80px"
+      },
+      "rect": {
+        "x": 88.27586364746094,
+        "y": 14.124137878417969,
+        "width": 847.4483032226562,
+        "height": 57.2027587890625
+      }
+    },
+    "subheading": {
+      "classification": "MEASURED",
+      "selector": "h2",
+      "tag": "H2",
+      "css": {
+        "fontFamily": "futura-pt, futura, sans-serif",
+        "fontSize": "40px",
+        "fontWeight": "100",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "marginBlockStart": "0px",
+        "marginBlockEnd": "0px",
+        "display": "block",
+        "columnCount": "auto",
+        "gridTemplateColumns": "none",
+        "maxWidth": "none",
+        "paddingInlineStart": "0px"
+      },
+      "rect": {
+        "x": 102.4000015258789,
+        "y": 134.88552856445312,
+        "width": 819.2000122070312,
+        "height": 155.36550903320312
+      }
+    },
+    "body": {
+      "classification": "NOT_AVAILABLE"
+    },
+    "caption": {
+      "classification": "NOT_AVAILABLE"
+    },
+    "footnote": {
+      "classification": "NOT_AVAILABLE"
+    },
+    "article": {
+      "classification": "NOT_AVAILABLE"
+    },
+    "navigation": {
+      "classification": "NOT_AVAILABLE"
+    },
+    "table": {
+      "classification": "NOT_AVAILABLE"
+    },
+    "chart": {
+      "classification": "NOT_AVAILABLE"
+    },
+    "figure": {
+      "classification": "NOT_AVAILABLE"
+    },
+    "callout": {
+      "classification": "NOT_AVAILABLE"
+    },
+    "summary": {
+      "classification": "NOT_AVAILABLE"
+    },
+    "control": {
+      "classification": "NOT_AVAILABLE"
+    }
+  },
+  "bodyLength": 308,
+  "paragraphs": 0,
+  "scrollHeight": 768,
+  "status": 200,
+  "evidence_id": "SI01-C05-T",
+  "case_id": "SI01-C05",
+  "requested_url": "https://media.bain.com/financial-excellence/",
+  "redirect_destination": null,
+  "capture_timestamp": "2026-12-28T08:40:42.648Z",
+  "browser": "Chrome/159.0.8154.113",
+  "classification": "representative",
+  "capture_kind": "representative",
+  "interaction_state": "initial viewport",
+  "limitations": "單一桌面 Headless Chrome 模擬 CSS 視窗；DPR 1；依網路、地區、網站版本與時間變動。計算樣式未必等於最終像素。",
+  "licensing": "第三方版權；僅本機查核，未確認可再散布",
+  "path": "SI01-BAIN/evidence/SI01-C05-T.png",
+  "measurement": "SI01-BAIN/measurements/SI01-C05-T.json",
+  "sha256": "65abe3de2c7c44c4cae8c35b77759ada85520de3fc341407758c9f3fcfdfe4ee",
+  "evidence_classification": "OBSERVED"
+}

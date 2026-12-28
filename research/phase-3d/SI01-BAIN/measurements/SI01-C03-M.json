@@ -1,0 +1,237 @@
+{
+  "url": "https://media.bain.com/firm-of-future/index.html",
+  "title": "The Firm of the Future - Bain & Company Insights",
+  "viewport": {
+    "width": 390,
+    "height": 844,
+    "dpr": 1
+  },
+  "measurements": {
+    "headline": {
+      "classification": "MEASURED",
+      "selector": "article h1",
+      "tag": "H1",
+      "css": {
+        "fontFamily": "Futura, \"Trebuchet MS\", Arial, sans-serif",
+        "fontSize": "34px",
+        "fontWeight": "900",
+        "lineHeight": "37.4px",
+        "letterSpacing": "normal",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "marginBlockStart": "0px",
+        "marginBlockEnd": "0px",
+        "display": "block",
+        "columnCount": "auto",
+        "gridTemplateColumns": "none",
+        "maxWidth": "none",
+        "paddingInlineStart": "0px"
+      },
+      "rect": {
+        "x": 19.5,
+        "y": 104.890625,
+        "width": 312,
+        "height": 77.890625
+      }
+    },
+    "subheading": {
+      "classification": "MEASURED",
+      "selector": "article h2",
+      "tag": "H2",
+      "css": {
+        "fontFamily": "Futura, \"Trebuchet MS\", Arial, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "20.8px",
+        "letterSpacing": "normal",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "marginBlockStart": "0px",
+        "marginBlockEnd": "0px",
+        "display": "block",
+        "columnCount": "auto",
+        "gridTemplateColumns": "none",
+        "maxWidth": "none",
+        "paddingInlineStart": "0px"
+      },
+      "rect": {
+        "x": 19.5,
+        "y": 182.78125,
+        "width": 312,
+        "height": 65.5
+      }
+    },
+    "body": {
+      "classification": "MEASURED",
+      "selector": "article p",
+      "tag": "P",
+      "css": {
+        "fontFamily": "Arial, sans-serif",
+        "fontSize": "18px",
+        "fontWeight": "400",
+        "lineHeight": "30.6px",
+        "letterSpacing": "normal",
+        "color": "rgb(33, 33, 33)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "marginBlockStart": "18px",
+        "marginBlockEnd": "18px",
+        "display": "block",
+        "columnCount": "auto",
+        "gridTemplateColumns": "none",
+        "maxWidth": "none",
+        "paddingInlineStart": "0px"
+      },
+      "rect": {
+        "x": 15,
+        "y": 878,
+        "width": 360,
+        "height": 69.1875
+      }
+    },
+    "caption": {
+      "classification": "MEASURED",
+      "selector": ".caption",
+      "tag": "P",
+      "css": {
+        "fontFamily": "Lato, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "fontSize": "13px",
+        "fontWeight": "400",
+        "lineHeight": "16.9px",
+        "letterSpacing": "normal",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "marginBlockStart": "0px",
+        "marginBlockEnd": "0px",
+        "display": "block",
+        "columnCount": "auto",
+        "gridTemplateColumns": "none",
+        "maxWidth": "none",
+        "paddingInlineStart": "15px"
+      },
+      "rect": {
+        "x": 0,
+        "y": 2344.90625,
+        "width": 390,
+        "height": 53.78125
+      }
+    },
+    "footnote": {
+      "classification": "NOT_AVAILABLE"
+    },
+    "article": {
+      "classification": "MEASURED",
+      "selector": "article",
+      "tag": "ARTICLE",
+      "css": {
+        "fontFamily": "sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "marginBlockStart": "0px",
+        "marginBlockEnd": "0px",
+        "display": "block",
+        "columnCount": "auto",
+        "gridTemplateColumns": "none",
+        "maxWidth": "none",
+        "paddingInlineStart": "0px"
+      },
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 15789.65625
+      }
+    },
+    "navigation": {
+      "classification": "NOT_AVAILABLE"
+    },
+    "table": {
+      "classification": "NOT_AVAILABLE"
+    },
+    "chart": {
+      "classification": "NOT_AVAILABLE"
+    },
+    "figure": {
+      "classification": "MEASURED",
+      "selector": "figure",
+      "tag": "FIGURE",
+      "css": {
+        "fontFamily": "Arial, sans-serif",
+        "fontSize": "18px",
+        "fontWeight": "400",
+        "lineHeight": "30.6px",
+        "letterSpacing": "normal",
+        "color": "rgb(33, 33, 33)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "marginBlockStart": "20px",
+        "marginBlockEnd": "20px",
+        "display": "block",
+        "columnCount": "auto",
+        "gridTemplateColumns": "none",
+        "maxWidth": "none",
+        "paddingInlineStart": "0px"
+      },
+      "rect": {
+        "x": 15,
+        "y": 7923.90625,
+        "width": 360,
+        "height": 140.046875
+      }
+    },
+    "callout": {
+      "classification": "MEASURED",
+      "selector": "blockquote",
+      "tag": "BLOCKQUOTE",
+      "css": {
+        "fontFamily": "Lato, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "fontSize": "23.4px",
+        "fontWeight": "400",
+        "lineHeight": "30.42px",
+        "letterSpacing": "normal",
+        "color": "rgb(204, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "marginBlockStart": "0px",
+        "marginBlockEnd": "0px",
+        "display": "block",
+        "columnCount": "auto",
+        "gridTemplateColumns": "none",
+        "maxWidth": "none",
+        "paddingInlineStart": "0px"
+      },
+      "rect": {
+        "x": 15,
+        "y": 7948.296875,
+        "width": 360,
+        "height": 91.265625
+      }
+    },
+    "summary": {
+      "classification": "NOT_AVAILABLE"
+    },
+    "control": {
+      "classification": "NOT_AVAILABLE"
+    }
+  },
+  "bodyLength": 8093,
+  "paragraphs": 33,
+  "scrollHeight": 15840,
+  "status": 200,
+  "evidence_id": "SI01-C03-M",
+  "case_id": "SI01-C03",
+  "requested_url": "https://media.bain.com/firm-of-future/index.html",
+  "redirect_destination": null,
+  "capture_timestamp": "2026-12-28T08:39:44.849Z",
+  "browser": "Chrome/159.0.8154.113",
+  "classification": "representative",
+  "capture_kind": "representative",
+  "interaction_state": "initial viewport",
+  "limitations": "單一桌面 Headless Chrome 模擬 CSS 視窗；DPR 1；依網路、地區、網站版本與時間變動。計算樣式未必等於最終像素。",
+  "licensing": "第三方版權；僅本機查核，未確認可再散布",
+  "path": "SI01-BAIN/evidence/SI01-C03-M.png",
+  "measurement": "SI01-BAIN/measurements/SI01-C03-M.json",
+  "sha256": "276c53e70d062243d0ea76ad065d9a0244512f73ac238d291fbc9a04e710548a",
+  "evidence_classification": "OBSERVED"
+}

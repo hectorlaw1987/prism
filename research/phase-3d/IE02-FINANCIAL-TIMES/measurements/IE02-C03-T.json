@@ -1,0 +1,141 @@
+{
+  "url": "https://ft-interactive.github.io/visual-vocabulary/",
+  "title": "Visual Vocabulary",
+  "viewport": {
+    "width": 1024,
+    "height": 768,
+    "dpr": 1
+  },
+  "measurements": {
+    "headline": {
+      "classification": "MEASURED",
+      "selector": "h1",
+      "tag": "H1",
+      "css": {
+        "fontFamily": "MetricWeb, sans-serif",
+        "fontSize": "60px",
+        "fontWeight": "200",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "marginBlockStart": "10px",
+        "marginBlockEnd": "40.2px",
+        "display": "inline-block",
+        "columnCount": "auto",
+        "gridTemplateColumns": "none",
+        "maxWidth": "none",
+        "paddingInlineStart": "0px"
+      },
+      "rect": {
+        "x": 12,
+        "y": 10,
+        "width": 476.828125,
+        "height": 13
+      }
+    },
+    "subheading": {
+      "classification": "MEASURED",
+      "selector": "h2",
+      "tag": "H2",
+      "css": {
+        "fontFamily": "MetricWeb, sans-serif",
+        "fontSize": "36px",
+        "fontWeight": "100",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "marginBlockStart": "29.88px",
+        "marginBlockEnd": "29.88px",
+        "display": "block",
+        "columnCount": "auto",
+        "gridTemplateColumns": "none",
+        "maxWidth": "none",
+        "paddingInlineStart": "0px"
+      },
+      "rect": {
+        "x": 12,
+        "y": 93.0625,
+        "width": 1000,
+        "height": 41
+      }
+    },
+    "body": {
+      "classification": "MEASURED",
+      "selector": "p",
+      "tag": "P",
+      "css": {
+        "fontFamily": "MetricWeb, sans-serif",
+        "fontSize": "22px",
+        "fontWeight": "200",
+        "lineHeight": "28px",
+        "letterSpacing": "normal",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "marginBlockStart": "22px",
+        "marginBlockEnd": "22px",
+        "display": "block",
+        "columnCount": "auto",
+        "gridTemplateColumns": "none",
+        "maxWidth": "none",
+        "paddingInlineStart": "0px"
+      },
+      "rect": {
+        "x": 12,
+        "y": 163.9375,
+        "width": 1000,
+        "height": 140
+      }
+    },
+    "caption": {
+      "classification": "NOT_AVAILABLE"
+    },
+    "footnote": {
+      "classification": "NOT_AVAILABLE"
+    },
+    "article": {
+      "classification": "NOT_AVAILABLE"
+    },
+    "navigation": {
+      "classification": "NOT_AVAILABLE"
+    },
+    "table": {
+      "classification": "NOT_AVAILABLE"
+    },
+    "chart": {
+      "classification": "NOT_AVAILABLE"
+    },
+    "figure": {
+      "classification": "NOT_AVAILABLE"
+    },
+    "callout": {
+      "classification": "NOT_AVAILABLE"
+    },
+    "summary": {
+      "classification": "NOT_AVAILABLE"
+    },
+    "control": {
+      "classification": "NOT_AVAILABLE"
+    }
+  },
+  "bodyLength": 650,
+  "paragraphs": 0,
+  "scrollHeight": 1000,
+  "status": 200,
+  "evidence_id": "IE02-C03-T",
+  "case_id": "IE02-C03",
+  "requested_url": "https://ft-interactive.github.io/visual-vocabulary/",
+  "redirect_destination": null,
+  "capture_timestamp": "2026-12-28T08:39:26.846Z",
+  "browser": "Chrome/159.0.8154.113",
+  "classification": "representative",
+  "capture_kind": "representative",
+  "interaction_state": "initial viewport",
+  "limitations": "單一桌面 Headless Chrome 模擬 CSS 視窗；DPR 1；依網路、地區、網站版本與時間變動。計算樣式未必等於最終像素。",
+  "licensing": "第三方版權；僅本機查核，未確認可再散布",
+  "path": "IE02-FINANCIAL-TIMES/evidence/IE02-C03-T.png",
+  "measurement": "IE02-FINANCIAL-TIMES/measurements/IE02-C03-T.json",
+  "sha256": "23f3b79a4b0e032baff59a1ce38197232947672dc1a86db289e6aaadbaa3c400",
+  "evidence_classification": "OBSERVED"
+}

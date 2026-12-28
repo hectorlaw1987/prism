@@ -1,0 +1,93 @@
+{
+  "url": "https://ig.ft.com/climate-game/",
+  "title": "The Climate Game — Can you reach net zero?",
+  "viewport": {
+    "width": 1440,
+    "height": 900,
+    "dpr": 1
+  },
+  "measurements": {
+    "headline": {
+      "classification": "MEASURED",
+      "selector": "h1",
+      "tag": "H1",
+      "css": {
+        "fontFamily": "FinancierDisplayWeb, Georgia, serif, Georgia, serif",
+        "fontSize": "56px",
+        "fontWeight": "400",
+        "lineHeight": "56px",
+        "letterSpacing": "normal",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "marginBlockStart": "8px",
+        "marginBlockEnd": "16px",
+        "display": "block",
+        "columnCount": "auto",
+        "gridTemplateColumns": "none",
+        "maxWidth": "none",
+        "paddingInlineStart": "0px"
+      },
+      "rect": {
+        "x": 485.09375,
+        "y": 330.5,
+        "width": 469.796875,
+        "height": 112
+      }
+    },
+    "subheading": {
+      "classification": "NOT_AVAILABLE"
+    },
+    "body": {
+      "classification": "NOT_AVAILABLE"
+    },
+    "caption": {
+      "classification": "NOT_AVAILABLE"
+    },
+    "footnote": {
+      "classification": "NOT_AVAILABLE"
+    },
+    "article": {
+      "classification": "NOT_AVAILABLE"
+    },
+    "navigation": {
+      "classification": "NOT_AVAILABLE"
+    },
+    "table": {
+      "classification": "NOT_AVAILABLE"
+    },
+    "chart": {
+      "classification": "NOT_AVAILABLE"
+    },
+    "figure": {
+      "classification": "NOT_AVAILABLE"
+    },
+    "callout": {
+      "classification": "NOT_AVAILABLE"
+    },
+    "summary": {
+      "classification": "NOT_AVAILABLE"
+    },
+    "control": {
+      "classification": "NOT_AVAILABLE"
+    }
+  },
+  "bodyLength": 285,
+  "paragraphs": 0,
+  "scrollHeight": 900,
+  "status": 200,
+  "evidence_id": "IE02-C02-D",
+  "case_id": "IE02-C02",
+  "requested_url": "https://ig.ft.com/climate-game/",
+  "redirect_destination": null,
+  "capture_timestamp": "2026-12-28T08:45:53.624Z",
+  "browser": "Chrome/159.0.8154.113",
+  "classification": "representative",
+  "capture_kind": "representative",
+  "interaction_state": "initial viewport",
+  "limitations": "單一桌面 Headless Chrome 模擬 CSS 視窗；DPR 1；依網路、地區、網站版本與時間變動。計算樣式未必等於最終像素。",
+  "licensing": "第三方版權；僅本機查核，未確認可再散布",
+  "path": "IE02-FINANCIAL-TIMES/evidence/IE02-C02-D.png",
+  "measurement": "IE02-FINANCIAL-TIMES/measurements/IE02-C02-D.json",
+  "sha256": "a1bceb67f5c8415b64179da5f6767b5c8a33612823217cce16907e6eb77a53f2",
+  "evidence_classification": "OBSERVED"
+}

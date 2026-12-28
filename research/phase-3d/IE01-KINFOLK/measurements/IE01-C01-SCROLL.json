@@ -1,0 +1,43 @@
+{
+  "initial": {
+    "scrollY": 0,
+    "scrollHeight": 3313,
+    "viewport": 900,
+    "headings": []
+  },
+  "intermediate": {
+    "scrollY": 640,
+    "isTrusted": true,
+    "initialY": 0
+  },
+  "final": {
+    "scrollY": 640,
+    "scrollHeight": 3361,
+    "viewport": 900,
+    "headings": []
+  },
+  "classification": "interaction",
+  "event_scope": "product page",
+  "trigger": "scrollBy 640 CSS px",
+  "evidence_id": "IE01-C01-SCROLL",
+  "case_id": "IE01-C01",
+  "requested_url": "https://www.kinfolk.com/stories/essay-think-again/",
+  "url": "https://www.kinfolk.com/stories/essay-think-again/",
+  "redirect_destination": null,
+  "capture_timestamp": "2026-12-28T08:39:24.459Z",
+  "browser": "Chrome/159.0.8154.113",
+  "viewport": {
+    "width": 1440,
+    "height": 900,
+    "dpr": 1
+  },
+  "capture_kind": "interaction",
+  "interaction_state": "after normal scroll",
+  "limitations": "單一桌面 Headless Chrome 模擬 CSS 視窗；DPR 1；依網路、地區、網站版本與時間變動。計算樣式未必等於最終像素。",
+  "licensing": "第三方版權；僅本機查核，未確認可再散布",
+  "path": "IE01-KINFOLK/evidence/IE01-C01-SCROLL.png",
+  "measurement": "IE01-KINFOLK/measurements/IE01-C01-SCROLL.json",
+  "sha256": "2c467c26164c1e43ed6847c2f4402cdf69b0a66e0d6fe2d389e67930fe5fb847",
+  "evidence_classification": "OBSERVED",
+  "measurement_classification": "MEASURED"
+}

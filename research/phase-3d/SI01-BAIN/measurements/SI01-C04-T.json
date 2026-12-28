@@ -1,0 +1,261 @@
+{
+  "url": "https://media.bain.com/bain-beliefs-in-strategy/",
+  "title": "Bain Beliefs on Strategy - Bain & Company Insights",
+  "viewport": {
+    "width": 1024,
+    "height": 768,
+    "dpr": 1
+  },
+  "measurements": {
+    "headline": {
+      "classification": "MEASURED",
+      "selector": "article h1",
+      "tag": "H1",
+      "css": {
+        "fontFamily": "\"Futura Std\", sans-serif",
+        "fontSize": "80px",
+        "fontWeight": "900",
+        "lineHeight": "88px",
+        "letterSpacing": "normal",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "marginBlockStart": "0px",
+        "marginBlockEnd": "0px",
+        "display": "block",
+        "columnCount": "auto",
+        "gridTemplateColumns": "none",
+        "maxWidth": "none",
+        "paddingInlineStart": "0px"
+      },
+      "rect": {
+        "x": 51.1875,
+        "y": 375.796875,
+        "width": 921.625,
+        "height": 9.203125
+      }
+    },
+    "subheading": {
+      "classification": "MEASURED",
+      "selector": "article h2",
+      "tag": "H2",
+      "css": {
+        "fontFamily": "\"Futura Std\", sans-serif",
+        "fontSize": "24px",
+        "fontWeight": "400",
+        "lineHeight": "31.2px",
+        "letterSpacing": "normal",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "marginBlockStart": "0px",
+        "marginBlockEnd": "0px",
+        "display": "block",
+        "columnCount": "auto",
+        "gridTemplateColumns": "none",
+        "maxWidth": "none",
+        "paddingInlineStart": "0px"
+      },
+      "rect": {
+        "x": 51.1875,
+        "y": 385,
+        "width": 921.625,
+        "height": 9.203125
+      }
+    },
+    "body": {
+      "classification": "MEASURED",
+      "selector": "article p",
+      "tag": "P",
+      "css": {
+        "fontFamily": "\"Futura Std\", sans-serif",
+        "fontSize": "24px",
+        "fontWeight": "400",
+        "lineHeight": "40.8px",
+        "letterSpacing": "normal",
+        "color": "rgb(33, 33, 33)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "marginBlockStart": "24px",
+        "marginBlockEnd": "24px",
+        "display": "block",
+        "columnCount": "auto",
+        "gridTemplateColumns": "none",
+        "maxWidth": "none",
+        "paddingInlineStart": "0px"
+      },
+      "rect": {
+        "x": 45,
+        "y": 1649.796875,
+        "width": 476.75,
+        "height": 163.1875
+      }
+    },
+    "caption": {
+      "classification": "MEASURED",
+      "selector": ".caption",
+      "tag": "P",
+      "css": {
+        "fontFamily": "Lato, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "fontSize": "20px",
+        "fontWeight": "400",
+        "lineHeight": "26px",
+        "letterSpacing": "normal",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "marginBlockStart": "0px",
+        "marginBlockEnd": "0px",
+        "display": "block",
+        "columnCount": "auto",
+        "gridTemplateColumns": "none",
+        "maxWidth": "none",
+        "paddingInlineStart": "30px"
+      },
+      "rect": {
+        "x": 0,
+        "y": 15077.765625,
+        "width": 1024,
+        "height": 56
+      }
+    },
+    "footnote": {
+      "classification": "NOT_AVAILABLE"
+    },
+    "article": {
+      "classification": "MEASURED",
+      "selector": "article",
+      "tag": "ARTICLE",
+      "css": {
+        "fontFamily": "sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "marginBlockStart": "0px",
+        "marginBlockEnd": "0px",
+        "display": "block",
+        "columnCount": "auto",
+        "gridTemplateColumns": "none",
+        "maxWidth": "none",
+        "paddingInlineStart": "0px"
+      },
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 1024,
+        "height": 16669.765625
+      }
+    },
+    "navigation": {
+      "classification": "NOT_AVAILABLE"
+    },
+    "table": {
+      "classification": "NOT_AVAILABLE"
+    },
+    "chart": {
+      "classification": "MEASURED",
+      "selector": "canvas",
+      "tag": "CANVAS",
+      "css": {
+        "fontFamily": "\"Futura Std\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "color": "rgb(33, 33, 33)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "marginBlockStart": "0px",
+        "marginBlockEnd": "0px",
+        "display": "block",
+        "columnCount": "auto",
+        "gridTemplateColumns": "none",
+        "maxWidth": "none",
+        "paddingInlineStart": "0px"
+      },
+      "rect": {
+        "x": 0,
+        "y": 6430.359375,
+        "width": 1024,
+        "height": 768
+      }
+    },
+    "figure": {
+      "classification": "MEASURED",
+      "selector": "figure",
+      "tag": "FIGURE",
+      "css": {
+        "fontFamily": "\"Futura Std\", sans-serif",
+        "fontSize": "24px",
+        "fontWeight": "400",
+        "lineHeight": "40.8px",
+        "letterSpacing": "normal",
+        "color": "rgb(33, 33, 33)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "marginBlockStart": "30px",
+        "marginBlockEnd": "30px",
+        "display": "block",
+        "columnCount": "auto",
+        "gridTemplateColumns": "none",
+        "maxWidth": "none",
+        "paddingInlineStart": "0px"
+      },
+      "rect": {
+        "x": 45,
+        "y": 9653.140625,
+        "width": 476.75,
+        "height": 328.390625
+      }
+    },
+    "callout": {
+      "classification": "MEASURED",
+      "selector": "blockquote",
+      "tag": "BLOCKQUOTE",
+      "css": {
+        "fontFamily": "\"Futura Std\", sans-serif",
+        "fontSize": "38.4px",
+        "fontWeight": "400",
+        "lineHeight": "49.92px",
+        "letterSpacing": "normal",
+        "color": "rgb(204, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "marginBlockStart": "0px",
+        "marginBlockEnd": "0px",
+        "display": "block",
+        "columnCount": "auto",
+        "gridTemplateColumns": "none",
+        "maxWidth": "none",
+        "paddingInlineStart": "0px"
+      },
+      "rect": {
+        "x": 45,
+        "y": 9692.53125,
+        "width": 476.75,
+        "height": 249.609375
+      }
+    },
+    "summary": {
+      "classification": "NOT_AVAILABLE"
+    },
+    "control": {
+      "classification": "NOT_AVAILABLE"
+    }
+  },
+  "bodyLength": 1426,
+  "paragraphs": 6,
+  "scrollHeight": 16730,
+  "status": 200,
+  "evidence_id": "SI01-C04-T",
+  "case_id": "SI01-C04",
+  "requested_url": "https://media.bain.com/bain-beliefs-in-strategy/",
+  "redirect_destination": null,
+  "capture_timestamp": "2026-12-28T08:40:51.937Z",
+  "browser": "Chrome/159.0.8154.113",
+  "classification": "representative",
+  "capture_kind": "representative",
+  "interaction_state": "initial viewport",
+  "limitations": "單一桌面 Headless Chrome 模擬 CSS 視窗；DPR 1；依網路、地區、網站版本與時間變動。計算樣式未必等於最終像素。",
+  "licensing": "第三方版權；僅本機查核，未確認可再散布",
+  "path": "SI01-BAIN/evidence/SI01-C04-T.png",
+  "measurement": "SI01-BAIN/measurements/SI01-C04-T.json",
+  "sha256": "aa15137566aa417712dbf14b8fa31ee744370910eabcb8892dc98ea45e8a9f35",
+  "evidence_classification": "OBSERVED"
+}

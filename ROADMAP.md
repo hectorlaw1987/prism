@@ -8,6 +8,7 @@
 | Phase 3B／3B.1 | S01 研究規格與共用 token 架構完成；CSS、互動覆蓋與再散布權仍為 PARTIAL。 |
 | CP02 | 本機標籤 prism-v0.2.0，指向已核准的 3B／3B.1 提交。 |
 | Phase 3C | S02 Modern Premium、S03 Bold Fintech 研究、交叉比較及獨立 High 審查已完成。Phase 3C.1 修正與規格獲核准納入 CP03，保留原驗收限制。 |
-| 後續 | Phase 3D 未開始，研究及實作各依授權。 |
+| Phase 3D | S04 Intelligent Editorial、S05 Strategic Intelligence 研究、獨立 High 審查及 Phase 3D.1 修正已完成，規格獲核准納入 CP04。 |
+| 後續 | Phase 3E 未開始，研究及實作各依授權。 |
 
-Phase 3F 整合須對齊共用元件契約與選用錯誤訊息槽、去除跨風格 token 重複、統一財務資料語意，並驗證執行時風格切換及無障礙。
+Phase 3F 須整合共用 token 架構及複合元件狀態契約（含選用錯誤槽）、統一財務資料語意、保留決策關鍵限定、制定簡報分頁契約及按需載入規格，並建立自動驗證套件，涵蓋執行時風格切換及無障礙。
