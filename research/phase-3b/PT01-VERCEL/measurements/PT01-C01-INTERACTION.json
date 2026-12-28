@@ -1,0 +1,123 @@
+{
+  "case_id": "PT01-C01",
+  "browser": "HeadlessChrome/151.0.7922.34",
+  "time_origin_ms": 1798012318758.5,
+  "observations": [
+    {
+      "pattern": "hover",
+      "before": [
+        "rgb(77, 77, 77)",
+        "rgba(0, 0, 0, 0)",
+        "none",
+        "all",
+        "0s",
+        "0s",
+        "ease"
+      ],
+      "after": [
+        "rgb(23, 23, 23)",
+        "rgba(0, 0, 0, 0)",
+        "none",
+        "all",
+        "0s",
+        "0s",
+        "ease"
+      ],
+      "runtime": {
+        "time": 4354.200000286102,
+        "scrollY": 0,
+        "focus": "BODY",
+        "focusLabel": "Skip to content\nProducts\nAgent Stack\nAI SDK\nAI Gateway\nSandb",
+        "reducedMotion": false,
+        "animations": []
+      }
+    },
+    {
+      "pattern": "Tab focus",
+      "before": {
+        "time": 4355.099999904633,
+        "scrollY": 0,
+        "focus": "BODY",
+        "focusLabel": "Skip to content\nProducts\nAgent Stack\nAI SDK\nAI Gateway\nSandb",
+        "reducedMotion": false,
+        "animations": []
+      },
+      "after": {
+        "time": 4433.300000190735,
+        "scrollY": 0,
+        "focus": "A",
+        "focusLabel": "Skip to content",
+        "reducedMotion": false,
+        "animations": []
+      }
+    },
+    {
+      "pattern": "wheel scroll",
+      "before": {
+        "time": 4433.300000190735,
+        "scrollY": 0,
+        "focus": "A",
+        "focusLabel": "Skip to content",
+        "reducedMotion": false,
+        "animations": []
+      },
+      "during": {
+        "time": 4614.300000190735,
+        "scrollY": 760,
+        "focus": "A",
+        "focusLabel": "Skip to content",
+        "reducedMotion": false,
+        "animations": []
+      },
+      "after": {
+        "time": 5065.900000095367,
+        "scrollY": 760,
+        "focus": "A",
+        "focusLabel": "Skip to content",
+        "reducedMotion": false,
+        "animations": []
+      },
+      "screenshot": "PT01-C01-SCROLL"
+    },
+    {
+      "pattern": "reduced motion media and wheel",
+      "before": {
+        "time": 5134.599999904633,
+        "scrollY": 760,
+        "focus": "A",
+        "focusLabel": "Skip to content",
+        "reducedMotion": true,
+        "animations": []
+      },
+      "after": {
+        "time": 5440,
+        "scrollY": 1080,
+        "focus": "A",
+        "focusLabel": "Skip to content",
+        "reducedMotion": true,
+        "animations": []
+      },
+      "limitation": "mid-page emulation; distinct position, not a controlled comparison"
+    }
+  ],
+  "events": [
+    {
+      "type": "pointerover",
+      "timeStamp": 4114.900000095367,
+      "tag": "SPAN"
+    },
+    {
+      "type": "focusin",
+      "timeStamp": 4360,
+      "tag": "A"
+    },
+    {
+      "type": "scroll",
+      "timeStamp": 4437.5
+    },
+    {
+      "type": "scroll",
+      "timeStamp": 5139.900000095367
+    }
+  ]
+}

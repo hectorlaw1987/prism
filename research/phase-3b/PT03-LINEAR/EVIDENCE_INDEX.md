@@ -1,0 +1,63 @@
+# Linear 證據索引
+
+公開頁面完整視窗為本機研究證據。量測只取當前視窗內符合角色的元素，SVG、位圖、沒命中的 section／caption 記為 NOT_AVAILABLE。
+
+<a id="pt03-c01-d"></a>
+
+### PT03-C01-D
+
+1440×900 CSS px，DPR 1，HeadlessChrome/151.0.7922.34，2026-12-23T07:52:46.539Z。狀態 landing viewport。 [PNG](evidence/PT03-C01-D.png) · [量測](measurements/PT03-C01-D.json)。
+
+<a id="pt03-c01-m"></a>
+
+### PT03-C01-M
+
+390×844 CSS px，DPR 1，HeadlessChrome/151.0.7922.34，2026-12-23T07:52:46.215Z。狀態 landing viewport。 [PNG](evidence/PT03-C01-M.png) · [量測](measurements/PT03-C01-M.json)。
+
+<a id="pt03-c01-scroll"></a>
+
+### PT03-C01-SCROLL
+
+1440×900 CSS px，DPR 1，HeadlessChrome/151.0.7922.34，2026-12-23T07:52:49.394Z。狀態 after wheel scroll。 [PNG](evidence/PT03-C01-SCROLL.png) · [量測](measurements/PT03-C01-SCROLL.json)。
+
+<a id="pt03-c01-t"></a>
+
+### PT03-C01-T
+
+1024×768 CSS px，DPR 1，HeadlessChrome/151.0.7922.34，2026-12-23T07:52:46.186Z。狀態 landing viewport。 [PNG](evidence/PT03-C01-T.png) · [量測](measurements/PT03-C01-T.json)。
+
+<a id="pt03-c02-d"></a>
+
+### PT03-C02-D
+
+1440×900 CSS px，DPR 1，HeadlessChrome/151.0.7922.34，2026-12-23T07:52:53.449Z。狀態 landing viewport。 [PNG](evidence/PT03-C02-D.png) · [量測](measurements/PT03-C02-D.json)。
+
+<a id="pt03-c02-m"></a>
+
+### PT03-C02-M
+
+390×844 CSS px，DPR 1，HeadlessChrome/151.0.7922.34，2026-12-23T07:52:54.658Z。狀態 landing viewport。 [PNG](evidence/PT03-C02-M.png) · [量測](measurements/PT03-C02-M.json)。
+
+<a id="pt03-c02-t"></a>
+
+### PT03-C02-T
+
+1024×768 CSS px，DPR 1，HeadlessChrome/151.0.7922.34，2026-12-23T07:52:54.523Z。狀態 landing viewport。 [PNG](evidence/PT03-C02-T.png) · [量測](measurements/PT03-C02-T.json)。
+
+<a id="pt03-c03-d"></a>
+
+### PT03-C03-D
+
+1440×900 CSS px，DPR 1，HeadlessChrome/151.0.7922.34，2026-12-23T07:52:58.735Z。狀態 landing viewport。 [PNG](evidence/PT03-C03-D.png) · [量測](measurements/PT03-C03-D.json)。
+
+<a id="pt03-c03-m"></a>
+
+### PT03-C03-M
+
+390×844 CSS px，DPR 1，HeadlessChrome/151.0.7922.34，2026-12-23T07:52:59.488Z。狀態 landing viewport。 [PNG](evidence/PT03-C03-M.png) · [量測](measurements/PT03-C03-M.json)。
+
+<a id="pt03-c03-t"></a>
+
+### PT03-C03-T
+
+1024×768 CSS px，DPR 1，HeadlessChrome/151.0.7922.34，2026-12-23T07:52:59.172Z。狀態 landing viewport。 [PNG](evidence/PT03-C03-T.png) · [量測](measurements/PT03-C03-T.json)。

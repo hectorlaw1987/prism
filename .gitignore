@@ -4,3 +4,4 @@ dist/
 .env
 .env.*
 research/phase-3a/*/evidence/*.png
+research/phase-3b/*/evidence/*.png

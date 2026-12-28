@@ -1,0 +1,546 @@
+{
+  "schema_version": 1,
+  "path_base": "research/phase-3b",
+  "evidence": [
+    {
+      "evidence_id": "PT01-C01-M",
+      "case_id": "PT01-C01",
+      "url": "https://vercel.com/",
+      "capture_timestamp": "2026-12-23T07:52:01.770Z",
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "dpr": 1
+      },
+      "browser": "HeadlessChrome/151.0.7922.34",
+      "interaction_state": "landing viewport",
+      "sha256": "ba0acfbcfeac6bbbe89c318ae7620a32630fdba3c457c01bde22ff7c20285719",
+      "path": "PT01-VERCEL/evidence/PT01-C01-M.png",
+      "measurement": "PT01-VERCEL/measurements/PT01-C01-M.json",
+      "git_tracking_status": "ignored_untracked_after_install",
+      "redistribution": "LOCAL_REVIEW_ONLY"
+    },
+    {
+      "evidence_id": "PT01-C01-D",
+      "case_id": "PT01-C01",
+      "url": "https://vercel.com/",
+      "capture_timestamp": "2026-12-23T07:52:02.631Z",
+      "viewport": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "browser": "HeadlessChrome/151.0.7922.34",
+      "interaction_state": "landing viewport",
+      "sha256": "63ed96046ae3ef7d9892bdae2b151b40bf4b1cf17f1451ee5f404fd85caea1e4",
+      "path": "PT01-VERCEL/evidence/PT01-C01-D.png",
+      "measurement": "PT01-VERCEL/measurements/PT01-C01-D.json",
+      "git_tracking_status": "ignored_untracked_after_install",
+      "redistribution": "LOCAL_REVIEW_ONLY"
+    },
+    {
+      "evidence_id": "PT01-C01-T",
+      "case_id": "PT01-C01",
+      "url": "https://vercel.com/",
+      "capture_timestamp": "2026-12-23T07:52:02.623Z",
+      "viewport": {
+        "width": 1024,
+        "height": 768,
+        "dpr": 1
+      },
+      "browser": "HeadlessChrome/151.0.7922.34",
+      "interaction_state": "landing viewport",
+      "sha256": "5cc2492a85fe63bf789e62e483fe0906358d229a2eec33fd66fe07f4185a941d",
+      "path": "PT01-VERCEL/evidence/PT01-C01-T.png",
+      "measurement": "PT01-VERCEL/measurements/PT01-C01-T.json",
+      "git_tracking_status": "ignored_untracked_after_install",
+      "redistribution": "LOCAL_REVIEW_ONLY"
+    },
+    {
+      "evidence_id": "PT01-C01-SCROLL",
+      "case_id": "PT01-C01",
+      "url": "https://vercel.com/",
+      "capture_timestamp": "2026-12-23T07:52:03.826Z",
+      "viewport": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "browser": "HeadlessChrome/151.0.7922.34",
+      "interaction_state": "after wheel scroll",
+      "sha256": "7d5856247da9add5b1c9ef03cf595d1cc20c40f5b8342681fdd47e64bc6f6f21",
+      "path": "PT01-VERCEL/evidence/PT01-C01-SCROLL.png",
+      "measurement": "PT01-VERCEL/measurements/PT01-C01-SCROLL.json",
+      "git_tracking_status": "ignored_untracked_after_install",
+      "redistribution": "LOCAL_REVIEW_ONLY"
+    },
+    {
+      "evidence_id": "PT01-C02-D",
+      "case_id": "PT01-C02",
+      "url": "https://vercel.com/products/observability",
+      "capture_timestamp": "2026-12-23T07:52:07.034Z",
+      "viewport": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "browser": "HeadlessChrome/151.0.7922.34",
+      "interaction_state": "landing viewport",
+      "sha256": "802937fd01098f042c4fe4b83f87938407faafe125c6022e0397a08fd430f1cc",
+      "path": "PT01-VERCEL/evidence/PT01-C02-D.png",
+      "measurement": "PT01-VERCEL/measurements/PT01-C02-D.json",
+      "git_tracking_status": "ignored_untracked_after_install",
+      "redistribution": "LOCAL_REVIEW_ONLY"
+    },
+    {
+      "evidence_id": "PT01-C02-T",
+      "case_id": "PT01-C02",
+      "url": "https://vercel.com/products/observability",
+      "capture_timestamp": "2026-12-23T07:52:07.034Z",
+      "viewport": {
+        "width": 1024,
+        "height": 768,
+        "dpr": 1
+      },
+      "browser": "HeadlessChrome/151.0.7922.34",
+      "interaction_state": "landing viewport",
+      "sha256": "bee04f22cc06f8cd2979c57c0f93b533947cca15a0d3f8d7107a8bbd1967632a",
+      "path": "PT01-VERCEL/evidence/PT01-C02-T.png",
+      "measurement": "PT01-VERCEL/measurements/PT01-C02-T.json",
+      "git_tracking_status": "ignored_untracked_after_install",
+      "redistribution": "LOCAL_REVIEW_ONLY"
+    },
+    {
+      "evidence_id": "PT01-C02-M",
+      "case_id": "PT01-C02",
+      "url": "https://vercel.com/products/observability",
+      "capture_timestamp": "2026-12-23T07:52:07.469Z",
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "dpr": 1
+      },
+      "browser": "HeadlessChrome/151.0.7922.34",
+      "interaction_state": "landing viewport",
+      "sha256": "deca3331eaee29e153e99c2c317bc284eee4fa29a9dce48bc33bda3d09a2bdc5",
+      "path": "PT01-VERCEL/evidence/PT01-C02-M.png",
+      "measurement": "PT01-VERCEL/measurements/PT01-C02-M.json",
+      "git_tracking_status": "ignored_untracked_after_install",
+      "redistribution": "LOCAL_REVIEW_ONLY"
+    },
+    {
+      "evidence_id": "PT01-C03-T",
+      "case_id": "PT01-C03",
+      "url": "https://vercel.com/geist/introduction",
+      "capture_timestamp": "2026-12-23T07:52:09.737Z",
+      "viewport": {
+        "width": 1024,
+        "height": 768,
+        "dpr": 1
+      },
+      "browser": "HeadlessChrome/151.0.7922.34",
+      "interaction_state": "landing viewport",
+      "sha256": "236b03dba6af3677056f8bef5f9de2428f02ccd895c397237cd8aef6f7b212cf",
+      "path": "PT01-VERCEL/evidence/PT01-C03-T.png",
+      "measurement": "PT01-VERCEL/measurements/PT01-C03-T.json",
+      "git_tracking_status": "ignored_untracked_after_install",
+      "redistribution": "LOCAL_REVIEW_ONLY"
+    },
+    {
+      "evidence_id": "PT01-C03-M",
+      "case_id": "PT01-C03",
+      "url": "https://vercel.com/geist/introduction",
+      "capture_timestamp": "2026-12-23T07:52:10.742Z",
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "dpr": 1
+      },
+      "browser": "HeadlessChrome/151.0.7922.34",
+      "interaction_state": "landing viewport",
+      "sha256": "bbe7503028080e4c7c36f3a4ac22c0ae470e69ccafee752c42a4a1e1c9a3430f",
+      "path": "PT01-VERCEL/evidence/PT01-C03-M.png",
+      "measurement": "PT01-VERCEL/measurements/PT01-C03-M.json",
+      "git_tracking_status": "ignored_untracked_after_install",
+      "redistribution": "LOCAL_REVIEW_ONLY"
+    },
+    {
+      "evidence_id": "PT01-C03-D",
+      "case_id": "PT01-C03",
+      "url": "https://vercel.com/geist/introduction",
+      "capture_timestamp": "2026-12-23T07:52:10.742Z",
+      "viewport": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "browser": "HeadlessChrome/151.0.7922.34",
+      "interaction_state": "landing viewport",
+      "sha256": "90a3d5ae0c10257460fd56a5ab4a69ab8d95ff6f94e6d1d7e89b8e131cfa021f",
+      "path": "PT01-VERCEL/evidence/PT01-C03-D.png",
+      "measurement": "PT01-VERCEL/measurements/PT01-C03-D.json",
+      "git_tracking_status": "ignored_untracked_after_install",
+      "redistribution": "LOCAL_REVIEW_ONLY"
+    },
+    {
+      "evidence_id": "PT02-C01-M",
+      "case_id": "PT02-C01",
+      "url": "https://www.raycast.com/",
+      "capture_timestamp": "2026-12-23T07:52:17.247Z",
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "dpr": 1
+      },
+      "browser": "HeadlessChrome/151.0.7922.34",
+      "interaction_state": "landing viewport",
+      "sha256": "e13d711f4b6db0869dec9939d087c94d5e01943315ce485ea42f129ea1d2f6f6",
+      "path": "PT02-RAYCAST/evidence/PT02-C01-M.png",
+      "measurement": "PT02-RAYCAST/measurements/PT02-C01-M.json",
+      "git_tracking_status": "ignored_untracked_after_install",
+      "redistribution": "LOCAL_REVIEW_ONLY"
+    },
+    {
+      "evidence_id": "PT02-C01-D",
+      "case_id": "PT02-C01",
+      "url": "https://www.raycast.com/",
+      "capture_timestamp": "2026-12-23T07:52:20.909Z",
+      "viewport": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "browser": "HeadlessChrome/151.0.7922.34",
+      "interaction_state": "landing viewport",
+      "sha256": "590ceba95e944765a8faeb95c918a757c6a634c818a4cd2821080724dcac7a69",
+      "path": "PT02-RAYCAST/evidence/PT02-C01-D.png",
+      "measurement": "PT02-RAYCAST/measurements/PT02-C01-D.json",
+      "git_tracking_status": "ignored_untracked_after_install",
+      "redistribution": "LOCAL_REVIEW_ONLY"
+    },
+    {
+      "evidence_id": "PT02-C01-T",
+      "case_id": "PT02-C01",
+      "url": "https://www.raycast.com/",
+      "capture_timestamp": "2026-12-23T07:52:20.738Z",
+      "viewport": {
+        "width": 1024,
+        "height": 768,
+        "dpr": 1
+      },
+      "browser": "HeadlessChrome/151.0.7922.34",
+      "interaction_state": "landing viewport",
+      "sha256": "4c2f60946b7edf26ea6d489cfb10c33184165ca8150a8626196c182dc7f5a2b8",
+      "path": "PT02-RAYCAST/evidence/PT02-C01-T.png",
+      "measurement": "PT02-RAYCAST/measurements/PT02-C01-T.json",
+      "git_tracking_status": "ignored_untracked_after_install",
+      "redistribution": "LOCAL_REVIEW_ONLY"
+    },
+    {
+      "evidence_id": "PT02-C01-SCROLL",
+      "case_id": "PT02-C01",
+      "url": "https://www.raycast.com/",
+      "capture_timestamp": "2026-12-23T07:52:26.037Z",
+      "viewport": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "browser": "HeadlessChrome/151.0.7922.34",
+      "interaction_state": "after wheel scroll",
+      "sha256": "54ad9f0c87b262dcf13b5e2c4610475a910e84e2639b6463727c1d976a78b8ee",
+      "path": "PT02-RAYCAST/evidence/PT02-C01-SCROLL.png",
+      "measurement": "PT02-RAYCAST/measurements/PT02-C01-SCROLL.json",
+      "git_tracking_status": "ignored_untracked_after_install",
+      "redistribution": "LOCAL_REVIEW_ONLY"
+    },
+    {
+      "evidence_id": "PT02-C02-D",
+      "case_id": "PT02-C02",
+      "url": "https://www.raycast.com/core-features/ai",
+      "capture_timestamp": "2026-12-23T07:52:34.669Z",
+      "viewport": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "browser": "HeadlessChrome/151.0.7922.34",
+      "interaction_state": "landing viewport",
+      "sha256": "c2be30a759622929178b6435d2abb5b744aee0540e048cc6869899286b269cb2",
+      "path": "PT02-RAYCAST/evidence/PT02-C02-D.png",
+      "measurement": "PT02-RAYCAST/measurements/PT02-C02-D.json",
+      "git_tracking_status": "ignored_untracked_after_install",
+      "redistribution": "LOCAL_REVIEW_ONLY"
+    },
+    {
+      "evidence_id": "PT02-C02-T",
+      "case_id": "PT02-C02",
+      "url": "https://www.raycast.com/core-features/ai",
+      "capture_timestamp": "2026-12-23T07:52:34.667Z",
+      "viewport": {
+        "width": 1024,
+        "height": 768,
+        "dpr": 1
+      },
+      "browser": "HeadlessChrome/151.0.7922.34",
+      "interaction_state": "landing viewport",
+      "sha256": "1f2eeea0660be9df079f8f6b8f228433b8cef45679e5da780f3d3960d0dc0742",
+      "path": "PT02-RAYCAST/evidence/PT02-C02-T.png",
+      "measurement": "PT02-RAYCAST/measurements/PT02-C02-T.json",
+      "git_tracking_status": "ignored_untracked_after_install",
+      "redistribution": "LOCAL_REVIEW_ONLY"
+    },
+    {
+      "evidence_id": "PT02-C02-M",
+      "case_id": "PT02-C02",
+      "url": "https://www.raycast.com/core-features/ai",
+      "capture_timestamp": "2026-12-23T07:52:35.029Z",
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "dpr": 1
+      },
+      "browser": "HeadlessChrome/151.0.7922.34",
+      "interaction_state": "landing viewport",
+      "sha256": "7010f1f9f59f1770a5e42de962ec6c64382f0df688894ad6fb18e10ed337ba37",
+      "path": "PT02-RAYCAST/evidence/PT02-C02-M.png",
+      "measurement": "PT02-RAYCAST/measurements/PT02-C02-M.json",
+      "git_tracking_status": "ignored_untracked_after_install",
+      "redistribution": "LOCAL_REVIEW_ONLY"
+    },
+    {
+      "evidence_id": "PT02-C03-M",
+      "case_id": "PT02-C03",
+      "url": "https://developers.raycast.com/api-reference/user-interface/list",
+      "capture_timestamp": "2026-12-23T07:52:38.771Z",
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "dpr": 1
+      },
+      "browser": "HeadlessChrome/151.0.7922.34",
+      "interaction_state": "landing viewport",
+      "sha256": "215d6acefc7161e658b4f1f1c6fca3bc0a374c93b7ad1f2d60d9c3f375d026e5",
+      "path": "PT02-RAYCAST/evidence/PT02-C03-M.png",
+      "measurement": "PT02-RAYCAST/measurements/PT02-C03-M.json",
+      "git_tracking_status": "ignored_untracked_after_install",
+      "redistribution": "LOCAL_REVIEW_ONLY"
+    },
+    {
+      "evidence_id": "PT02-C03-D",
+      "case_id": "PT02-C03",
+      "url": "https://developers.raycast.com/api-reference/user-interface/list",
+      "capture_timestamp": "2026-12-23T07:52:39.845Z",
+      "viewport": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "browser": "HeadlessChrome/151.0.7922.34",
+      "interaction_state": "landing viewport",
+      "sha256": "b1f1ef063e15ed945d93b988b459da8677c6b332e9d199328bbc9850d1d98218",
+      "path": "PT02-RAYCAST/evidence/PT02-C03-D.png",
+      "measurement": "PT02-RAYCAST/measurements/PT02-C03-D.json",
+      "git_tracking_status": "ignored_untracked_after_install",
+      "redistribution": "LOCAL_REVIEW_ONLY"
+    },
+    {
+      "evidence_id": "PT02-C03-T",
+      "case_id": "PT02-C03",
+      "url": "https://developers.raycast.com/api-reference/user-interface/list",
+      "capture_timestamp": "2026-12-23T07:52:40.317Z",
+      "viewport": {
+        "width": 1024,
+        "height": 768,
+        "dpr": 1
+      },
+      "browser": "HeadlessChrome/151.0.7922.34",
+      "interaction_state": "landing viewport",
+      "sha256": "1e20a4b7a88011822a9925ed11c002eae0b0275a74f05a79bad1ece1ec66e711",
+      "path": "PT02-RAYCAST/evidence/PT02-C03-T.png",
+      "measurement": "PT02-RAYCAST/measurements/PT02-C03-T.json",
+      "git_tracking_status": "ignored_untracked_after_install",
+      "redistribution": "LOCAL_REVIEW_ONLY"
+    },
+    {
+      "evidence_id": "PT03-C01-T",
+      "case_id": "PT03-C01",
+      "url": "https://linear.app/",
+      "capture_timestamp": "2026-12-23T07:52:46.186Z",
+      "viewport": {
+        "width": 1024,
+        "height": 768,
+        "dpr": 1
+      },
+      "browser": "HeadlessChrome/151.0.7922.34",
+      "interaction_state": "landing viewport",
+      "sha256": "aae71fd474d8274589c5527d10aaa554825e8a834bedb72fab5657289b1ce65d",
+      "path": "PT03-LINEAR/evidence/PT03-C01-T.png",
+      "measurement": "PT03-LINEAR/measurements/PT03-C01-T.json",
+      "git_tracking_status": "ignored_untracked_after_install",
+      "redistribution": "LOCAL_REVIEW_ONLY"
+    },
+    {
+      "evidence_id": "PT03-C01-D",
+      "case_id": "PT03-C01",
+      "url": "https://linear.app/",
+      "capture_timestamp": "2026-12-23T07:52:46.539Z",
+      "viewport": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "browser": "HeadlessChrome/151.0.7922.34",
+      "interaction_state": "landing viewport",
+      "sha256": "96aeb4e5de61b9267902c0bbd757c98936afe1ddd5df4ef4ae747646870bf96e",
+      "path": "PT03-LINEAR/evidence/PT03-C01-D.png",
+      "measurement": "PT03-LINEAR/measurements/PT03-C01-D.json",
+      "git_tracking_status": "ignored_untracked_after_install",
+      "redistribution": "LOCAL_REVIEW_ONLY"
+    },
+    {
+      "evidence_id": "PT03-C01-M",
+      "case_id": "PT03-C01",
+      "url": "https://linear.app/",
+      "capture_timestamp": "2026-12-23T07:52:46.215Z",
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "dpr": 1
+      },
+      "browser": "HeadlessChrome/151.0.7922.34",
+      "interaction_state": "landing viewport",
+      "sha256": "214c3f8a6af7c86dd0c56c112d2f33b7ad772df6c769103dc9986182fe2f7b87",
+      "path": "PT03-LINEAR/evidence/PT03-C01-M.png",
+      "measurement": "PT03-LINEAR/measurements/PT03-C01-M.json",
+      "git_tracking_status": "ignored_untracked_after_install",
+      "redistribution": "LOCAL_REVIEW_ONLY"
+    },
+    {
+      "evidence_id": "PT03-C01-SCROLL",
+      "case_id": "PT03-C01",
+      "url": "https://linear.app/",
+      "capture_timestamp": "2026-12-23T07:52:49.394Z",
+      "viewport": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "browser": "HeadlessChrome/151.0.7922.34",
+      "interaction_state": "after wheel scroll",
+      "sha256": "74c8dc98982e239730bbc1e4bd24c4de9e3e8b3ff07723a4a9b11ff7025efda2",
+      "path": "PT03-LINEAR/evidence/PT03-C01-SCROLL.png",
+      "measurement": "PT03-LINEAR/measurements/PT03-C01-SCROLL.json",
+      "git_tracking_status": "ignored_untracked_after_install",
+      "redistribution": "LOCAL_REVIEW_ONLY"
+    },
+    {
+      "evidence_id": "PT03-C02-D",
+      "case_id": "PT03-C02",
+      "url": "https://linear.app/workbench",
+      "capture_timestamp": "2026-12-23T07:52:53.449Z",
+      "viewport": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "browser": "HeadlessChrome/151.0.7922.34",
+      "interaction_state": "landing viewport",
+      "sha256": "ad29778862873213add21d14e0c4cc72b6719bbecedf04cfcf0952fb56f5d7f1",
+      "path": "PT03-LINEAR/evidence/PT03-C02-D.png",
+      "measurement": "PT03-LINEAR/measurements/PT03-C02-D.json",
+      "git_tracking_status": "ignored_untracked_after_install",
+      "redistribution": "LOCAL_REVIEW_ONLY"
+    },
+    {
+      "evidence_id": "PT03-C02-T",
+      "case_id": "PT03-C02",
+      "url": "https://linear.app/workbench",
+      "capture_timestamp": "2026-12-23T07:52:54.523Z",
+      "viewport": {
+        "width": 1024,
+        "height": 768,
+        "dpr": 1
+      },
+      "browser": "HeadlessChrome/151.0.7922.34",
+      "interaction_state": "landing viewport",
+      "sha256": "2d94c73866bec86cce6766d5701c10e9e49655232be538726a3e56ed62193a32",
+      "path": "PT03-LINEAR/evidence/PT03-C02-T.png",
+      "measurement": "PT03-LINEAR/measurements/PT03-C02-T.json",
+      "git_tracking_status": "ignored_untracked_after_install",
+      "redistribution": "LOCAL_REVIEW_ONLY"
+    },
+    {
+      "evidence_id": "PT03-C02-M",
+      "case_id": "PT03-C02",
+      "url": "https://linear.app/workbench",
+      "capture_timestamp": "2026-12-23T07:52:54.658Z",
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "dpr": 1
+      },
+      "browser": "HeadlessChrome/151.0.7922.34",
+      "interaction_state": "landing viewport",
+      "sha256": "ca58e649f0a32692438c35dd3c5af8c314cdd8598dc7dcd32397a34fed5da4b4",
+      "path": "PT03-LINEAR/evidence/PT03-C02-M.png",
+      "measurement": "PT03-LINEAR/measurements/PT03-C02-M.json",
+      "git_tracking_status": "ignored_untracked_after_install",
+      "redistribution": "LOCAL_REVIEW_ONLY"
+    },
+    {
+      "evidence_id": "PT03-C03-D",
+      "case_id": "PT03-C03",
+      "url": "https://linear.app/docs",
+      "capture_timestamp": "2026-12-23T07:52:58.735Z",
+      "viewport": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "browser": "HeadlessChrome/151.0.7922.34",
+      "interaction_state": "landing viewport",
+      "sha256": "4bc3863414fadacddc6f14355eab7075ae6e6a0f1e1dd1c09524eee2dcdbf7a9",
+      "path": "PT03-LINEAR/evidence/PT03-C03-D.png",
+      "measurement": "PT03-LINEAR/measurements/PT03-C03-D.json",
+      "git_tracking_status": "ignored_untracked_after_install",
+      "redistribution": "LOCAL_REVIEW_ONLY"
+    },
+    {
+      "evidence_id": "PT03-C03-T",
+      "case_id": "PT03-C03",
+      "url": "https://linear.app/docs",
+      "capture_timestamp": "2026-12-23T07:52:59.172Z",
+      "viewport": {
+        "width": 1024,
+        "height": 768,
+        "dpr": 1
+      },
+      "browser": "HeadlessChrome/151.0.7922.34",
+      "interaction_state": "landing viewport",
+      "sha256": "d4a7175c19ff5511cb16d3d294128ec1e9739d492badd22323b4857694aef851",
+      "path": "PT03-LINEAR/evidence/PT03-C03-T.png",
+      "measurement": "PT03-LINEAR/measurements/PT03-C03-T.json",
+      "git_tracking_status": "ignored_untracked_after_install",
+      "redistribution": "LOCAL_REVIEW_ONLY"
+    },
+    {
+      "evidence_id": "PT03-C03-M",
+      "case_id": "PT03-C03",
+      "url": "https://linear.app/docs",
+      "capture_timestamp": "2026-12-23T07:52:59.488Z",
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "dpr": 1
+      },
+      "browser": "HeadlessChrome/151.0.7922.34",
+      "interaction_state": "landing viewport",
+      "sha256": "8c349dbf7d94fe4377db8c29a90041ddaa1bf73837ba443039fbcc5817e33f83",
+      "path": "PT03-LINEAR/evidence/PT03-C03-M.png",
+      "measurement": "PT03-LINEAR/measurements/PT03-C03-M.json",
+      "git_tracking_status": "ignored_untracked_after_install",
+      "redistribution": "LOCAL_REVIEW_ONLY"
+    }
+  ]
+}
