@@ -1,0 +1,2113 @@
+{
+  "case_id": "MP02-C01",
+  "browser": "HeadlessChrome/151.0.7922.34",
+  "time_origin_ms": 1798443981139.9,
+  "observations": [
+    {
+      "pattern": "hover",
+      "before": [
+        "rgb(255, 255, 255)",
+        "rgba(0, 0, 0, 0)",
+        "none",
+        "all",
+        "0.4s",
+        "0s",
+        "cubic-bezier(0.165, 0.84, 0.44, 1)"
+      ],
+      "after": [
+        "rgb(45, 44, 43)",
+        "rgba(255, 255, 255, 0.91)",
+        "none",
+        "all",
+        "0.4s",
+        "0s",
+        "cubic-bezier(0.165, 0.84, 0.44, 1)"
+      ],
+      "runtime": {
+        "time": 6331,
+        "scrollY": 0,
+        "focus": "BODY",
+        "focusLabel": "Navigation and Content\nSkip to main content\nSkip to main foo",
+        "reducedMotion": false,
+        "animations": [
+          {
+            "state": "running",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 200,
+              "easing": "cubic-bezier(0.165, 0.84, 0.44, 1)",
+              "endDelay": 0,
+              "fill": "backwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 0.9999749300121182
+          },
+          {
+            "state": "running",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 300,
+              "easing": "ease",
+              "endDelay": 0,
+              "fill": "backwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 0.8870917493073803
+          },
+          {
+            "state": "running",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 400,
+              "easing": "cubic-bezier(0.165, 0.84, 0.44, 1)",
+              "endDelay": 0,
+              "fill": "backwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 0.9116437874219219
+          },
+          {
+            "state": "running",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 400,
+              "easing": "cubic-bezier(0.165, 0.84, 0.44, 1)",
+              "endDelay": 0,
+              "fill": "backwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 0.9116437874219219
+          },
+          {
+            "state": "running",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 400,
+              "easing": "cubic-bezier(0.165, 0.84, 0.44, 1)",
+              "endDelay": 0,
+              "fill": "backwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 0.9116437874219219
+          },
+          {
+            "state": "running",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 400,
+              "easing": "cubic-bezier(0.165, 0.84, 0.44, 1)",
+              "endDelay": 0,
+              "fill": "backwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 0.9116437874219219
+          },
+          {
+            "state": "running",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 400,
+              "easing": "cubic-bezier(0.165, 0.84, 0.44, 1)",
+              "endDelay": 0,
+              "fill": "backwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 0.9116437874219219
+          },
+          {
+            "state": "running",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 400,
+              "easing": "cubic-bezier(0.165, 0.84, 0.44, 1)",
+              "endDelay": 0,
+              "fill": "backwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 0.9116437874219219
+          },
+          {
+            "state": "finished",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 1200,
+              "easing": "linear",
+              "endDelay": 0,
+              "fill": "forwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 1
+          },
+          {
+            "state": "finished",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 1200,
+              "easing": "linear",
+              "endDelay": 0,
+              "fill": "forwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 1
+          },
+          {
+            "state": "finished",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 1200,
+              "easing": "linear",
+              "endDelay": 0,
+              "fill": "forwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 1
+          },
+          {
+            "state": "finished",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 1200,
+              "easing": "linear",
+              "endDelay": 0,
+              "fill": "forwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 1
+          },
+          {
+            "state": "finished",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 1200,
+              "easing": "linear",
+              "endDelay": 0,
+              "fill": "forwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 1
+          },
+          {
+            "state": "finished",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 1200,
+              "easing": "linear",
+              "endDelay": 0,
+              "fill": "forwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 1
+          }
+        ]
+      }
+    },
+    {
+      "pattern": "Tab focus",
+      "before": {
+        "time": 6333,
+        "scrollY": 0,
+        "focus": "BODY",
+        "focusLabel": "Navigation and Content\nSkip to main content\nSkip to main foo",
+        "reducedMotion": false,
+        "animations": [
+          {
+            "state": "running",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 300,
+              "easing": "ease",
+              "endDelay": 0,
+              "fill": "backwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 0.9204478192890224
+          },
+          {
+            "state": "running",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 400,
+              "easing": "cubic-bezier(0.165, 0.84, 0.44, 1)",
+              "endDelay": 0,
+              "fill": "backwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 0.9303670952636449
+          },
+          {
+            "state": "running",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 400,
+              "easing": "cubic-bezier(0.165, 0.84, 0.44, 1)",
+              "endDelay": 0,
+              "fill": "backwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 0.9303670952636449
+          },
+          {
+            "state": "running",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 400,
+              "easing": "cubic-bezier(0.165, 0.84, 0.44, 1)",
+              "endDelay": 0,
+              "fill": "backwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 0.9303670952636449
+          },
+          {
+            "state": "running",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 400,
+              "easing": "cubic-bezier(0.165, 0.84, 0.44, 1)",
+              "endDelay": 0,
+              "fill": "backwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 0.9303670952636449
+          },
+          {
+            "state": "running",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 400,
+              "easing": "cubic-bezier(0.165, 0.84, 0.44, 1)",
+              "endDelay": 0,
+              "fill": "backwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 0.9303670952636449
+          },
+          {
+            "state": "running",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 400,
+              "easing": "cubic-bezier(0.165, 0.84, 0.44, 1)",
+              "endDelay": 0,
+              "fill": "backwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 0.9303670952636449
+          },
+          {
+            "state": "finished",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 1200,
+              "easing": "linear",
+              "endDelay": 0,
+              "fill": "forwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 1
+          },
+          {
+            "state": "finished",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 1200,
+              "easing": "linear",
+              "endDelay": 0,
+              "fill": "forwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 1
+          },
+          {
+            "state": "finished",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 1200,
+              "easing": "linear",
+              "endDelay": 0,
+              "fill": "forwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 1
+          },
+          {
+            "state": "finished",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 1200,
+              "easing": "linear",
+              "endDelay": 0,
+              "fill": "forwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 1
+          },
+          {
+            "state": "finished",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 1200,
+              "easing": "linear",
+              "endDelay": 0,
+              "fill": "forwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 1
+          },
+          {
+            "state": "finished",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 1200,
+              "easing": "linear",
+              "endDelay": 0,
+              "fill": "forwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 1
+          },
+          {
+            "state": "finished",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 1200,
+              "easing": "linear",
+              "endDelay": 0,
+              "fill": "forwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 1
+          }
+        ]
+      },
+      "after": {
+        "time": 6336.900000095367,
+        "scrollY": 0,
+        "focus": "A",
+        "focusLabel": "Skip to main content",
+        "reducedMotion": false,
+        "animations": [
+          {
+            "state": "running",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 300,
+              "easing": "ease",
+              "endDelay": 0,
+              "fill": "backwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 0.9204478192890224
+          },
+          {
+            "state": "running",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 400,
+              "easing": "cubic-bezier(0.165, 0.84, 0.44, 1)",
+              "endDelay": 0,
+              "fill": "backwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 0.9303670952636449
+          },
+          {
+            "state": "running",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 400,
+              "easing": "cubic-bezier(0.165, 0.84, 0.44, 1)",
+              "endDelay": 0,
+              "fill": "backwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 0.9303670952636449
+          },
+          {
+            "state": "running",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 400,
+              "easing": "cubic-bezier(0.165, 0.84, 0.44, 1)",
+              "endDelay": 0,
+              "fill": "backwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 0.9303670952636449
+          },
+          {
+            "state": "running",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 400,
+              "easing": "cubic-bezier(0.165, 0.84, 0.44, 1)",
+              "endDelay": 0,
+              "fill": "backwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 0.9303670952636449
+          },
+          {
+            "state": "running",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 400,
+              "easing": "cubic-bezier(0.165, 0.84, 0.44, 1)",
+              "endDelay": 0,
+              "fill": "backwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 0.9303670952636449
+          },
+          {
+            "state": "running",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 400,
+              "easing": "cubic-bezier(0.165, 0.84, 0.44, 1)",
+              "endDelay": 0,
+              "fill": "backwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 0.9303670952636449
+          },
+          {
+            "state": "finished",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 1200,
+              "easing": "linear",
+              "endDelay": 0,
+              "fill": "forwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 1
+          },
+          {
+            "state": "finished",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 1200,
+              "easing": "linear",
+              "endDelay": 0,
+              "fill": "forwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 1
+          },
+          {
+            "state": "finished",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 1200,
+              "easing": "linear",
+              "endDelay": 0,
+              "fill": "forwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 1
+          },
+          {
+            "state": "finished",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 1200,
+              "easing": "linear",
+              "endDelay": 0,
+              "fill": "forwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 1
+          },
+          {
+            "state": "finished",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 1200,
+              "easing": "linear",
+              "endDelay": 0,
+              "fill": "forwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 1
+          },
+          {
+            "state": "finished",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 1200,
+              "easing": "linear",
+              "endDelay": 0,
+              "fill": "forwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 1
+          },
+          {
+            "state": "finished",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 1200,
+              "easing": "linear",
+              "endDelay": 0,
+              "fill": "forwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 1
+          }
+        ]
+      }
+    },
+    {
+      "pattern": "wheel scroll",
+      "before": {
+        "time": 6337.099999904633,
+        "scrollY": 0,
+        "focus": "A",
+        "focusLabel": "Skip to main content",
+        "reducedMotion": false,
+        "animations": [
+          {
+            "state": "running",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 300,
+              "easing": "ease",
+              "endDelay": 0,
+              "fill": "backwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 0.9204478192890224
+          },
+          {
+            "state": "running",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 400,
+              "easing": "cubic-bezier(0.165, 0.84, 0.44, 1)",
+              "endDelay": 0,
+              "fill": "backwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 0.9303670952636449
+          },
+          {
+            "state": "running",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 400,
+              "easing": "cubic-bezier(0.165, 0.84, 0.44, 1)",
+              "endDelay": 0,
+              "fill": "backwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 0.9303670952636449
+          },
+          {
+            "state": "running",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 400,
+              "easing": "cubic-bezier(0.165, 0.84, 0.44, 1)",
+              "endDelay": 0,
+              "fill": "backwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 0.9303670952636449
+          },
+          {
+            "state": "running",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 400,
+              "easing": "cubic-bezier(0.165, 0.84, 0.44, 1)",
+              "endDelay": 0,
+              "fill": "backwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 0.9303670952636449
+          },
+          {
+            "state": "running",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 400,
+              "easing": "cubic-bezier(0.165, 0.84, 0.44, 1)",
+              "endDelay": 0,
+              "fill": "backwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 0.9303670952636449
+          },
+          {
+            "state": "running",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 400,
+              "easing": "cubic-bezier(0.165, 0.84, 0.44, 1)",
+              "endDelay": 0,
+              "fill": "backwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 0.9303670952636449
+          },
+          {
+            "state": "finished",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 1200,
+              "easing": "linear",
+              "endDelay": 0,
+              "fill": "forwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 1
+          },
+          {
+            "state": "finished",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 1200,
+              "easing": "linear",
+              "endDelay": 0,
+              "fill": "forwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 1
+          },
+          {
+            "state": "finished",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 1200,
+              "easing": "linear",
+              "endDelay": 0,
+              "fill": "forwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 1
+          },
+          {
+            "state": "finished",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 1200,
+              "easing": "linear",
+              "endDelay": 0,
+              "fill": "forwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 1
+          },
+          {
+            "state": "finished",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 1200,
+              "easing": "linear",
+              "endDelay": 0,
+              "fill": "forwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 1
+          },
+          {
+            "state": "finished",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 1200,
+              "easing": "linear",
+              "endDelay": 0,
+              "fill": "forwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 1
+          },
+          {
+            "state": "finished",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 1200,
+              "easing": "linear",
+              "endDelay": 0,
+              "fill": "forwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 1
+          }
+        ]
+      },
+      "during": {
+        "time": 6450.699999809265,
+        "scrollY": 0,
+        "focus": "A",
+        "focusLabel": "Skip to main content",
+        "reducedMotion": false,
+        "animations": [
+          {
+            "state": "running",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 378.35900176640615,
+              "easing": "cubic-bezier(0.165, 0.84, 0.44, 1)",
+              "endDelay": 0,
+              "fill": "backwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 0.7232295281594697
+          },
+          {
+            "state": "running",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 378.35900176640615,
+              "easing": "cubic-bezier(0.165, 0.84, 0.44, 1)",
+              "endDelay": 0,
+              "fill": "backwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 0.7232295281594697
+          },
+          {
+            "state": "running",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 378.35900176640615,
+              "easing": "cubic-bezier(0.165, 0.84, 0.44, 1)",
+              "endDelay": 0,
+              "fill": "backwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 0.7232295281594697
+          },
+          {
+            "state": "running",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 378.35900176640615,
+              "easing": "cubic-bezier(0.165, 0.84, 0.44, 1)",
+              "endDelay": 0,
+              "fill": "backwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 0.7232295281594697
+          },
+          {
+            "state": "running",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 378.35900176640615,
+              "easing": "cubic-bezier(0.165, 0.84, 0.44, 1)",
+              "endDelay": 0,
+              "fill": "backwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 0.7232295281594697
+          },
+          {
+            "state": "running",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 378.35900176640615,
+              "easing": "cubic-bezier(0.165, 0.84, 0.44, 1)",
+              "endDelay": 0,
+              "fill": "backwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 0.7232295281594697
+          },
+          {
+            "state": "finished",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 1200,
+              "easing": "linear",
+              "endDelay": 0,
+              "fill": "forwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 1
+          },
+          {
+            "state": "finished",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 1200,
+              "easing": "linear",
+              "endDelay": 0,
+              "fill": "forwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 1
+          },
+          {
+            "state": "finished",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 1200,
+              "easing": "linear",
+              "endDelay": 0,
+              "fill": "forwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 1
+          },
+          {
+            "state": "finished",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 1200,
+              "easing": "linear",
+              "endDelay": 0,
+              "fill": "forwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 1
+          },
+          {
+            "state": "finished",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 1200,
+              "easing": "linear",
+              "endDelay": 0,
+              "fill": "forwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 1
+          },
+          {
+            "state": "finished",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 1200,
+              "easing": "linear",
+              "endDelay": 0,
+              "fill": "forwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 1
+          },
+          {
+            "state": "finished",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 1200,
+              "easing": "linear",
+              "endDelay": 0,
+              "fill": "forwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 1
+          },
+          {
+            "state": "finished",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 1200,
+              "easing": "linear",
+              "endDelay": 0,
+              "fill": "forwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 1
+          }
+        ]
+      },
+      "after": {
+        "time": 6902.199999809265,
+        "scrollY": 760,
+        "focus": "A",
+        "focusLabel": "Skip to main content",
+        "reducedMotion": false,
+        "animations": [
+          {
+            "state": "running",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 300,
+              "easing": "ease-out",
+              "endDelay": 0,
+              "fill": "backwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 0.9706099863646243
+          },
+          {
+            "state": "running",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 300,
+              "easing": "ease-in-out",
+              "endDelay": 0,
+              "fill": "backwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 0.9644226724332158
+          },
+          {
+            "state": "running",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 300,
+              "easing": "ease-in",
+              "endDelay": 0,
+              "fill": "backwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 0.7887270572318846
+          },
+          {
+            "state": "running",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 300,
+              "easing": "ease-in",
+              "endDelay": 0,
+              "fill": "backwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 0.7887270572318846
+          },
+          {
+            "state": "running",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 300,
+              "easing": "ease-in",
+              "endDelay": 0,
+              "fill": "backwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 0.7887270572318846
+          },
+          {
+            "state": "running",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 300,
+              "easing": "ease",
+              "endDelay": 0,
+              "fill": "backwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 0.9827658401784599
+          },
+          {
+            "state": "running",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 150,
+              "easing": "ease-in-out",
+              "endDelay": 0,
+              "fill": "backwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 0.5778775569674854
+          },
+          {
+            "state": "finished",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 1200,
+              "easing": "linear",
+              "endDelay": 0,
+              "fill": "forwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 1
+          },
+          {
+            "state": "finished",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 1200,
+              "easing": "linear",
+              "endDelay": 0,
+              "fill": "forwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 1
+          },
+          {
+            "state": "finished",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 1200,
+              "easing": "linear",
+              "endDelay": 0,
+              "fill": "forwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 1
+          },
+          {
+            "state": "finished",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 1200,
+              "easing": "linear",
+              "endDelay": 0,
+              "fill": "forwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 1
+          },
+          {
+            "state": "finished",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 1200,
+              "easing": "linear",
+              "endDelay": 0,
+              "fill": "forwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 1
+          },
+          {
+            "state": "finished",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 1200,
+              "easing": "linear",
+              "endDelay": 0,
+              "fill": "forwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 1
+          },
+          {
+            "state": "finished",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 1200,
+              "easing": "linear",
+              "endDelay": 0,
+              "fill": "forwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 1
+          }
+        ]
+      },
+      "screenshot": "MP02-C01-SCROLL"
+    },
+    {
+      "pattern": "reduced motion media and wheel",
+      "before": {
+        "time": 6973.400000095367,
+        "scrollY": 760,
+        "focus": "A",
+        "focusLabel": "Skip to main content",
+        "reducedMotion": true,
+        "animations": [
+          {
+            "state": "running",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 400,
+              "easing": "ease-in-out",
+              "endDelay": 0,
+              "fill": "backwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 0
+          },
+          {
+            "state": "finished",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 1200,
+              "easing": "linear",
+              "endDelay": 0,
+              "fill": "forwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 1
+          },
+          {
+            "state": "finished",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 1200,
+              "easing": "linear",
+              "endDelay": 0,
+              "fill": "forwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 1
+          },
+          {
+            "state": "finished",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 1200,
+              "easing": "linear",
+              "endDelay": 0,
+              "fill": "forwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 1
+          },
+          {
+            "state": "finished",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 1200,
+              "easing": "linear",
+              "endDelay": 0,
+              "fill": "forwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 1
+          },
+          {
+            "state": "finished",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 1200,
+              "easing": "linear",
+              "endDelay": 0,
+              "fill": "forwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 1
+          },
+          {
+            "state": "finished",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 1200,
+              "easing": "linear",
+              "endDelay": 0,
+              "fill": "forwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 1
+          },
+          {
+            "state": "finished",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 1200,
+              "easing": "linear",
+              "endDelay": 0,
+              "fill": "forwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 1
+          },
+          {
+            "state": "finished",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 1200,
+              "easing": "linear",
+              "endDelay": 0,
+              "fill": "forwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 1
+          },
+          {
+            "state": "finished",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 1200,
+              "easing": "linear",
+              "endDelay": 0,
+              "fill": "forwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 1
+          },
+          {
+            "state": "finished",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 1200,
+              "easing": "linear",
+              "endDelay": 0,
+              "fill": "forwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 1
+          },
+          {
+            "state": "finished",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 1200,
+              "easing": "linear",
+              "endDelay": 0,
+              "fill": "forwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 1
+          }
+        ]
+      },
+      "after": {
+        "time": 7319.900000095367,
+        "scrollY": 1080,
+        "focus": "A",
+        "focusLabel": "Skip to main content",
+        "reducedMotion": true,
+        "animations": [
+          {
+            "state": "running",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 400,
+              "easing": "ease-in-out",
+              "endDelay": 0,
+              "fill": "backwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 0.8861029475964052
+          },
+          {
+            "state": "running",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 400,
+              "easing": "ease-in-out",
+              "endDelay": 0,
+              "fill": "backwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 0.8861029475964052
+          },
+          {
+            "state": "running",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 400,
+              "easing": "ease-in-out",
+              "endDelay": 0,
+              "fill": "backwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 0.4875964654665186
+          },
+          {
+            "state": "running",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 400,
+              "easing": "ease-in-out",
+              "endDelay": 0,
+              "fill": "backwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 0.12393516996517472
+          },
+          {
+            "state": "running",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 400,
+              "easing": "ease-in-out",
+              "endDelay": 0,
+              "fill": "backwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 0.7752548662747197
+          },
+          {
+            "state": "running",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 400,
+              "easing": "ease-in-out",
+              "endDelay": 0,
+              "fill": "backwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 0.12393516996517472
+          },
+          {
+            "state": "running",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 400,
+              "easing": "ease-in-out",
+              "endDelay": 0,
+              "fill": "backwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 0.12393516996517472
+          },
+          {
+            "state": "finished",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 1200,
+              "easing": "linear",
+              "endDelay": 0,
+              "fill": "forwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 1
+          },
+          {
+            "state": "finished",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 1200,
+              "easing": "linear",
+              "endDelay": 0,
+              "fill": "forwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 1
+          },
+          {
+            "state": "finished",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 1200,
+              "easing": "linear",
+              "endDelay": 0,
+              "fill": "forwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 1
+          },
+          {
+            "state": "finished",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 1200,
+              "easing": "linear",
+              "endDelay": 0,
+              "fill": "forwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 1
+          },
+          {
+            "state": "finished",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 1200,
+              "easing": "linear",
+              "endDelay": 0,
+              "fill": "forwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 1
+          },
+          {
+            "state": "finished",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 1200,
+              "easing": "linear",
+              "endDelay": 0,
+              "fill": "forwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 1
+          },
+          {
+            "state": "finished",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 1200,
+              "easing": "linear",
+              "endDelay": 0,
+              "fill": "forwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "computed": 1
+          }
+        ]
+      },
+      "limitation": "mid-page emulation; distinct position, not a controlled comparison"
+    }
+  ],
+  "events": [
+    {
+      "type": "pointerover",
+      "timeStamp": 6126.900000095367,
+      "tag": "A"
+    },
+    {
+      "type": "transitionrun",
+      "timeStamp": 6136.099999904633,
+      "tag": "A",
+      "property": "color",
+      "elapsed": 0
+    },
+    {
+      "type": "transitionrun",
+      "timeStamp": 6136.099999904633,
+      "tag": "A",
+      "property": "background-color",
+      "elapsed": 0
+    },
+    {
+      "type": "transitionrun",
+      "timeStamp": 6136.099999904633,
+      "tag": "A",
+      "property": "border-bottom-color",
+      "elapsed": 0
+    },
+    {
+      "type": "transitionrun",
+      "timeStamp": 6136.099999904633,
+      "tag": "A",
+      "property": "border-left-color",
+      "elapsed": 0
+    },
+    {
+      "type": "transitionrun",
+      "timeStamp": 6136.099999904633,
+      "tag": "A",
+      "property": "border-right-color",
+      "elapsed": 0
+    },
+    {
+      "type": "transitionrun",
+      "timeStamp": 6136.099999904633,
+      "tag": "A",
+      "property": "border-top-color",
+      "elapsed": 0
+    },
+    {
+      "type": "transitionrun",
+      "timeStamp": 6136.099999904633,
+      "tag": "A",
+      "property": "color",
+      "elapsed": 0
+    },
+    {
+      "type": "transitionrun",
+      "timeStamp": 6139.599999904633,
+      "tag": "DIV",
+      "property": "color",
+      "elapsed": 0
+    },
+    {
+      "type": "focusin",
+      "timeStamp": 6334.400000095367,
+      "tag": "A"
+    },
+    {
+      "type": "pointerover",
+      "timeStamp": 6358.599999904633,
+      "tag": "P"
+    },
+    {
+      "type": "transitionend",
+      "timeStamp": 6359.400000095367,
+      "tag": "A",
+      "property": "color",
+      "elapsed": 0.2
+    },
+    {
+      "type": "transitionrun",
+      "timeStamp": 6359.400000095367,
+      "tag": "A",
+      "property": "background-color",
+      "elapsed": 0
+    },
+    {
+      "type": "transitionrun",
+      "timeStamp": 6367.299999713898,
+      "tag": "A",
+      "property": "border-bottom-color",
+      "elapsed": 0
+    },
+    {
+      "type": "transitionrun",
+      "timeStamp": 6367.299999713898,
+      "tag": "A",
+      "property": "border-left-color",
+      "elapsed": 0
+    },
+    {
+      "type": "transitionrun",
+      "timeStamp": 6367.299999713898,
+      "tag": "A",
+      "property": "border-right-color",
+      "elapsed": 0
+    },
+    {
+      "type": "transitionrun",
+      "timeStamp": 6367.299999713898,
+      "tag": "A",
+      "property": "border-top-color",
+      "elapsed": 0
+    },
+    {
+      "type": "transitionrun",
+      "timeStamp": 6367.299999713898,
+      "tag": "A",
+      "property": "color",
+      "elapsed": 0
+    },
+    {
+      "type": "pointerover",
+      "timeStamp": 6617.5,
+      "tag": "DIV"
+    },
+    {
+      "type": "scroll",
+      "timeStamp": 6617.099999904633
+    },
+    {
+      "type": "transitionend",
+      "timeStamp": 6617.699999809265,
+      "tag": "DIV",
+      "property": "color",
+      "elapsed": 0.3
+    },
+    {
+      "type": "transitionrun",
+      "timeStamp": 6651.099999904633,
+      "tag": "DIV",
+      "property": "background-color",
+      "elapsed": 0
+    },
+    {
+      "type": "transitionrun",
+      "timeStamp": 6651.099999904633,
+      "tag": "DIV",
+      "property": "height",
+      "elapsed": 0
+    },
+    {
+      "type": "transitionrun",
+      "timeStamp": 6651.099999904633,
+      "tag": "IMG",
+      "property": "filter",
+      "elapsed": 0
+    },
+    {
+      "type": "transitionrun",
+      "timeStamp": 6651.099999904633,
+      "tag": "IMG",
+      "property": "max-height",
+      "elapsed": 0
+    },
+    {
+      "type": "transitionrun",
+      "timeStamp": 6651.099999904633,
+      "tag": "A",
+      "property": "color",
+      "elapsed": 0
+    },
+    {
+      "type": "transitionrun",
+      "timeStamp": 6651.099999904633,
+      "tag": "BUTTON",
+      "property": "opacity",
+      "elapsed": 0
+    },
+    {
+      "type": "transitionrun",
+      "timeStamp": 6651.099999904633,
+      "tag": "IMG",
+      "property": "opacity",
+      "elapsed": 0
+    },
+    {
+      "type": "transitionrun",
+      "timeStamp": 6659.5,
+      "tag": "DIV",
+      "property": "color",
+      "elapsed": 0
+    },
+    {
+      "type": "scroll",
+      "timeStamp": 6686.099999904633,
+      "tag": "UL"
+    },
+    {
+      "type": "transitionend",
+      "timeStamp": 6732.199999809265,
+      "tag": "A",
+      "property": "background-color",
+      "elapsed": 0.37835900176640613
+    },
+    {
+      "type": "transitionend",
+      "timeStamp": 6732.199999809265,
+      "tag": "A",
+      "property": "border-bottom-color",
+      "elapsed": 0.37835900176640613
+    },
+    {
+      "type": "transitionend",
+      "timeStamp": 6732.199999809265,
+      "tag": "A",
+      "property": "border-left-color",
+      "elapsed": 0.37835900176640613
+    },
+    {
+      "type": "transitionend",
+      "timeStamp": 6732.199999809265,
+      "tag": "A",
+      "property": "border-right-color",
+      "elapsed": 0.37835900176640613
+    },
+    {
+      "type": "transitionend",
+      "timeStamp": 6732.199999809265,
+      "tag": "A",
+      "property": "border-top-color",
+      "elapsed": 0.37835900176640613
+    },
+    {
+      "type": "transitionend",
+      "timeStamp": 6732.199999809265,
+      "tag": "A",
+      "property": "color",
+      "elapsed": 0.37835900176640613
+    },
+    {
+      "type": "scroll",
+      "timeStamp": 6732.699999809265,
+      "tag": "UL"
+    },
+    {
+      "type": "scroll",
+      "timeStamp": 6785.099999904633,
+      "tag": "UL"
+    },
+    {
+      "type": "transitionend",
+      "timeStamp": 6800.099999904633,
+      "tag": "BUTTON",
+      "property": "opacity",
+      "elapsed": 0.15
+    },
+    {
+      "type": "scroll",
+      "timeStamp": 6821,
+      "tag": "UL"
+    },
+    {
+      "type": "transitionrun",
+      "timeStamp": 6825.199999809265,
+      "tag": "BUTTON",
+      "property": "opacity",
+      "elapsed": 0
+    },
+    {
+      "type": "transitionend",
+      "timeStamp": 6851.599999904633,
+      "tag": "A",
+      "property": "color",
+      "elapsed": 0.2
+    },
+    {
+      "type": "scroll",
+      "timeStamp": 6852,
+      "tag": "UL"
+    },
+    {
+      "type": "scroll",
+      "timeStamp": 6893.900000095367,
+      "tag": "UL"
+    },
+    {
+      "type": "scroll",
+      "timeStamp": 6930.900000095367,
+      "tag": "UL"
+    },
+    {
+      "type": "transitionend",
+      "timeStamp": 6942.099999904633,
+      "tag": "DIV",
+      "property": "background-color",
+      "elapsed": 0.3
+    },
+    {
+      "type": "transitionend",
+      "timeStamp": 6942.099999904633,
+      "tag": "DIV",
+      "property": "height",
+      "elapsed": 0.3
+    },
+    {
+      "type": "transitionend",
+      "timeStamp": 6942.099999904633,
+      "tag": "IMG",
+      "property": "filter",
+      "elapsed": 0.3
+    },
+    {
+      "type": "transitionend",
+      "timeStamp": 6942.099999904633,
+      "tag": "IMG",
+      "property": "max-height",
+      "elapsed": 0.3
+    },
+    {
+      "type": "transitionend",
+      "timeStamp": 6942.099999904633,
+      "tag": "IMG",
+      "property": "opacity",
+      "elapsed": 0.3
+    },
+    {
+      "type": "transitionend",
+      "timeStamp": 6951.799999713898,
+      "tag": "DIV",
+      "property": "color",
+      "elapsed": 0.3
+    },
+    {
+      "type": "transitionend",
+      "timeStamp": 6967.5,
+      "tag": "BUTTON",
+      "property": "opacity",
+      "elapsed": 0.15
+    },
+    {
+      "type": "scroll",
+      "timeStamp": 6971.099999904633,
+      "tag": "UL"
+    },
+    {
+      "type": "pointerover",
+      "timeStamp": 7027.699999809265,
+      "tag": "H2"
+    },
+    {
+      "type": "scroll",
+      "timeStamp": 7013.900000095367,
+      "tag": "UL"
+    },
+    {
+      "type": "scroll",
+      "timeStamp": 7027.199999809265
+    },
+    {
+      "type": "transitionrun",
+      "timeStamp": 7027.900000095367,
+      "tag": "IMG",
+      "property": "opacity",
+      "elapsed": 0
+    },
+    {
+      "type": "transitionrun",
+      "timeStamp": 7027.900000095367,
+      "tag": "IMG",
+      "property": "opacity",
+      "elapsed": 0
+    },
+    {
+      "type": "transitionrun",
+      "timeStamp": 7051.099999904633,
+      "tag": "BUTTON",
+      "property": "opacity",
+      "elapsed": 0
+    },
+    {
+      "type": "transitionrun",
+      "timeStamp": 7051.099999904633,
+      "tag": "BUTTON",
+      "property": "opacity",
+      "elapsed": 0
+    },
+    {
+      "type": "transitionrun",
+      "timeStamp": 7051.099999904633,
+      "tag": "IMG",
+      "property": "opacity",
+      "elapsed": 0
+    },
+    {
+      "type": "scroll",
+      "timeStamp": 7051.199999809265,
+      "tag": "UL"
+    },
+    {
+      "type": "transitionrun",
+      "timeStamp": 7123.299999713898,
+      "tag": "IMG",
+      "property": "opacity",
+      "elapsed": 0
+    },
+    {
+      "type": "scroll",
+      "timeStamp": 7123.299999713898,
+      "tag": "UL"
+    },
+    {
+      "type": "transitionend",
+      "timeStamp": 7222,
+      "tag": "BUTTON",
+      "property": "opacity",
+      "elapsed": 0.15
+    },
+    {
+      "type": "transitionend",
+      "timeStamp": 7222,
+      "tag": "BUTTON",
+      "property": "opacity",
+      "elapsed": 0.15
+    },
+    {
+      "type": "transitionrun",
+      "timeStamp": 7222,
+      "tag": "IMG",
+      "property": "opacity",
+      "elapsed": 0
+    },
+    {
+      "type": "transitionrun",
+      "timeStamp": 7222,
+      "tag": "IMG",
+      "property": "opacity",
+      "elapsed": 0
+    },
+    {
+      "type": "transitionrun",
+      "timeStamp": 7222,
+      "tag": "IMG",
+      "property": "opacity",
+      "elapsed": 0
+    },
+    {
+      "type": "scroll",
+      "timeStamp": 7222.400000095367,
+      "tag": "UL"
+    },
+    {
+      "type": "scroll",
+      "timeStamp": 7239.699999809265,
+      "tag": "UL"
+    },
+    {
+      "type": "scroll",
+      "timeStamp": 7272.900000095367,
+      "tag": "UL"
+    }
+  ]
+}

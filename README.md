@@ -2,7 +2,9 @@
 
 PRISM（Personal Reusable Intelligence & Style Modules）是 Hector 的獨立設計研究與規格儲存庫。長期研究目標是多風格 HTML 簡報及互動報告，日後可封裝為可重用的 Codex Skill。
 
-目前停在 Phase 3A.1。三個資料敘事來源的選案與採納建議見[研究總結](research/phase-3a/SYNTHESIS.md)。本輪複查以[獨立稽核](research/phase-3a/INDEPENDENT_AUDIT.md)為準，先前[驗收稽核](research/phase-3a/AUDIT_REPORT.md)保留原判定。工作可從[按需載入規格](governance/CONTEXT_LOADING_PROTOCOL.md)、[規則索引](design-system/data-storytelling/RULE_INDEX.md)及[選圖指南](design-system/data-storytelling/CHART_SELECTION.md)開始。
+目前停在 Phase 3C，CP02 已保存 S01 研究與共用 token 架構。Phase 3C 研究與獨立 High 審查已完成，Phase 3C.1 修正及 S02／S03 研究規格已獲核准納入 CP03，並保留驗收限制。Phase 3D 尚未開始。 [Phase 3C 研究](research/phase-3c/SYNTHESIS.md) · [跨風格對照](research/phase-3c/CROSS_STYLE_COMPARISON.md)。
+
+三個資料敘事來源的選案與採納建議見[研究總結](research/phase-3a/SYNTHESIS.md)。本輪複查以[獨立稽核](research/phase-3a/INDEPENDENT_AUDIT.md)為準，先前[驗收稽核](research/phase-3a/AUDIT_REPORT.md)保留原判定。工作可從[按需載入規格](governance/CONTEXT_LOADING_PROTOCOL.md)、[規則索引](design-system/data-storytelling/RULE_INDEX.md)及[選圖指南](design-system/data-storytelling/CHART_SELECTION.md)開始。
 
 - [專案章程](governance/PROJECT_CHARTER.md)
 - [美學評分與判讀](governance/AESTHETIC_DNA.md)

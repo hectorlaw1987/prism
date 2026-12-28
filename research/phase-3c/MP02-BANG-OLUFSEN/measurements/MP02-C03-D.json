@@ -1,0 +1,419 @@
+{
+  "evidenceId": "MP02-C03-D",
+  "timestamp": "2026-12-28T07:46:37.936Z",
+  "browser": "HeadlessChrome/151.0.7922.34",
+  "state": "landing viewport",
+  "url": "https://www.bang-olufsen.com/en/us/story/centennial-collection",
+  "title": "The Centennial Collection | B&O",
+  "headline": "100 YEARS OF BANG & OLUFSEN. THREE SPECIAL EDITIONS.",
+  "viewport": {
+    "width": 1440,
+    "height": 900,
+    "dpr": 1
+  },
+  "reducedMotion": false,
+  "rows": [
+    {
+      "role": "body",
+      "selector": "body",
+      "element": "body",
+      "classNames": [
+        "app",
+        "js-focus-visible"
+      ],
+      "classification": "MEASURED",
+      "rect": [
+        0,
+        0,
+        1440,
+        8293.703125
+      ],
+      "styles": {
+        "fontFamily": "BeoSupreme, \"Lexend Deca\", Arial, Helvetica, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "18.4px",
+        "letterSpacing": "normal",
+        "fontVariantNumeric": "normal",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderTopColor": "rgb(0, 0, 0)",
+        "borderTopWidth": "0px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "width": "1440px",
+        "maxWidth": "none",
+        "display": "block",
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none",
+        "gap": "normal",
+        "flexDirection": "row",
+        "flexWrap": "nowrap",
+        "alignItems": "normal",
+        "justifyContent": "normal",
+        "opacity": "1",
+        "transform": "none",
+        "transitionProperty": "all",
+        "transitionDuration": "0s",
+        "transitionDelay": "0s",
+        "transitionTimingFunction": "ease"
+      },
+      "effectiveSurface": {
+        "classification": "NOT_AVAILABLE",
+        "reason": "transparent, missing or dependent on composition"
+      }
+    },
+    {
+      "role": "hero",
+      "selector": "h1",
+      "element": "h1",
+      "classNames": [
+        "h5",
+        "subtitle"
+      ],
+      "classification": "MEASURED",
+      "rect": [
+        40,
+        144,
+        680,
+        24
+      ],
+      "styles": {
+        "fontFamily": "BeoSupreme, \"Lexend Deca\", Arial, Helvetica, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "1.7px",
+        "fontVariantNumeric": "normal",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderTopColor": "rgb(255, 255, 255)",
+        "borderTopWidth": "0px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "padding": "0px",
+        "margin": "0px 0px 8px",
+        "width": "680px",
+        "maxWidth": "none",
+        "display": "block",
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none",
+        "gap": "normal",
+        "flexDirection": "row",
+        "flexWrap": "nowrap",
+        "alignItems": "normal",
+        "justifyContent": "normal",
+        "opacity": "1",
+        "transform": "none",
+        "transitionProperty": "all",
+        "transitionDuration": "0s",
+        "transitionDelay": "0s",
+        "transitionTimingFunction": "ease"
+      },
+      "effectiveSurface": {
+        "classification": "NOT_AVAILABLE",
+        "reason": "transparent, missing or dependent on composition"
+      }
+    },
+    {
+      "role": "section",
+      "selector": "h2",
+      "element": "h2",
+      "classNames": [
+        "new-immersive",
+        "h1A",
+        "title"
+      ],
+      "classification": "MEASURED",
+      "rect": [
+        40,
+        176,
+        1134.234375,
+        96
+      ],
+      "styles": {
+        "fontFamily": "BeoSupreme, \"Lexend Deca\", Arial, Helvetica, sans-serif",
+        "fontSize": "80px",
+        "fontWeight": "400",
+        "lineHeight": "96px",
+        "letterSpacing": "-0.5px",
+        "fontVariantNumeric": "normal",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderTopColor": "rgb(255, 255, 255)",
+        "borderTopWidth": "0px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "padding": "0px",
+        "margin": "0px 0px 16px",
+        "width": "1134.23px",
+        "maxWidth": "none",
+        "display": "block",
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none",
+        "gap": "normal",
+        "flexDirection": "row",
+        "flexWrap": "nowrap",
+        "alignItems": "normal",
+        "justifyContent": "normal",
+        "opacity": "1",
+        "transform": "none",
+        "transitionProperty": "all",
+        "transitionDuration": "0s",
+        "transitionDelay": "0s",
+        "transitionTimingFunction": "ease"
+      },
+      "effectiveSurface": {
+        "classification": "NOT_AVAILABLE",
+        "reason": "transparent, missing or dependent on composition"
+      }
+    },
+    {
+      "role": "bodyCopy",
+      "selector": "main p",
+      "classification": "NOT_AVAILABLE",
+      "effectiveSurface": {
+        "classification": "NOT_AVAILABLE",
+        "reason": "transparent, missing or dependent on composition"
+      }
+    },
+    {
+      "role": "caption",
+      "selector": "figcaption,small,[class*=caption]",
+      "classification": "NOT_AVAILABLE",
+      "effectiveSurface": {
+        "classification": "NOT_AVAILABLE",
+        "reason": "transparent, missing or dependent on composition"
+      }
+    },
+    {
+      "role": "nav",
+      "selector": "nav,header",
+      "classification": "NOT_AVAILABLE",
+      "effectiveSurface": {
+        "classification": "NOT_AVAILABLE",
+        "reason": "transparent, missing or dependent on composition"
+      }
+    },
+    {
+      "role": "button",
+      "selector": "button,[role=button],a[class*=button]",
+      "element": "button",
+      "classNames": [
+        "sc-182o2pm-0",
+        "iQDRjs",
+        "a-navToggle"
+      ],
+      "classification": "MEASURED",
+      "rect": [
+        36,
+        49,
+        76,
+        18
+      ],
+      "styles": {
+        "fontFamily": "BeoSupreme, \"Lexend Deca\", Arial, Helvetica, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "18.4px",
+        "letterSpacing": "normal",
+        "fontVariantNumeric": "normal",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderTopColor": "rgb(0, 0, 0)",
+        "borderTopWidth": "0px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "width": "76px",
+        "maxWidth": "none",
+        "display": "flex",
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none",
+        "gap": "normal",
+        "flexDirection": "row",
+        "flexWrap": "nowrap",
+        "alignItems": "center",
+        "justifyContent": "normal",
+        "opacity": "1",
+        "transform": "none",
+        "transitionProperty": "all",
+        "transitionDuration": "0s",
+        "transitionDelay": "0s",
+        "transitionTimingFunction": "ease"
+      },
+      "effectiveSurface": {
+        "classification": "NOT_AVAILABLE",
+        "reason": "transparent, missing or dependent on composition"
+      }
+    },
+    {
+      "role": "button",
+      "selector": "button,[role=button],a[class*=button]",
+      "element": "button",
+      "classNames": [
+        "btn-cta-profile"
+      ],
+      "classification": "MEASURED",
+      "rect": [
+        1284,
+        42,
+        32,
+        32
+      ],
+      "styles": {
+        "fontFamily": "BeoSupreme, \"Lexend Deca\", Arial, Helvetica, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "18.4px",
+        "letterSpacing": "normal",
+        "fontVariantNumeric": "normal",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderTopColor": "rgb(0, 0, 0)",
+        "borderTopWidth": "0px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "padding": "0px",
+        "margin": "0px 8px 0px 0px",
+        "width": "32px",
+        "maxWidth": "none",
+        "display": "flex",
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none",
+        "gap": "normal",
+        "flexDirection": "row",
+        "flexWrap": "nowrap",
+        "alignItems": "normal",
+        "justifyContent": "center",
+        "opacity": "1",
+        "transform": "none",
+        "transitionProperty": "all",
+        "transitionDuration": "0s",
+        "transitionDelay": "0s",
+        "transitionTimingFunction": "ease"
+      },
+      "effectiveSurface": {
+        "classification": "NOT_AVAILABLE",
+        "reason": "transparent, missing or dependent on composition"
+      }
+    },
+    {
+      "role": "card",
+      "selector": "article,[class*=card]",
+      "classification": "NOT_AVAILABLE",
+      "effectiveSurface": {
+        "classification": "NOT_AVAILABLE",
+        "reason": "transparent, missing or dependent on composition"
+      }
+    },
+    {
+      "role": "stat",
+      "selector": "[class*=stat],[class*=price],output",
+      "classification": "NOT_AVAILABLE",
+      "effectiveSurface": {
+        "classification": "NOT_AVAILABLE",
+        "reason": "transparent, missing or dependent on composition"
+      }
+    },
+    {
+      "role": "table",
+      "selector": "table,[role=table]",
+      "classification": "NOT_AVAILABLE",
+      "effectiveSurface": {
+        "classification": "NOT_AVAILABLE",
+        "reason": "transparent, missing or dependent on composition"
+      }
+    },
+    {
+      "role": "comparison",
+      "selector": "[class*=compare], [class*=comparison]",
+      "classification": "NOT_AVAILABLE",
+      "effectiveSurface": {
+        "classification": "NOT_AVAILABLE",
+        "reason": "transparent, missing or dependent on composition"
+      }
+    },
+    {
+      "role": "surface",
+      "selector": "main section, main article",
+      "classification": "NOT_AVAILABLE",
+      "effectiveSurface": {
+        "classification": "NOT_AVAILABLE",
+        "reason": "transparent, missing or dependent on composition"
+      }
+    },
+    {
+      "role": "grid",
+      "selector": "[class*=grid]",
+      "classification": "NOT_AVAILABLE",
+      "effectiveSurface": {
+        "classification": "NOT_AVAILABLE",
+        "reason": "transparent, missing or dependent on composition"
+      }
+    },
+    {
+      "role": "showcase",
+      "selector": "main figure,main img,main video,main canvas,figure",
+      "element": "img",
+      "classNames": [
+        "sc-182o2pm-0",
+        "foMmVl",
+        "nxt-img"
+      ],
+      "classification": "MEASURED",
+      "rect": [
+        -144.00006103515625,
+        -126,
+        1728,
+        1512
+      ],
+      "styles": {
+        "fontFamily": "BeoSupreme, \"Lexend Deca\", Arial, Helvetica, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "18.4px",
+        "letterSpacing": "normal",
+        "fontVariantNumeric": "normal",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderTopColor": "rgb(0, 0, 0)",
+        "borderTopWidth": "0px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "width": "1440px",
+        "maxWidth": "100%",
+        "display": "block",
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none",
+        "gap": "normal",
+        "flexDirection": "row",
+        "flexWrap": "nowrap",
+        "alignItems": "normal",
+        "justifyContent": "normal",
+        "opacity": "1",
+        "transform": "matrix(1.2, 0, 0, 1.2, 0, 0)",
+        "transitionProperty": "all",
+        "transitionDuration": "0s",
+        "transitionDelay": "0s",
+        "transitionTimingFunction": "ease"
+      },
+      "effectiveSurface": {
+        "classification": "NOT_AVAILABLE",
+        "reason": "transparent, missing or dependent on composition"
+      }
+    }
+  ],
+  "measurement_scope": "VISIBLE_DOM"
+}

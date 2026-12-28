@@ -1,0 +1,602 @@
+{
+  "evidenceId": "MP01-C01-T",
+  "timestamp": "2026-12-28T07:44:59.180Z",
+  "browser": "HeadlessChrome/151.0.7922.34",
+  "state": "landing viewport",
+  "url": "https://www.apple.com/",
+  "title": "Apple",
+  "headline": "Apple",
+  "viewport": {
+    "width": 1024,
+    "height": 768,
+    "dpr": 1
+  },
+  "reducedMotion": false,
+  "rows": [
+    {
+      "role": "body",
+      "selector": "body",
+      "element": "body",
+      "classNames": [
+        "ac-nav-overlap",
+        "globalheader-light",
+        "has-ribbon"
+      ],
+      "classification": "MEASURED",
+      "rect": [
+        0,
+        -1,
+        1024,
+        5515.25
+      ],
+      "styles": {
+        "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "lineHeight": "25px",
+        "letterSpacing": "-0.374px",
+        "fontVariantNumeric": "normal",
+        "color": "rgb(29, 29, 31)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "backgroundImage": "none",
+        "borderTopColor": "rgba(0, 0, 0, 0)",
+        "borderTopWidth": "1px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "padding": "0px",
+        "margin": "-1px 0px 0px",
+        "width": "1024px",
+        "maxWidth": "none",
+        "display": "block",
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none",
+        "gap": "normal",
+        "flexDirection": "row",
+        "flexWrap": "nowrap",
+        "alignItems": "normal",
+        "justifyContent": "normal",
+        "opacity": "1",
+        "transform": "none",
+        "transitionProperty": "all",
+        "transitionDuration": "0s",
+        "transitionDelay": "0s",
+        "transitionTimingFunction": "ease"
+      },
+      "effectiveSurface": {
+        "classification": "MEASURED",
+        "color": "rgb(255, 255, 255)",
+        "scope": "inferred solid DOM fill for this element only; overlays, ancestor opacity and actual pixels unverified"
+      }
+    },
+    {
+      "role": "hero",
+      "selector": "h1",
+      "classification": "NOT_AVAILABLE",
+      "effectiveSurface": {
+        "classification": "NOT_AVAILABLE",
+        "reason": "transparent, missing or dependent on composition"
+      }
+    },
+    {
+      "role": "section",
+      "selector": "h2",
+      "element": "h2",
+      "classNames": [
+        "tile-headline",
+        "typography-tile-headline"
+      ],
+      "classification": "MEASURED",
+      "rect": [
+        293.25,
+        227,
+        437.5,
+        52
+      ],
+      "styles": {
+        "fontFamily": "\"SF Pro Display\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "fontSize": "48px",
+        "fontWeight": "600",
+        "lineHeight": "52.0077px",
+        "letterSpacing": "-0.096px",
+        "fontVariantNumeric": "normal",
+        "color": "rgb(29, 29, 31)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderTopColor": "rgb(29, 29, 31)",
+        "borderTopWidth": "0px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "width": "437.5px",
+        "maxWidth": "none",
+        "display": "block",
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none",
+        "gap": "normal",
+        "flexDirection": "row",
+        "flexWrap": "nowrap",
+        "alignItems": "normal",
+        "justifyContent": "normal",
+        "opacity": "1",
+        "transform": "none",
+        "transitionProperty": "all",
+        "transitionDuration": "0s",
+        "transitionDelay": "0s",
+        "transitionTimingFunction": "ease"
+      },
+      "effectiveSurface": {
+        "classification": "NOT_AVAILABLE",
+        "reason": "transparent, missing or dependent on composition"
+      }
+    },
+    {
+      "role": "bodyCopy",
+      "selector": "main p",
+      "element": "p",
+      "classNames": [
+        "tile-subhead",
+        "typography-tile-subhead"
+      ],
+      "classification": "MEASURED",
+      "rect": [
+        293.25,
+        283,
+        437.5,
+        28
+      ],
+      "styles": {
+        "fontFamily": "\"SF Pro Display\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "fontSize": "24px",
+        "fontWeight": "400",
+        "lineHeight": "28px",
+        "letterSpacing": "0.216px",
+        "fontVariantNumeric": "normal",
+        "color": "rgb(29, 29, 31)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderTopColor": "rgb(29, 29, 31)",
+        "borderTopWidth": "0px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "padding": "0px",
+        "margin": "4px 0px 0px",
+        "width": "437.5px",
+        "maxWidth": "none",
+        "display": "block",
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none",
+        "gap": "normal",
+        "flexDirection": "row",
+        "flexWrap": "nowrap",
+        "alignItems": "normal",
+        "justifyContent": "normal",
+        "opacity": "1",
+        "transform": "none",
+        "transitionProperty": "all",
+        "transitionDuration": "0s",
+        "transitionDelay": "0s",
+        "transitionTimingFunction": "ease"
+      },
+      "effectiveSurface": {
+        "classification": "NOT_AVAILABLE",
+        "reason": "transparent, missing or dependent on composition"
+      }
+    },
+    {
+      "role": "caption",
+      "selector": "figcaption,small,[class*=caption]",
+      "classification": "NOT_AVAILABLE",
+      "effectiveSurface": {
+        "classification": "NOT_AVAILABLE",
+        "reason": "transparent, missing or dependent on composition"
+      }
+    },
+    {
+      "role": "nav",
+      "selector": "nav,header",
+      "element": "nav#globalnav",
+      "classNames": [
+        "globalnav",
+        "js"
+      ],
+      "classification": "MEASURED",
+      "rect": [
+        0,
+        70,
+        1024,
+        44
+      ],
+      "styles": {
+        "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "lineHeight": "25px",
+        "letterSpacing": "-0.374px",
+        "fontVariantNumeric": "normal",
+        "color": "rgb(29, 29, 31)",
+        "backgroundColor": "rgba(245, 245, 247, 0.8)",
+        "backgroundImage": "none",
+        "borderTopColor": "rgb(29, 29, 31)",
+        "borderTopWidth": "0px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "width": "1024px",
+        "maxWidth": "none",
+        "display": "block",
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none",
+        "gap": "normal",
+        "flexDirection": "row",
+        "flexWrap": "nowrap",
+        "alignItems": "normal",
+        "justifyContent": "normal",
+        "opacity": "1",
+        "transform": "none",
+        "transitionProperty": "all",
+        "transitionDuration": "0s",
+        "transitionDelay": "0s",
+        "transitionTimingFunction": "ease"
+      },
+      "effectiveSurface": {
+        "classification": "NOT_AVAILABLE",
+        "reason": "transparent, missing or dependent on composition"
+      }
+    },
+    {
+      "role": "button",
+      "selector": "button,[role=button],a[class*=button]",
+      "element": "div#ac-ls-dropdown-select",
+      "classNames": [
+        "ac-ls-dropdown-select"
+      ],
+      "classification": "MEASURED",
+      "rect": [
+        550,
+        14,
+        349,
+        42
+      ],
+      "styles": {
+        "fontFamily": "\"SF Pro TC\", \"HanHei TC\", \"SF Pro Text\", \"Myriad Set Pro\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", \"SF Pro Icons\", \"Apple Legacy Icons\", \"PingFang TC\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "lineHeight": "41px",
+        "letterSpacing": "normal",
+        "fontVariantNumeric": "normal",
+        "color": "rgba(0, 0, 0, 0.8)",
+        "backgroundColor": "rgb(250, 250, 252)",
+        "backgroundImage": "none",
+        "borderTopColor": "rgba(0, 0, 0, 0.04)",
+        "borderTopWidth": "3px",
+        "borderRadius": "11px",
+        "boxShadow": "none",
+        "padding": "0px 14px",
+        "margin": "0px",
+        "width": "349px",
+        "maxWidth": "none",
+        "display": "block",
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none",
+        "gap": "normal",
+        "flexDirection": "row",
+        "flexWrap": "nowrap",
+        "alignItems": "normal",
+        "justifyContent": "normal",
+        "opacity": "1",
+        "transform": "none",
+        "transitionProperty": "background-color, border-color",
+        "transitionDuration": "0.24s, 0.24s",
+        "transitionDelay": "0s, 0s",
+        "transitionTimingFunction": "cubic-bezier(0.4, 0, 0.6, 1), cubic-bezier(0.4, 0, 0.6, 1)"
+      },
+      "effectiveSurface": {
+        "classification": "MEASURED",
+        "color": "rgb(250, 250, 252)",
+        "scope": "inferred solid DOM fill for this element only; overlays, ancestor opacity and actual pixels unverified"
+      }
+    },
+    {
+      "role": "button",
+      "selector": "button,[role=button],a[class*=button]",
+      "element": "a#ac-ls-continue",
+      "classNames": [
+        "ac-ls-button",
+        "ac-ls-actions-item",
+        "ac-ls-continue"
+      ],
+      "classification": "MEASURED",
+      "rect": [
+        912,
+        17,
+        60,
+        36
+      ],
+      "styles": {
+        "fontFamily": "\"SF Pro TC\", \"HanHei TC\", \"SF Pro Text\", \"Myriad Set Pro\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", \"SF Pro Icons\", \"Apple Legacy Icons\", \"PingFang TC\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "lineHeight": "19.0006px",
+        "letterSpacing": "normal",
+        "fontVariantNumeric": "normal",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgb(29, 29, 31)",
+        "backgroundImage": "none",
+        "borderTopColor": "rgba(0, 0, 0, 0)",
+        "borderTopWidth": "1px",
+        "borderRadius": "8px",
+        "boxShadow": "none",
+        "padding": "8px 15px",
+        "margin": "0px 0px 0px 13px",
+        "width": "60px",
+        "maxWidth": "none",
+        "display": "block",
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none",
+        "gap": "normal",
+        "flexDirection": "row",
+        "flexWrap": "nowrap",
+        "alignItems": "normal",
+        "justifyContent": "normal",
+        "opacity": "1",
+        "transform": "none",
+        "transitionProperty": "all",
+        "transitionDuration": "0s",
+        "transitionDelay": "0s",
+        "transitionTimingFunction": "ease"
+      },
+      "effectiveSurface": {
+        "classification": "MEASURED",
+        "color": "rgb(29, 29, 31)",
+        "scope": "inferred solid DOM fill for this element only; overlays, ancestor opacity and actual pixels unverified"
+      }
+    },
+    {
+      "role": "button",
+      "selector": "button,[role=button],a[class*=button]",
+      "element": "button#ac-ls-close",
+      "classNames": [
+        "ac-ls-close",
+        "ac-ls-actions-item",
+        "ac-ls-icon"
+      ],
+      "classification": "MEASURED",
+      "rect": [
+        986,
+        26,
+        18,
+        18
+      ],
+      "styles": {
+        "fontFamily": "\"SF Pro TC\", \"HanHei TC\", \"SF Pro Text\", \"Myriad Set Pro\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", \"SF Pro Icons\", \"Apple Legacy Icons\", \"PingFang TC\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "fontSize": "18px",
+        "fontWeight": "300",
+        "lineHeight": "18px",
+        "letterSpacing": "normal",
+        "fontVariantNumeric": "normal",
+        "color": "rgba(0, 0, 0, 0.8)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderTopColor": "rgba(0, 0, 0, 0.8)",
+        "borderTopWidth": "0px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "padding": "0px",
+        "margin": "12px -2px 12px 14px",
+        "width": "18px",
+        "maxWidth": "none",
+        "display": "block",
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none",
+        "gap": "normal",
+        "flexDirection": "row",
+        "flexWrap": "nowrap",
+        "alignItems": "normal",
+        "justifyContent": "normal",
+        "opacity": "1",
+        "transform": "none",
+        "transitionProperty": "color",
+        "transitionDuration": "0.32s",
+        "transitionDelay": "0s",
+        "transitionTimingFunction": "cubic-bezier(0.4, 0, 0.6, 1)"
+      },
+      "effectiveSurface": {
+        "classification": "NOT_AVAILABLE",
+        "reason": "transparent, missing or dependent on composition"
+      }
+    },
+    {
+      "role": "card",
+      "selector": "article,[class*=card]",
+      "classification": "NOT_AVAILABLE",
+      "effectiveSurface": {
+        "classification": "NOT_AVAILABLE",
+        "reason": "transparent, missing or dependent on composition"
+      }
+    },
+    {
+      "role": "stat",
+      "selector": "[class*=stat],[class*=price],output",
+      "element": "picture",
+      "classNames": [
+        "static"
+      ],
+      "classification": "MEASURED",
+      "rect": [
+        0,
+        166,
+        1024,
+        650
+      ],
+      "styles": {
+        "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "lineHeight": "25px",
+        "letterSpacing": "-0.374px",
+        "fontVariantNumeric": "normal",
+        "color": "rgb(29, 29, 31)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderTopColor": "rgb(29, 29, 31)",
+        "borderTopWidth": "0px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "width": "1024px",
+        "maxWidth": "none",
+        "display": "block",
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none",
+        "gap": "normal",
+        "flexDirection": "row",
+        "flexWrap": "nowrap",
+        "alignItems": "normal",
+        "justifyContent": "normal",
+        "opacity": "1",
+        "transform": "none",
+        "transitionProperty": "all",
+        "transitionDuration": "0s",
+        "transitionDelay": "0s",
+        "transitionTimingFunction": "ease"
+      },
+      "effectiveSurface": {
+        "classification": "NOT_AVAILABLE",
+        "reason": "transparent, missing or dependent on composition"
+      }
+    },
+    {
+      "role": "table",
+      "selector": "table,[role=table]",
+      "classification": "NOT_AVAILABLE",
+      "effectiveSurface": {
+        "classification": "NOT_AVAILABLE",
+        "reason": "transparent, missing or dependent on composition"
+      }
+    },
+    {
+      "role": "comparison",
+      "selector": "[class*=compare], [class*=comparison]",
+      "classification": "NOT_AVAILABLE",
+      "effectiveSurface": {
+        "classification": "NOT_AVAILABLE",
+        "reason": "transparent, missing or dependent on composition"
+      }
+    },
+    {
+      "role": "surface",
+      "selector": "main section, main article",
+      "element": "section",
+      "classNames": [
+        "section-ribbon"
+      ],
+      "classification": "MEASURED",
+      "rect": [
+        0,
+        114,
+        1024,
+        52
+      ],
+      "styles": {
+        "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "lineHeight": "25px",
+        "letterSpacing": "-0.374px",
+        "fontVariantNumeric": "normal",
+        "color": "rgb(29, 29, 31)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderTopColor": "rgb(29, 29, 31)",
+        "borderTopWidth": "0px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "width": "1024px",
+        "maxWidth": "none",
+        "display": "block",
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none",
+        "gap": "normal",
+        "flexDirection": "row",
+        "flexWrap": "nowrap",
+        "alignItems": "normal",
+        "justifyContent": "normal",
+        "opacity": "1",
+        "transform": "none",
+        "transitionProperty": "all",
+        "transitionDuration": "0s",
+        "transitionDelay": "0s",
+        "transitionTimingFunction": "ease"
+      },
+      "effectiveSurface": {
+        "classification": "NOT_AVAILABLE",
+        "reason": "transparent, missing or dependent on composition"
+      }
+    },
+    {
+      "role": "grid",
+      "selector": "[class*=grid]",
+      "classification": "NOT_AVAILABLE",
+      "effectiveSurface": {
+        "classification": "NOT_AVAILABLE",
+        "reason": "transparent, missing or dependent on composition"
+      }
+    },
+    {
+      "role": "showcase",
+      "selector": "main figure,main img,main video,main canvas,figure",
+      "element": "img",
+      "classNames": [],
+      "classification": "MEASURED",
+      "rect": [
+        -22,
+        166,
+        1068,
+        650
+      ],
+      "styles": {
+        "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "lineHeight": "25px",
+        "letterSpacing": "-0.374px",
+        "fontVariantNumeric": "normal",
+        "color": "rgb(29, 29, 31)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderTopColor": "rgb(29, 29, 31)",
+        "borderTopWidth": "0px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "width": "1068px",
+        "maxWidth": "none",
+        "display": "block",
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none",
+        "gap": "normal",
+        "flexDirection": "row",
+        "flexWrap": "nowrap",
+        "alignItems": "normal",
+        "justifyContent": "normal",
+        "opacity": "1",
+        "transform": "matrix(1, 0, 0, 1, -534, 0)",
+        "transitionProperty": "all",
+        "transitionDuration": "0s",
+        "transitionDelay": "0s",
+        "transitionTimingFunction": "ease"
+      },
+      "effectiveSurface": {
+        "classification": "NOT_AVAILABLE",
+        "reason": "transparent, missing or dependent on composition"
+      }
+    }
+  ],
+  "measurement_scope": "VISIBLE_DOM"
+}

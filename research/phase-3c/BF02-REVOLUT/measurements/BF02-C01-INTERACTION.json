@@ -1,0 +1,81 @@
+{
+  "case_id": "BF02-C01",
+  "browser": "HeadlessChrome/151.0.7922.34",
+  "time_origin_ms": 1798443938077.935,
+  "observations": [
+    {
+      "pattern": "Tab focus",
+      "before": {
+        "time": 2688.9100003242493,
+        "scrollY": 0,
+        "focus": "BODY",
+        "focusLabel": "Just a quick security check",
+        "reducedMotion": false,
+        "animations": []
+      },
+      "after": {
+        "time": 2690.0700001716614,
+        "scrollY": 0,
+        "focus": "A",
+        "focusLabel": "",
+        "reducedMotion": false,
+        "animations": []
+      }
+    },
+    {
+      "pattern": "wheel scroll",
+      "before": {
+        "time": 2690.2000002861023,
+        "scrollY": 0,
+        "focus": "A",
+        "focusLabel": "",
+        "reducedMotion": false,
+        "animations": []
+      },
+      "during": {
+        "time": 2764.300000190735,
+        "scrollY": 0,
+        "focus": "A",
+        "focusLabel": "",
+        "reducedMotion": false,
+        "animations": []
+      },
+      "after": {
+        "time": 3215.380000114441,
+        "scrollY": 0,
+        "focus": "A",
+        "focusLabel": "",
+        "reducedMotion": false,
+        "animations": []
+      },
+      "screenshot": "BF02-C01-SCROLL"
+    },
+    {
+      "pattern": "reduced motion media and wheel",
+      "before": {
+        "time": 3287.095000267029,
+        "scrollY": 0,
+        "focus": "A",
+        "focusLabel": "",
+        "reducedMotion": true,
+        "animations": []
+      },
+      "after": {
+        "time": 3598.545000076294,
+        "scrollY": 0,
+        "focus": "A",
+        "focusLabel": "",
+        "reducedMotion": true,
+        "animations": []
+      },
+      "limitation": "mid-page emulation; distinct position, not a controlled comparison"
+    }
+  ],
+  "events": [
+    {
+      "type": "focusin",
+      "timeStamp": 2689.829999923706,
+      "tag": "A"
+    }
+  ]
+}

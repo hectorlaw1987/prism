@@ -1,0 +1,564 @@
+{
+  "evidenceId": "BF01-C02-D",
+  "timestamp": "2026-12-28T07:45:34.576Z",
+  "browser": "HeadlessChrome/151.0.7922.34",
+  "state": "landing viewport",
+  "url": "https://wise.com/us/pricing/send-money",
+  "title": "Wise Fees for Sending Money",
+  "headline": "Fair fees, No surprises",
+  "viewport": {
+    "width": 1440,
+    "height": 900,
+    "dpr": 1
+  },
+  "reducedMotion": false,
+  "rows": [
+    {
+      "role": "body",
+      "selector": "body",
+      "element": "body",
+      "classNames": [],
+      "classification": "MEASURED",
+      "rect": [
+        0,
+        0,
+        1440,
+        5017.953125
+      ],
+      "styles": {
+        "fontFamily": "Inter, Vazirmatn, \"Noto Sans SC\", \"Zen Kaku Gothic Antique\", \"Noto Sans KR\", \"Noto Sans Thai\", \"Noto Sans Hebrew\", Helvetica, Arial, sans-serif",
+        "fontSize": "18px",
+        "fontWeight": "400",
+        "lineHeight": "26px",
+        "letterSpacing": "-0.108px",
+        "fontVariantNumeric": "normal",
+        "color": "rgb(69, 71, 69)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderTopColor": "rgb(69, 71, 69)",
+        "borderTopWidth": "0px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "width": "1440px",
+        "maxWidth": "none",
+        "display": "block",
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none",
+        "gap": "normal",
+        "flexDirection": "row",
+        "flexWrap": "nowrap",
+        "alignItems": "normal",
+        "justifyContent": "normal",
+        "opacity": "1",
+        "transform": "none",
+        "transitionProperty": "all",
+        "transitionDuration": "0s",
+        "transitionDelay": "0s",
+        "transitionTimingFunction": "ease"
+      },
+      "effectiveSurface": {
+        "classification": "NOT_AVAILABLE",
+        "reason": "transparent, missing or dependent on composition"
+      }
+    },
+    {
+      "role": "hero",
+      "selector": "h1",
+      "element": "h1",
+      "classNames": [
+        "mw-display",
+        "mw-display-1",
+        "m-b-3"
+      ],
+      "classification": "MEASURED",
+      "rect": [
+        100,
+        494.90625,
+        608,
+        151.53125
+      ],
+      "styles": {
+        "fontFamily": "\"Wise Sans\", Inter, sans-serif",
+        "fontSize": "89.1428px",
+        "fontWeight": "900",
+        "lineHeight": "75.7714px",
+        "letterSpacing": "normal",
+        "fontVariantNumeric": "normal",
+        "color": "rgb(22, 51, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderTopColor": "rgb(22, 51, 0)",
+        "borderTopWidth": "0px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "padding": "0px",
+        "margin": "0px 0px 24px",
+        "width": "608px",
+        "maxWidth": "none",
+        "display": "block",
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none",
+        "gap": "normal",
+        "flexDirection": "row",
+        "flexWrap": "nowrap",
+        "alignItems": "normal",
+        "justifyContent": "normal",
+        "opacity": "1",
+        "transform": "none",
+        "transitionProperty": "all",
+        "transitionDuration": "0s",
+        "transitionDelay": "0s",
+        "transitionTimingFunction": "ease"
+      },
+      "effectiveSurface": {
+        "classification": "NOT_AVAILABLE",
+        "reason": "transparent, missing or dependent on composition"
+      }
+    },
+    {
+      "role": "section",
+      "selector": "h2",
+      "classification": "NOT_AVAILABLE",
+      "effectiveSurface": {
+        "classification": "NOT_AVAILABLE",
+        "reason": "transparent, missing or dependent on composition"
+      }
+    },
+    {
+      "role": "bodyCopy",
+      "selector": "main p",
+      "classification": "NOT_AVAILABLE",
+      "effectiveSurface": {
+        "classification": "NOT_AVAILABLE",
+        "reason": "transparent, missing or dependent on composition"
+      }
+    },
+    {
+      "role": "caption",
+      "selector": "figcaption,small,[class*=caption]",
+      "classification": "NOT_AVAILABLE",
+      "effectiveSurface": {
+        "classification": "NOT_AVAILABLE",
+        "reason": "transparent, missing or dependent on composition"
+      }
+    },
+    {
+      "role": "nav",
+      "selector": "nav,header",
+      "element": "nav",
+      "classNames": [
+        "NavigationDesktop_navigation_root",
+        "Navigation_navigation_primary--visible"
+      ],
+      "classification": "MEASURED",
+      "rect": [
+        0,
+        0,
+        1440,
+        76
+      ],
+      "styles": {
+        "fontFamily": "Inter, Vazirmatn, \"Noto Sans SC\", \"Zen Kaku Gothic Antique\", \"Noto Sans KR\", \"Noto Sans Thai\", \"Noto Sans Hebrew\", Helvetica, Arial, sans-serif",
+        "fontSize": "18px",
+        "fontWeight": "400",
+        "lineHeight": "26px",
+        "letterSpacing": "-0.108px",
+        "fontVariantNumeric": "normal",
+        "color": "rgb(69, 71, 69)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderTopColor": "rgb(69, 71, 69)",
+        "borderTopWidth": "0px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "width": "1440px",
+        "maxWidth": "none",
+        "display": "block",
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none",
+        "gap": "normal",
+        "flexDirection": "row",
+        "flexWrap": "nowrap",
+        "alignItems": "normal",
+        "justifyContent": "normal",
+        "opacity": "1",
+        "transform": "matrix(1, 0, 0, 1, 0, 0)",
+        "transitionProperty": "all",
+        "transitionDuration": "0s",
+        "transitionDelay": "0s",
+        "transitionTimingFunction": "ease"
+      },
+      "effectiveSurface": {
+        "classification": "NOT_AVAILABLE",
+        "reason": "transparent, missing or dependent on composition"
+      }
+    },
+    {
+      "role": "button",
+      "selector": "button,[role=button],a[class*=button]",
+      "element": "button",
+      "classNames": [
+        "wds-Button",
+        "wds-Button--medium",
+        "wds-Button--tertiary"
+      ],
+      "classification": "MEASURED",
+      "rect": [
+        1058.375,
+        22,
+        73.484375,
+        32
+      ],
+      "styles": {
+        "fontFamily": "Inter, Vazirmatn, \"Noto Sans SC\", \"Zen Kaku Gothic Antique\", \"Noto Sans KR\", \"Noto Sans Thai\", \"Noto Sans Hebrew\", Helvetica, Arial, sans-serif",
+        "fontSize": "18px",
+        "fontWeight": "400",
+        "lineHeight": "26px",
+        "letterSpacing": "normal",
+        "fontVariantNumeric": "normal",
+        "color": "rgb(22, 51, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderTopColor": "rgb(22, 51, 0)",
+        "borderTopWidth": "0px",
+        "borderRadius": "9999px",
+        "boxShadow": "none",
+        "padding": "8px 12px",
+        "margin": "0px",
+        "width": "73.4844px",
+        "maxWidth": "none",
+        "display": "flex",
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none",
+        "gap": "normal",
+        "flexDirection": "row",
+        "flexWrap": "nowrap",
+        "alignItems": "center",
+        "justifyContent": "center",
+        "opacity": "1",
+        "transform": "none",
+        "transitionProperty": "color, background-color, border-color",
+        "transitionDuration": "0.35s",
+        "transitionDelay": "0s, 0s, 0s, 0s",
+        "transitionTimingFunction": "cubic-bezier(0.8, 0.05, 0.2, 0.95)"
+      },
+      "effectiveSurface": {
+        "classification": "NOT_AVAILABLE",
+        "reason": "transparent, missing or dependent on composition"
+      }
+    },
+    {
+      "role": "button",
+      "selector": "button,[role=button],a[class*=button]",
+      "element": "button",
+      "classNames": [
+        "btn",
+        "btn-md",
+        "np-btn"
+      ],
+      "classification": "MEASURED",
+      "rect": [
+        112,
+        820.4375,
+        200,
+        48
+      ],
+      "styles": {
+        "fontFamily": "Inter, Vazirmatn, \"Noto Sans SC\", \"Zen Kaku Gothic Antique\", \"Noto Sans KR\", \"Noto Sans Thai\", \"Noto Sans Hebrew\", Helvetica, Arial, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "600",
+        "lineHeight": "24px",
+        "letterSpacing": "-0.176px",
+        "fontVariantNumeric": "normal",
+        "color": "rgb(159, 232, 112)",
+        "backgroundColor": "rgb(22, 51, 0)",
+        "backgroundImage": "none",
+        "borderTopColor": "rgb(22, 51, 0)",
+        "borderTopWidth": "1px",
+        "borderRadius": "9999px",
+        "boxShadow": "none",
+        "padding": "11px 24px",
+        "margin": "0px",
+        "width": "200px",
+        "maxWidth": "none",
+        "display": "block",
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none",
+        "gap": "normal",
+        "flexDirection": "row",
+        "flexWrap": "nowrap",
+        "alignItems": "normal",
+        "justifyContent": "normal",
+        "opacity": "1",
+        "transform": "none",
+        "transitionProperty": "color, background-color",
+        "transitionDuration": "0s, 0.15s",
+        "transitionDelay": "0s, 0s",
+        "transitionTimingFunction": "ease, ease-in-out"
+      },
+      "effectiveSurface": {
+        "classification": "MEASURED",
+        "color": "rgb(22, 51, 0)",
+        "scope": "inferred solid DOM fill for this element only; overlays, ancestor opacity and actual pixels unverified"
+      }
+    },
+    {
+      "role": "button",
+      "selector": "button,[role=button],a[class*=button]",
+      "element": "button",
+      "classNames": [
+        "btn",
+        "btn-md",
+        "np-btn"
+      ],
+      "classification": "MEASURED",
+      "rect": [
+        326.0625,
+        820.4375,
+        234.828125,
+        48
+      ],
+      "styles": {
+        "fontFamily": "Inter, Vazirmatn, \"Noto Sans SC\", \"Zen Kaku Gothic Antique\", \"Noto Sans KR\", \"Noto Sans Thai\", \"Noto Sans Hebrew\", Helvetica, Arial, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "600",
+        "lineHeight": "24px",
+        "letterSpacing": "-0.176px",
+        "fontVariantNumeric": "normal",
+        "color": "rgb(22, 51, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderTopColor": "rgba(0, 0, 0, 0)",
+        "borderTopWidth": "1px",
+        "borderRadius": "9999px",
+        "boxShadow": "none",
+        "padding": "11px 24px",
+        "margin": "0px",
+        "width": "234.828px",
+        "maxWidth": "none",
+        "display": "block",
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none",
+        "gap": "normal",
+        "flexDirection": "row",
+        "flexWrap": "nowrap",
+        "alignItems": "normal",
+        "justifyContent": "normal",
+        "opacity": "1",
+        "transform": "none",
+        "transitionProperty": "color, background-color",
+        "transitionDuration": "0s, 0.15s",
+        "transitionDelay": "0s, 0s",
+        "transitionTimingFunction": "ease, ease-in-out"
+      },
+      "effectiveSurface": {
+        "classification": "NOT_AVAILABLE",
+        "reason": "transparent, missing or dependent on composition"
+      }
+    },
+    {
+      "role": "card",
+      "selector": "article,[class*=card]",
+      "element": "span",
+      "classNames": [
+        "tw-icon",
+        "tw-icon-card-wise",
+        "NavLink_navigation_primary__icon"
+      ],
+      "classification": "MEASURED",
+      "rect": [
+        505.375,
+        291,
+        24,
+        24
+      ],
+      "styles": {
+        "fontFamily": "Inter, Vazirmatn, \"Noto Sans SC\", \"Zen Kaku Gothic Antique\", \"Noto Sans KR\", \"Noto Sans Thai\", \"Noto Sans Hebrew\", Helvetica, Arial, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "600",
+        "lineHeight": "24px",
+        "letterSpacing": "-0.176px",
+        "fontVariantNumeric": "normal",
+        "color": "rgb(22, 51, 0)",
+        "backgroundColor": "rgba(22, 51, 0, 0.2)",
+        "backgroundImage": "none",
+        "borderTopColor": "rgb(22, 51, 0)",
+        "borderTopWidth": "0px",
+        "borderRadius": "50%",
+        "boxShadow": "none",
+        "padding": "3px",
+        "margin": "0px",
+        "width": "24px",
+        "maxWidth": "none",
+        "display": "flex",
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none",
+        "gap": "normal",
+        "flexDirection": "row",
+        "flexWrap": "nowrap",
+        "alignItems": "normal",
+        "justifyContent": "normal",
+        "opacity": "1",
+        "transform": "none",
+        "transitionProperty": "all",
+        "transitionDuration": "0s",
+        "transitionDelay": "0s",
+        "transitionTimingFunction": "ease"
+      },
+      "effectiveSurface": {
+        "classification": "NOT_AVAILABLE",
+        "reason": "transparent, missing or dependent on composition"
+      }
+    },
+    {
+      "role": "stat",
+      "selector": "[class*=stat],[class*=price],output",
+      "element": "div",
+      "classNames": [
+        "np-circle",
+        "d-flex",
+        "align-items-center"
+      ],
+      "classification": "MEASURED",
+      "rect": [
+        813,
+        776.1875,
+        24,
+        24
+      ],
+      "styles": {
+        "fontFamily": "Inter, Vazirmatn, \"Noto Sans SC\", \"Zen Kaku Gothic Antique\", \"Noto Sans KR\", \"Noto Sans Thai\", \"Noto Sans Hebrew\", Helvetica, Arial, sans-serif",
+        "fontSize": "12px",
+        "fontWeight": "600",
+        "lineHeight": "12px",
+        "letterSpacing": "-0.108px",
+        "fontVariantNumeric": "normal",
+        "color": "rgb(69, 71, 69)",
+        "backgroundColor": "rgb(69, 71, 69)",
+        "backgroundImage": "none",
+        "borderTopColor": "rgb(69, 71, 69)",
+        "borderTopWidth": "0px",
+        "borderRadius": "9999px",
+        "boxShadow": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "width": "24px",
+        "maxWidth": "none",
+        "display": "flex",
+        "gridTemplateColumns": "none",
+        "gridTemplateRows": "none",
+        "gap": "normal",
+        "flexDirection": "row",
+        "flexWrap": "nowrap",
+        "alignItems": "center",
+        "justifyContent": "center",
+        "opacity": "1",
+        "transform": "none",
+        "transitionProperty": "all",
+        "transitionDuration": "0s",
+        "transitionDelay": "0s",
+        "transitionTimingFunction": "ease"
+      },
+      "effectiveSurface": {
+        "classification": "MEASURED",
+        "color": "rgb(69, 71, 69)",
+        "scope": "inferred solid DOM fill for this element only; overlays, ancestor opacity and actual pixels unverified"
+      }
+    },
+    {
+      "role": "table",
+      "selector": "table,[role=table]",
+      "classification": "NOT_AVAILABLE",
+      "effectiveSurface": {
+        "classification": "NOT_AVAILABLE",
+        "reason": "transparent, missing or dependent on composition"
+      }
+    },
+    {
+      "role": "comparison",
+      "selector": "[class*=compare], [class*=comparison]",
+      "classification": "NOT_AVAILABLE",
+      "effectiveSurface": {
+        "classification": "NOT_AVAILABLE",
+        "reason": "transparent, missing or dependent on composition"
+      }
+    },
+    {
+      "role": "surface",
+      "selector": "main section, main article",
+      "classification": "NOT_AVAILABLE",
+      "effectiveSurface": {
+        "classification": "NOT_AVAILABLE",
+        "reason": "transparent, missing or dependent on composition"
+      }
+    },
+    {
+      "role": "grid",
+      "selector": "[class*=grid]",
+      "element": "fieldset",
+      "classNames": [
+        "wds-list-item-gridWrapper",
+        "wds-list-item-hasMedia-hasControl",
+        "wds-list-item-noInfo-noPrompt"
+      ],
+      "classification": "MEASURED",
+      "rect": [
+        801,
+        477.5,
+        470,
+        48
+      ],
+      "styles": {
+        "fontFamily": "Inter, Vazirmatn, \"Noto Sans SC\", \"Zen Kaku Gothic Antique\", \"Noto Sans KR\", \"Noto Sans Thai\", \"Noto Sans Hebrew\", Helvetica, Arial, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "lineHeight": "21px",
+        "letterSpacing": "-0.108px",
+        "fontVariantNumeric": "normal",
+        "color": "rgb(69, 71, 69)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderTopColor": "rgb(69, 71, 69)",
+        "borderTopWidth": "0px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "width": "470px",
+        "maxWidth": "none",
+        "display": "grid",
+        "gridTemplateColumns": "auto 1fr auto",
+        "gridTemplateRows": "auto",
+        "gap": "4px 12px",
+        "flexDirection": "row",
+        "flexWrap": "nowrap",
+        "alignItems": "normal",
+        "justifyContent": "normal",
+        "opacity": "1",
+        "transform": "none",
+        "transitionProperty": "all",
+        "transitionDuration": "0s",
+        "transitionDelay": "0s",
+        "transitionTimingFunction": "ease"
+      },
+      "effectiveSurface": {
+        "classification": "NOT_AVAILABLE",
+        "reason": "transparent, missing or dependent on composition"
+      }
+    },
+    {
+      "role": "showcase",
+      "selector": "main figure,main img,main video,main canvas,figure",
+      "classification": "NOT_AVAILABLE",
+      "effectiveSurface": {
+        "classification": "NOT_AVAILABLE",
+        "reason": "transparent, missing or dependent on composition"
+      }
+    }
+  ],
+  "measurement_scope": "VISIBLE_DOM"
+}
