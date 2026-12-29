@@ -303,6 +303,10 @@
       "value": "160ms",
       "classification": "PROPOSED"
     },
+    "motion.duration.reduced": {
+      "value": "0ms",
+      "classification": "PROPOSED"
+    },
     "motion.duration.entrance": {
       "value": "0ms",
       "classification": "PROPOSED"
@@ -882,10 +886,10 @@
     "motion.duration.reduced": {
       "classification": "PROPOSED",
       "light": {
-        "ref": "motion.duration.entrance"
+        "ref": "motion.duration.reduced"
       },
       "dark": {
-        "ref": "motion.duration.entrance"
+        "ref": "motion.duration.reduced"
       }
     },
     "motion.easing.exit": {

@@ -293,7 +293,11 @@
     },
     "typography.heading.slide": {
       "value": {
-        "size": "2.75–4rem",
+        "size": {
+          "kind": "DESIGN_RANGE",
+          "min": "2.75rem",
+          "max": "4rem"
+        },
         "lineHeight": 1.2,
         "weight": 650
       },

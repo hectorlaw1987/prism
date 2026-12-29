@@ -1,0 +1,5345 @@
+{
+  "contractVersion": 1,
+  "sourceSchemaVersion": 2,
+  "themes": [
+    "light",
+    "dark"
+  ],
+  "baseline": "e794e1bb4702c0ce5c0aa31787634cd6c9e7d389",
+  "roles": {
+    "border.default": {
+      "canonicalId": "border.default",
+      "classification": "REQUIRED",
+      "meaning": "標準輪廓筆畫寬度",
+      "type": "LENGTH",
+      "units": [
+        "px",
+        "rem"
+      ],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "applicability": {
+        "contexts": "基本輪廓",
+        "presentationModes": [
+          "SLIDES",
+          "SCROLL",
+          "REPORT"
+        ]
+      },
+      "defaultBehavior": "USE_STYLE_LOCAL_VALUE",
+      "missingBehavior": "ERROR",
+      "fallback": null,
+      "compatibilityNotes": "非色彩及對比仍按用途。",
+      "sources": [
+        {
+          "style": "S01",
+          "path": "design-system/styles/S01-precision-tech/DESIGN_TOKENS.json",
+          "tokenId": "border.default",
+          "pointer": "/semantic/border.default"
+        },
+        {
+          "style": "S02",
+          "path": "design-system/styles/S02-modern-premium/DESIGN_TOKENS.json",
+          "tokenId": "border.default",
+          "pointer": "/semantic/border.default"
+        },
+        {
+          "style": "S03",
+          "path": "design-system/styles/S03-bold-fintech/DESIGN_TOKENS.json",
+          "tokenId": "border.default",
+          "pointer": "/semantic/border.default"
+        },
+        {
+          "style": "S04",
+          "path": "design-system/styles/S04-intelligent-editorial/DESIGN_TOKENS.json",
+          "tokenId": "border.default",
+          "pointer": "/semantic/border.default"
+        },
+        {
+          "style": "S05",
+          "path": "design-system/styles/S05-strategic-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "border.default",
+          "pointer": "/semantic/border.default"
+        },
+        {
+          "style": "S06",
+          "path": "design-system/styles/S06-visual-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "border.default",
+          "pointer": "/semantic/border.default"
+        },
+        {
+          "style": "S07",
+          "path": "design-system/styles/S07-cinematic-impact/DESIGN_TOKENS.json",
+          "tokenId": "border.default",
+          "pointer": "/semantic/border.default"
+        }
+      ]
+    },
+    "border.focus": {
+      "canonicalId": "border.focus",
+      "classification": "REQUIRED",
+      "meaning": "外焦點環的筆畫寬度",
+      "type": "LENGTH",
+      "units": [
+        "px",
+        "rem"
+      ],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "applicability": {
+        "contexts": "基本焦點",
+        "presentationModes": [
+          "SLIDES",
+          "SCROLL",
+          "REPORT"
+        ]
+      },
+      "defaultBehavior": "USE_STYLE_LOCAL_VALUE",
+      "missingBehavior": "ERROR",
+      "fallback": null,
+      "compatibilityNotes": "兩主題的寬度均須嚴格大於零；外環間隙、實際可見度及對比另驗。",
+      "sources": [
+        {
+          "style": "S01",
+          "path": "design-system/styles/S01-precision-tech/DESIGN_TOKENS.json",
+          "tokenId": "border.focus",
+          "pointer": "/semantic/border.focus"
+        },
+        {
+          "style": "S02",
+          "path": "design-system/styles/S02-modern-premium/DESIGN_TOKENS.json",
+          "tokenId": "border.focus",
+          "pointer": "/semantic/border.focus"
+        },
+        {
+          "style": "S03",
+          "path": "design-system/styles/S03-bold-fintech/DESIGN_TOKENS.json",
+          "tokenId": "border.focus",
+          "pointer": "/semantic/border.focus"
+        },
+        {
+          "style": "S04",
+          "path": "design-system/styles/S04-intelligent-editorial/DESIGN_TOKENS.json",
+          "tokenId": "border.focus",
+          "pointer": "/semantic/border.focus"
+        },
+        {
+          "style": "S05",
+          "path": "design-system/styles/S05-strategic-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "border.focus",
+          "pointer": "/semantic/border.focus"
+        },
+        {
+          "style": "S06",
+          "path": "design-system/styles/S06-visual-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "border.focus",
+          "pointer": "/semantic/border.focus"
+        },
+        {
+          "style": "S07",
+          "path": "design-system/styles/S07-cinematic-impact/DESIGN_TOKENS.json",
+          "tokenId": "border.focus",
+          "pointer": "/semantic/border.focus"
+        }
+      ]
+    },
+    "breakpoint.compact": {
+      "canonicalId": "breakpoint.compact",
+      "classification": "OPTIONAL",
+      "meaning": "緊湊區間的具名門檻",
+      "type": "LENGTH",
+      "units": [
+        "px",
+        "rem"
+      ],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "applicability": {
+        "contexts": "需自適應布局",
+        "presentationModes": [
+          "SLIDES",
+          "SCROLL",
+          "REPORT"
+        ]
+      },
+      "defaultBehavior": "USE_STYLE_LOCAL_VALUE",
+      "missingBehavior": "OMIT_CAPABILITY",
+      "fallback": null,
+      "compatibilityNotes": "有宣告時保留單位，與容器條件另行驗證。",
+      "sources": [
+        {
+          "style": "S01",
+          "path": "design-system/styles/S01-precision-tech/DESIGN_TOKENS.json",
+          "tokenId": "breakpoint.compact",
+          "pointer": "/semantic/breakpoint.compact"
+        },
+        {
+          "style": "S02",
+          "path": "design-system/styles/S02-modern-premium/DESIGN_TOKENS.json",
+          "tokenId": "breakpoint.compact",
+          "pointer": "/semantic/breakpoint.compact"
+        },
+        {
+          "style": "S03",
+          "path": "design-system/styles/S03-bold-fintech/DESIGN_TOKENS.json",
+          "tokenId": "breakpoint.compact",
+          "pointer": "/semantic/breakpoint.compact"
+        },
+        {
+          "style": "S04",
+          "path": "design-system/styles/S04-intelligent-editorial/DESIGN_TOKENS.json",
+          "tokenId": "breakpoint.compact",
+          "pointer": "/semantic/breakpoint.compact"
+        },
+        {
+          "style": "S05",
+          "path": "design-system/styles/S05-strategic-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "breakpoint.compact",
+          "pointer": "/semantic/breakpoint.compact"
+        },
+        {
+          "style": "S06",
+          "path": "design-system/styles/S06-visual-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "breakpoint.compact",
+          "pointer": "/semantic/breakpoint.compact"
+        },
+        {
+          "style": "S07",
+          "path": "design-system/styles/S07-cinematic-impact/DESIGN_TOKENS.json",
+          "tokenId": "breakpoint.compact",
+          "pointer": "/semantic/breakpoint.compact"
+        }
+      ]
+    },
+    "breakpoint.wide": {
+      "canonicalId": "breakpoint.wide",
+      "classification": "OPTIONAL",
+      "meaning": "寬區間的具名門檻",
+      "type": "LENGTH",
+      "units": [
+        "px",
+        "rem"
+      ],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "applicability": {
+        "contexts": "需自適應布局",
+        "presentationModes": [
+          "SLIDES",
+          "SCROLL",
+          "REPORT"
+        ]
+      },
+      "defaultBehavior": "USE_STYLE_LOCAL_VALUE",
+      "missingBehavior": "OMIT_CAPABILITY",
+      "fallback": null,
+      "compatibilityNotes": "不推定不同單位可以直接換算或比較。",
+      "sources": [
+        {
+          "style": "S01",
+          "path": "design-system/styles/S01-precision-tech/DESIGN_TOKENS.json",
+          "tokenId": "breakpoint.wide",
+          "pointer": "/semantic/breakpoint.wide"
+        },
+        {
+          "style": "S02",
+          "path": "design-system/styles/S02-modern-premium/DESIGN_TOKENS.json",
+          "tokenId": "breakpoint.wide",
+          "pointer": "/semantic/breakpoint.wide"
+        },
+        {
+          "style": "S03",
+          "path": "design-system/styles/S03-bold-fintech/DESIGN_TOKENS.json",
+          "tokenId": "breakpoint.wide",
+          "pointer": "/semantic/breakpoint.wide"
+        },
+        {
+          "style": "S04",
+          "path": "design-system/styles/S04-intelligent-editorial/DESIGN_TOKENS.json",
+          "tokenId": "breakpoint.wide",
+          "pointer": "/semantic/breakpoint.wide"
+        },
+        {
+          "style": "S05",
+          "path": "design-system/styles/S05-strategic-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "breakpoint.wide",
+          "pointer": "/semantic/breakpoint.wide"
+        },
+        {
+          "style": "S06",
+          "path": "design-system/styles/S06-visual-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "breakpoint.wide",
+          "pointer": "/semantic/breakpoint.wide"
+        },
+        {
+          "style": "S07",
+          "path": "design-system/styles/S07-cinematic-impact/DESIGN_TOKENS.json",
+          "tokenId": "breakpoint.wide",
+          "pointer": "/semantic/breakpoint.wide"
+        }
+      ]
+    },
+    "color.accent.onLight": {
+      "canonicalId": "color.accent.primary",
+      "classification": "DEPRECATED_MIGRATION",
+      "meaning": "歷史 ID，顯式移轉至 color.accent.primary 的 light 主題。",
+      "type": "COLOR",
+      "units": [],
+      "themes": [
+        "light"
+      ],
+      "applicability": {
+        "contexts": "讀取 S01 歷史設定",
+        "presentationModes": [
+          "SLIDES",
+          "SCROLL",
+          "REPORT"
+        ]
+      },
+      "defaultBehavior": "REJECT_OUTSIDE_MIGRATION",
+      "missingBehavior": "ERROR",
+      "fallback": null,
+      "compatibilityNotes": "只接受原風格及明確相符的主題，禁止把舊 ID 充作原生參照或套往暗色主題。",
+      "sources": [
+        {
+          "style": "S01",
+          "path": "design-system/styles/S01-precision-tech/DESIGN_TOKENS.json",
+          "tokenId": "color.accent.onLight",
+          "pointer": "/migrations/color.accent.onLight"
+        }
+      ]
+    },
+    "color.accent.primary": {
+      "canonicalId": "color.accent.primary",
+      "classification": "REQUIRED",
+      "meaning": "主要強調和連結前景",
+      "type": "COLOR",
+      "units": [],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "applicability": {
+        "contexts": "基本連結",
+        "presentationModes": [
+          "SLIDES",
+          "SCROLL",
+          "REPORT"
+        ]
+      },
+      "defaultBehavior": "USE_STYLE_LOCAL_VALUE",
+      "missingBehavior": "ERROR",
+      "fallback": null,
+      "compatibilityNotes": "不代替資料狀態；須核准底色及具名狀態。",
+      "sources": [
+        {
+          "style": "S01",
+          "path": "design-system/styles/S01-precision-tech/DESIGN_TOKENS.json",
+          "tokenId": "color.accent.primary",
+          "pointer": "/semantic/color.accent.primary"
+        },
+        {
+          "style": "S02",
+          "path": "design-system/styles/S02-modern-premium/DESIGN_TOKENS.json",
+          "tokenId": "color.accent.primary",
+          "pointer": "/semantic/color.accent.primary"
+        },
+        {
+          "style": "S03",
+          "path": "design-system/styles/S03-bold-fintech/DESIGN_TOKENS.json",
+          "tokenId": "color.accent.primary",
+          "pointer": "/semantic/color.accent.primary"
+        },
+        {
+          "style": "S04",
+          "path": "design-system/styles/S04-intelligent-editorial/DESIGN_TOKENS.json",
+          "tokenId": "color.accent.primary",
+          "pointer": "/semantic/color.accent.primary"
+        },
+        {
+          "style": "S05",
+          "path": "design-system/styles/S05-strategic-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "color.accent.primary",
+          "pointer": "/semantic/color.accent.primary"
+        },
+        {
+          "style": "S06",
+          "path": "design-system/styles/S06-visual-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "color.accent.primary",
+          "pointer": "/semantic/color.accent.primary"
+        },
+        {
+          "style": "S07",
+          "path": "design-system/styles/S07-cinematic-impact/DESIGN_TOKENS.json",
+          "tokenId": "color.accent.primary",
+          "pointer": "/semantic/color.accent.primary"
+        }
+      ]
+    },
+    "color.action.primary.active": {
+      "canonicalId": "color.action.primary.active",
+      "classification": "REQUIRED",
+      "meaning": "主要操作的按壓填面",
+      "type": "COLOR",
+      "units": [],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "applicability": {
+        "contexts": "基本主要操作",
+        "presentationModes": [
+          "SLIDES",
+          "SCROLL",
+          "REPORT"
+        ]
+      },
+      "defaultBehavior": "USE_STYLE_LOCAL_VALUE",
+      "missingBehavior": "ERROR",
+      "fallback": null,
+      "compatibilityNotes": "active 指操作，與持續 selected 分開。",
+      "sources": [
+        {
+          "style": "S01",
+          "path": "design-system/styles/S01-precision-tech/DESIGN_TOKENS.json",
+          "tokenId": "color.action.primary.active",
+          "pointer": "/semantic/color.action.primary.active"
+        },
+        {
+          "style": "S02",
+          "path": "design-system/styles/S02-modern-premium/DESIGN_TOKENS.json",
+          "tokenId": "color.action.primary.active",
+          "pointer": "/semantic/color.action.primary.active"
+        },
+        {
+          "style": "S03",
+          "path": "design-system/styles/S03-bold-fintech/DESIGN_TOKENS.json",
+          "tokenId": "color.action.primary.active",
+          "pointer": "/semantic/color.action.primary.active"
+        },
+        {
+          "style": "S04",
+          "path": "design-system/styles/S04-intelligent-editorial/DESIGN_TOKENS.json",
+          "tokenId": "color.action.primary.active",
+          "pointer": "/semantic/color.action.primary.active"
+        },
+        {
+          "style": "S05",
+          "path": "design-system/styles/S05-strategic-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "color.action.primary.active",
+          "pointer": "/semantic/color.action.primary.active"
+        },
+        {
+          "style": "S06",
+          "path": "design-system/styles/S06-visual-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "color.action.primary.active",
+          "pointer": "/semantic/color.action.primary.active"
+        },
+        {
+          "style": "S07",
+          "path": "design-system/styles/S07-cinematic-impact/DESIGN_TOKENS.json",
+          "tokenId": "color.action.primary.active",
+          "pointer": "/semantic/color.action.primary.active"
+        }
+      ]
+    },
+    "color.action.primary.fill": {
+      "canonicalId": "color.action.primary.fill",
+      "classification": "REQUIRED",
+      "meaning": "主要操作的預設填面",
+      "type": "COLOR",
+      "units": [],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "applicability": {
+        "contexts": "基本主要操作",
+        "presentationModes": [
+          "SLIDES",
+          "SCROLL",
+          "REPORT"
+        ]
+      },
+      "defaultBehavior": "USE_STYLE_LOCAL_VALUE",
+      "missingBehavior": "ERROR",
+      "fallback": null,
+      "compatibilityNotes": "和前景及必要外側邊界一起驗證。",
+      "sources": [
+        {
+          "style": "S01",
+          "path": "design-system/styles/S01-precision-tech/DESIGN_TOKENS.json",
+          "tokenId": "color.action.primary.fill",
+          "pointer": "/semantic/color.action.primary.fill"
+        },
+        {
+          "style": "S02",
+          "path": "design-system/styles/S02-modern-premium/DESIGN_TOKENS.json",
+          "tokenId": "color.action.primary.fill",
+          "pointer": "/semantic/color.action.primary.fill"
+        },
+        {
+          "style": "S03",
+          "path": "design-system/styles/S03-bold-fintech/DESIGN_TOKENS.json",
+          "tokenId": "color.action.primary.fill",
+          "pointer": "/semantic/color.action.primary.fill"
+        },
+        {
+          "style": "S04",
+          "path": "design-system/styles/S04-intelligent-editorial/DESIGN_TOKENS.json",
+          "tokenId": "color.action.primary.fill",
+          "pointer": "/semantic/color.action.primary.fill"
+        },
+        {
+          "style": "S05",
+          "path": "design-system/styles/S05-strategic-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "color.action.primary.fill",
+          "pointer": "/semantic/color.action.primary.fill"
+        },
+        {
+          "style": "S06",
+          "path": "design-system/styles/S06-visual-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "color.action.primary.fill",
+          "pointer": "/semantic/color.action.primary.fill"
+        },
+        {
+          "style": "S07",
+          "path": "design-system/styles/S07-cinematic-impact/DESIGN_TOKENS.json",
+          "tokenId": "color.action.primary.fill",
+          "pointer": "/semantic/color.action.primary.fill"
+        }
+      ]
+    },
+    "color.action.primary.hover": {
+      "canonicalId": "color.action.primary.hover",
+      "classification": "REQUIRED",
+      "meaning": "主要操作的懸停填面",
+      "type": "COLOR",
+      "units": [],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "applicability": {
+        "contexts": "基本主要操作",
+        "presentationModes": [
+          "SLIDES",
+          "SCROLL",
+          "REPORT"
+        ]
+      },
+      "defaultBehavior": "USE_STYLE_LOCAL_VALUE",
+      "missingBehavior": "ERROR",
+      "fallback": null,
+      "compatibilityNotes": "僅改視覺回饋，原行為不變。",
+      "sources": [
+        {
+          "style": "S01",
+          "path": "design-system/styles/S01-precision-tech/DESIGN_TOKENS.json",
+          "tokenId": "color.action.primary.hover",
+          "pointer": "/semantic/color.action.primary.hover"
+        },
+        {
+          "style": "S02",
+          "path": "design-system/styles/S02-modern-premium/DESIGN_TOKENS.json",
+          "tokenId": "color.action.primary.hover",
+          "pointer": "/semantic/color.action.primary.hover"
+        },
+        {
+          "style": "S03",
+          "path": "design-system/styles/S03-bold-fintech/DESIGN_TOKENS.json",
+          "tokenId": "color.action.primary.hover",
+          "pointer": "/semantic/color.action.primary.hover"
+        },
+        {
+          "style": "S04",
+          "path": "design-system/styles/S04-intelligent-editorial/DESIGN_TOKENS.json",
+          "tokenId": "color.action.primary.hover",
+          "pointer": "/semantic/color.action.primary.hover"
+        },
+        {
+          "style": "S05",
+          "path": "design-system/styles/S05-strategic-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "color.action.primary.hover",
+          "pointer": "/semantic/color.action.primary.hover"
+        },
+        {
+          "style": "S06",
+          "path": "design-system/styles/S06-visual-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "color.action.primary.hover",
+          "pointer": "/semantic/color.action.primary.hover"
+        },
+        {
+          "style": "S07",
+          "path": "design-system/styles/S07-cinematic-impact/DESIGN_TOKENS.json",
+          "tokenId": "color.action.primary.hover",
+          "pointer": "/semantic/color.action.primary.hover"
+        }
+      ]
+    },
+    "color.action.primary.text": {
+      "canonicalId": "color.action.primary.text",
+      "classification": "REQUIRED",
+      "meaning": "主要操作的前景",
+      "type": "COLOR",
+      "units": [],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "applicability": {
+        "contexts": "基本主要操作",
+        "presentationModes": [
+          "SLIDES",
+          "SCROLL",
+          "REPORT"
+        ]
+      },
+      "defaultBehavior": "USE_STYLE_LOCAL_VALUE",
+      "missingBehavior": "ERROR",
+      "fallback": null,
+      "compatibilityNotes": "須在核准的三種主要操作填面上驗證。",
+      "sources": [
+        {
+          "style": "S01",
+          "path": "design-system/styles/S01-precision-tech/DESIGN_TOKENS.json",
+          "tokenId": "color.action.primary.text",
+          "pointer": "/semantic/color.action.primary.text"
+        },
+        {
+          "style": "S02",
+          "path": "design-system/styles/S02-modern-premium/DESIGN_TOKENS.json",
+          "tokenId": "color.action.primary.text",
+          "pointer": "/semantic/color.action.primary.text"
+        },
+        {
+          "style": "S03",
+          "path": "design-system/styles/S03-bold-fintech/DESIGN_TOKENS.json",
+          "tokenId": "color.action.primary.text",
+          "pointer": "/semantic/color.action.primary.text"
+        },
+        {
+          "style": "S04",
+          "path": "design-system/styles/S04-intelligent-editorial/DESIGN_TOKENS.json",
+          "tokenId": "color.action.primary.text",
+          "pointer": "/semantic/color.action.primary.text"
+        },
+        {
+          "style": "S05",
+          "path": "design-system/styles/S05-strategic-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "color.action.primary.text",
+          "pointer": "/semantic/color.action.primary.text"
+        },
+        {
+          "style": "S06",
+          "path": "design-system/styles/S06-visual-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "color.action.primary.text",
+          "pointer": "/semantic/color.action.primary.text"
+        },
+        {
+          "style": "S07",
+          "path": "design-system/styles/S07-cinematic-impact/DESIGN_TOKENS.json",
+          "tokenId": "color.action.primary.text",
+          "pointer": "/semantic/color.action.primary.text"
+        }
+      ]
+    },
+    "color.action.secondary.active": {
+      "canonicalId": "color.action.secondary.active",
+      "classification": "REQUIRED",
+      "meaning": "次要操作的按壓填面",
+      "type": "COLOR",
+      "units": [],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "applicability": {
+        "contexts": "基本次要操作",
+        "presentationModes": [
+          "SLIDES",
+          "SCROLL",
+          "REPORT"
+        ]
+      },
+      "defaultBehavior": "USE_STYLE_LOCAL_VALUE",
+      "missingBehavior": "ERROR",
+      "fallback": null,
+      "compatibilityNotes": "與選取填面保持獨立語意。",
+      "sources": [
+        {
+          "style": "S01",
+          "path": "design-system/styles/S01-precision-tech/DESIGN_TOKENS.json",
+          "tokenId": "color.action.secondary.active",
+          "pointer": "/semantic/color.action.secondary.active"
+        },
+        {
+          "style": "S02",
+          "path": "design-system/styles/S02-modern-premium/DESIGN_TOKENS.json",
+          "tokenId": "color.action.secondary.active",
+          "pointer": "/semantic/color.action.secondary.active"
+        },
+        {
+          "style": "S03",
+          "path": "design-system/styles/S03-bold-fintech/DESIGN_TOKENS.json",
+          "tokenId": "color.action.secondary.active",
+          "pointer": "/semantic/color.action.secondary.active"
+        },
+        {
+          "style": "S04",
+          "path": "design-system/styles/S04-intelligent-editorial/DESIGN_TOKENS.json",
+          "tokenId": "color.action.secondary.active",
+          "pointer": "/semantic/color.action.secondary.active"
+        },
+        {
+          "style": "S05",
+          "path": "design-system/styles/S05-strategic-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "color.action.secondary.active",
+          "pointer": "/semantic/color.action.secondary.active"
+        },
+        {
+          "style": "S06",
+          "path": "design-system/styles/S06-visual-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "color.action.secondary.active",
+          "pointer": "/semantic/color.action.secondary.active"
+        },
+        {
+          "style": "S07",
+          "path": "design-system/styles/S07-cinematic-impact/DESIGN_TOKENS.json",
+          "tokenId": "color.action.secondary.active",
+          "pointer": "/semantic/color.action.secondary.active"
+        }
+      ]
+    },
+    "color.action.secondary.fill": {
+      "canonicalId": "color.action.secondary.fill",
+      "classification": "REQUIRED",
+      "meaning": "次要操作的預設填面",
+      "type": "COLOR",
+      "units": [],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "applicability": {
+        "contexts": "基本次要操作",
+        "presentationModes": [
+          "SLIDES",
+          "SCROLL",
+          "REPORT"
+        ]
+      },
+      "defaultBehavior": "USE_STYLE_LOCAL_VALUE",
+      "missingBehavior": "ERROR",
+      "fallback": null,
+      "compatibilityNotes": "部分來源亦用於頁籤或輸入，屬局部綁定。",
+      "sources": [
+        {
+          "style": "S01",
+          "path": "design-system/styles/S01-precision-tech/DESIGN_TOKENS.json",
+          "tokenId": "color.action.secondary.fill",
+          "pointer": "/semantic/color.action.secondary.fill"
+        },
+        {
+          "style": "S02",
+          "path": "design-system/styles/S02-modern-premium/DESIGN_TOKENS.json",
+          "tokenId": "color.action.secondary.fill",
+          "pointer": "/semantic/color.action.secondary.fill"
+        },
+        {
+          "style": "S03",
+          "path": "design-system/styles/S03-bold-fintech/DESIGN_TOKENS.json",
+          "tokenId": "color.action.secondary.fill",
+          "pointer": "/semantic/color.action.secondary.fill"
+        },
+        {
+          "style": "S04",
+          "path": "design-system/styles/S04-intelligent-editorial/DESIGN_TOKENS.json",
+          "tokenId": "color.action.secondary.fill",
+          "pointer": "/semantic/color.action.secondary.fill"
+        },
+        {
+          "style": "S05",
+          "path": "design-system/styles/S05-strategic-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "color.action.secondary.fill",
+          "pointer": "/semantic/color.action.secondary.fill"
+        },
+        {
+          "style": "S06",
+          "path": "design-system/styles/S06-visual-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "color.action.secondary.fill",
+          "pointer": "/semantic/color.action.secondary.fill"
+        },
+        {
+          "style": "S07",
+          "path": "design-system/styles/S07-cinematic-impact/DESIGN_TOKENS.json",
+          "tokenId": "color.action.secondary.fill",
+          "pointer": "/semantic/color.action.secondary.fill"
+        }
+      ]
+    },
+    "color.action.secondary.hover": {
+      "canonicalId": "color.action.secondary.hover",
+      "classification": "REQUIRED",
+      "meaning": "次要操作的懸停填面",
+      "type": "COLOR",
+      "units": [],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "applicability": {
+        "contexts": "基本次要操作",
+        "presentationModes": [
+          "SLIDES",
+          "SCROLL",
+          "REPORT"
+        ]
+      },
+      "defaultBehavior": "USE_STYLE_LOCAL_VALUE",
+      "missingBehavior": "ERROR",
+      "fallback": null,
+      "compatibilityNotes": "不可由預設色相似推導。",
+      "sources": [
+        {
+          "style": "S01",
+          "path": "design-system/styles/S01-precision-tech/DESIGN_TOKENS.json",
+          "tokenId": "color.action.secondary.hover",
+          "pointer": "/semantic/color.action.secondary.hover"
+        },
+        {
+          "style": "S02",
+          "path": "design-system/styles/S02-modern-premium/DESIGN_TOKENS.json",
+          "tokenId": "color.action.secondary.hover",
+          "pointer": "/semantic/color.action.secondary.hover"
+        },
+        {
+          "style": "S03",
+          "path": "design-system/styles/S03-bold-fintech/DESIGN_TOKENS.json",
+          "tokenId": "color.action.secondary.hover",
+          "pointer": "/semantic/color.action.secondary.hover"
+        },
+        {
+          "style": "S04",
+          "path": "design-system/styles/S04-intelligent-editorial/DESIGN_TOKENS.json",
+          "tokenId": "color.action.secondary.hover",
+          "pointer": "/semantic/color.action.secondary.hover"
+        },
+        {
+          "style": "S05",
+          "path": "design-system/styles/S05-strategic-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "color.action.secondary.hover",
+          "pointer": "/semantic/color.action.secondary.hover"
+        },
+        {
+          "style": "S06",
+          "path": "design-system/styles/S06-visual-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "color.action.secondary.hover",
+          "pointer": "/semantic/color.action.secondary.hover"
+        },
+        {
+          "style": "S07",
+          "path": "design-system/styles/S07-cinematic-impact/DESIGN_TOKENS.json",
+          "tokenId": "color.action.secondary.hover",
+          "pointer": "/semantic/color.action.secondary.hover"
+        }
+      ]
+    },
+    "color.background.light": {
+      "canonicalId": "color.background.primary",
+      "classification": "DEPRECATED_MIGRATION",
+      "meaning": "歷史 ID，顯式移轉至 color.background.primary 的 light 主題。",
+      "type": "COLOR",
+      "units": [],
+      "themes": [
+        "light"
+      ],
+      "applicability": {
+        "contexts": "讀取 S01 歷史設定",
+        "presentationModes": [
+          "SLIDES",
+          "SCROLL",
+          "REPORT"
+        ]
+      },
+      "defaultBehavior": "REJECT_OUTSIDE_MIGRATION",
+      "missingBehavior": "ERROR",
+      "fallback": null,
+      "compatibilityNotes": "只接受原風格及明確相符的主題，禁止把舊 ID 充作原生參照或套往暗色主題。",
+      "sources": [
+        {
+          "style": "S01",
+          "path": "design-system/styles/S01-precision-tech/DESIGN_TOKENS.json",
+          "tokenId": "color.background.light",
+          "pointer": "/migrations/color.background.light"
+        }
+      ]
+    },
+    "color.background.primary": {
+      "canonicalId": "color.background.primary",
+      "classification": "REQUIRED",
+      "meaning": "頁面外層主實底",
+      "type": "COLOR",
+      "units": [],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "applicability": {
+        "contexts": "基礎頁面",
+        "presentationModes": [
+          "SLIDES",
+          "SCROLL",
+          "REPORT"
+        ]
+      },
+      "defaultBehavior": "USE_STYLE_LOCAL_VALUE",
+      "missingBehavior": "ERROR",
+      "fallback": null,
+      "compatibilityNotes": "不可代用其他主題或場景底。",
+      "sources": [
+        {
+          "style": "S01",
+          "path": "design-system/styles/S01-precision-tech/DESIGN_TOKENS.json",
+          "tokenId": "color.background.primary",
+          "pointer": "/semantic/color.background.primary"
+        },
+        {
+          "style": "S02",
+          "path": "design-system/styles/S02-modern-premium/DESIGN_TOKENS.json",
+          "tokenId": "color.background.primary",
+          "pointer": "/semantic/color.background.primary"
+        },
+        {
+          "style": "S03",
+          "path": "design-system/styles/S03-bold-fintech/DESIGN_TOKENS.json",
+          "tokenId": "color.background.primary",
+          "pointer": "/semantic/color.background.primary"
+        },
+        {
+          "style": "S04",
+          "path": "design-system/styles/S04-intelligent-editorial/DESIGN_TOKENS.json",
+          "tokenId": "color.background.primary",
+          "pointer": "/semantic/color.background.primary"
+        },
+        {
+          "style": "S05",
+          "path": "design-system/styles/S05-strategic-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "color.background.primary",
+          "pointer": "/semantic/color.background.primary"
+        },
+        {
+          "style": "S06",
+          "path": "design-system/styles/S06-visual-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "color.background.primary",
+          "pointer": "/semantic/color.background.primary"
+        },
+        {
+          "style": "S07",
+          "path": "design-system/styles/S07-cinematic-impact/DESIGN_TOKENS.json",
+          "tokenId": "color.background.primary",
+          "pointer": "/semantic/color.background.primary"
+        }
+      ]
+    },
+    "color.border.control": {
+      "canonicalId": "color.border.control",
+      "classification": "REQUIRED",
+      "meaning": "控件必要邊界及其識別前景",
+      "type": "COLOR",
+      "units": [],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "applicability": {
+        "contexts": "基本操作",
+        "presentationModes": [
+          "SLIDES",
+          "SCROLL",
+          "REPORT"
+        ]
+      },
+      "defaultBehavior": "USE_STYLE_LOCAL_VALUE",
+      "missingBehavior": "ERROR",
+      "fallback": null,
+      "compatibilityNotes": "按實際外側和內側宿主驗證。",
+      "sources": [
+        {
+          "style": "S01",
+          "path": "design-system/styles/S01-precision-tech/DESIGN_TOKENS.json",
+          "tokenId": "color.border.control",
+          "pointer": "/semantic/color.border.control"
+        },
+        {
+          "style": "S02",
+          "path": "design-system/styles/S02-modern-premium/DESIGN_TOKENS.json",
+          "tokenId": "color.border.control",
+          "pointer": "/semantic/color.border.control"
+        },
+        {
+          "style": "S03",
+          "path": "design-system/styles/S03-bold-fintech/DESIGN_TOKENS.json",
+          "tokenId": "color.border.control",
+          "pointer": "/semantic/color.border.control"
+        },
+        {
+          "style": "S04",
+          "path": "design-system/styles/S04-intelligent-editorial/DESIGN_TOKENS.json",
+          "tokenId": "color.border.control",
+          "pointer": "/semantic/color.border.control"
+        },
+        {
+          "style": "S05",
+          "path": "design-system/styles/S05-strategic-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "color.border.control",
+          "pointer": "/semantic/color.border.control"
+        },
+        {
+          "style": "S06",
+          "path": "design-system/styles/S06-visual-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "color.border.control",
+          "pointer": "/semantic/color.border.control"
+        },
+        {
+          "style": "S07",
+          "path": "design-system/styles/S07-cinematic-impact/DESIGN_TOKENS.json",
+          "tokenId": "color.border.control",
+          "pointer": "/semantic/color.border.control"
+        }
+      ]
+    },
+    "color.border.subtle": {
+      "canonicalId": "color.border.subtle",
+      "classification": "OPTIONAL",
+      "meaning": "次要裝飾分隔線",
+      "type": "COLOR",
+      "units": [],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "applicability": {
+        "contexts": "裝飾分隔",
+        "presentationModes": [
+          "SLIDES",
+          "SCROLL",
+          "REPORT"
+        ]
+      },
+      "defaultBehavior": "USE_STYLE_LOCAL_VALUE",
+      "missingBehavior": "OMIT_CAPABILITY",
+      "fallback": null,
+      "compatibilityNotes": "不可當作唯一必要界線。",
+      "sources": [
+        {
+          "style": "S01",
+          "path": "design-system/styles/S01-precision-tech/DESIGN_TOKENS.json",
+          "tokenId": "color.border.subtle",
+          "pointer": "/semantic/color.border.subtle"
+        },
+        {
+          "style": "S02",
+          "path": "design-system/styles/S02-modern-premium/DESIGN_TOKENS.json",
+          "tokenId": "color.border.subtle",
+          "pointer": "/semantic/color.border.subtle"
+        },
+        {
+          "style": "S03",
+          "path": "design-system/styles/S03-bold-fintech/DESIGN_TOKENS.json",
+          "tokenId": "color.border.subtle",
+          "pointer": "/semantic/color.border.subtle"
+        },
+        {
+          "style": "S04",
+          "path": "design-system/styles/S04-intelligent-editorial/DESIGN_TOKENS.json",
+          "tokenId": "color.border.subtle",
+          "pointer": "/semantic/color.border.subtle"
+        },
+        {
+          "style": "S05",
+          "path": "design-system/styles/S05-strategic-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "color.border.subtle",
+          "pointer": "/semantic/color.border.subtle"
+        },
+        {
+          "style": "S06",
+          "path": "design-system/styles/S06-visual-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "color.border.subtle",
+          "pointer": "/semantic/color.border.subtle"
+        },
+        {
+          "style": "S07",
+          "path": "design-system/styles/S07-cinematic-impact/DESIGN_TOKENS.json",
+          "tokenId": "color.border.subtle",
+          "pointer": "/semantic/color.border.subtle"
+        }
+      ]
+    },
+    "color.chart.grid": {
+      "canonicalId": "color.chart.grid",
+      "classification": "OPTIONAL",
+      "meaning": "不承載必要資訊的格線",
+      "type": "COLOR",
+      "units": [],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "applicability": {
+        "contexts": "圖表裝飾格線",
+        "presentationModes": [
+          "SLIDES",
+          "SCROLL",
+          "REPORT"
+        ]
+      },
+      "defaultBehavior": "USE_STYLE_LOCAL_VALUE",
+      "missingBehavior": "OMIT_CAPABILITY",
+      "fallback": null,
+      "compatibilityNotes": "具有分析意義的基線使用 reference。",
+      "sources": [
+        {
+          "style": "S01",
+          "path": "design-system/styles/S01-precision-tech/DESIGN_TOKENS.json",
+          "tokenId": "color.chart.grid",
+          "pointer": "/semantic/color.chart.grid"
+        },
+        {
+          "style": "S02",
+          "path": "design-system/styles/S02-modern-premium/DESIGN_TOKENS.json",
+          "tokenId": "color.chart.grid",
+          "pointer": "/semantic/color.chart.grid"
+        },
+        {
+          "style": "S03",
+          "path": "design-system/styles/S03-bold-fintech/DESIGN_TOKENS.json",
+          "tokenId": "color.chart.grid",
+          "pointer": "/semantic/color.chart.grid"
+        },
+        {
+          "style": "S04",
+          "path": "design-system/styles/S04-intelligent-editorial/DESIGN_TOKENS.json",
+          "tokenId": "color.chart.grid",
+          "pointer": "/semantic/color.chart.grid"
+        },
+        {
+          "style": "S05",
+          "path": "design-system/styles/S05-strategic-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "color.chart.grid",
+          "pointer": "/semantic/color.chart.grid"
+        },
+        {
+          "style": "S06",
+          "path": "design-system/styles/S06-visual-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "color.chart.grid",
+          "pointer": "/semantic/color.chart.grid"
+        },
+        {
+          "style": "S07",
+          "path": "design-system/styles/S07-cinematic-impact/DESIGN_TOKENS.json",
+          "tokenId": "color.chart.grid",
+          "pointer": "/semantic/color.chart.grid"
+        }
+      ]
+    },
+    "color.chart.highlight": {
+      "canonicalId": "color.chart.highlight",
+      "classification": "STYLE_EXTENSION",
+      "meaning": "焦點資料的視覺高亮",
+      "type": "COLOR",
+      "units": [],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "applicability": {
+        "contexts": "S06 分析圖",
+        "presentationModes": [
+          "SLIDES",
+          "SCROLL",
+          "REPORT"
+        ]
+      },
+      "defaultBehavior": "USE_STYLE_LOCAL_VALUE",
+      "missingBehavior": "OMIT_EXTENSION",
+      "fallback": null,
+      "compatibilityNotes": "文字及非文字門檻各自驗證。",
+      "sources": [
+        {
+          "style": "S06",
+          "path": "design-system/styles/S06-visual-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "color.chart.highlight",
+          "pointer": "/semantic/color.chart.highlight"
+        }
+      ],
+      "omissionRiskAndMitigation": "省略高亮色；用具名狀態及非色彩標記。",
+      "allowedStyles": [
+        "S06"
+      ]
+    },
+    "color.chart.reference": {
+      "canonicalId": "color.chart.reference",
+      "classification": "REQUIRED",
+      "meaning": "具有資訊意義的參考線或基準標記",
+      "type": "COLOR",
+      "units": [],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "applicability": {
+        "contexts": "圖框標記、具名基準線及資料有意義的零點或參考水準",
+        "presentationModes": [
+          "SLIDES",
+          "SCROLL",
+          "REPORT"
+        ]
+      },
+      "defaultBehavior": "USE_STYLE_LOCAL_VALUE",
+      "missingBehavior": "ERROR",
+      "fallback": null,
+      "compatibilityNotes": "七風格的 chartContainer.default.marker 均使用此角色。保留可用的基準編碼，按資料和圖型判斷是否呈現。",
+      "sources": [
+        {
+          "style": "S01",
+          "path": "design-system/styles/S01-precision-tech/DESIGN_TOKENS.json",
+          "tokenId": "color.chart.reference",
+          "pointer": "/semantic/color.chart.reference"
+        },
+        {
+          "style": "S02",
+          "path": "design-system/styles/S02-modern-premium/DESIGN_TOKENS.json",
+          "tokenId": "color.chart.reference",
+          "pointer": "/semantic/color.chart.reference"
+        },
+        {
+          "style": "S03",
+          "path": "design-system/styles/S03-bold-fintech/DESIGN_TOKENS.json",
+          "tokenId": "color.chart.reference",
+          "pointer": "/semantic/color.chart.reference"
+        },
+        {
+          "style": "S04",
+          "path": "design-system/styles/S04-intelligent-editorial/DESIGN_TOKENS.json",
+          "tokenId": "color.chart.reference",
+          "pointer": "/semantic/color.chart.reference"
+        },
+        {
+          "style": "S05",
+          "path": "design-system/styles/S05-strategic-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "color.chart.reference",
+          "pointer": "/semantic/color.chart.reference"
+        },
+        {
+          "style": "S06",
+          "path": "design-system/styles/S06-visual-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "color.chart.reference",
+          "pointer": "/semantic/color.chart.reference"
+        },
+        {
+          "style": "S07",
+          "path": "design-system/styles/S07-cinematic-impact/DESIGN_TOKENS.json",
+          "tokenId": "color.chart.reference",
+          "pointer": "/semantic/color.chart.reference"
+        }
+      ]
+    },
+    "color.chart.series.primary": {
+      "canonicalId": "color.chart.series.primary",
+      "classification": "STYLE_EXTENSION",
+      "meaning": "主序列的系列辨認色",
+      "type": "COLOR",
+      "units": [],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "applicability": {
+        "contexts": "S06 分析圖",
+        "presentationModes": [
+          "SLIDES",
+          "SCROLL",
+          "REPORT"
+        ]
+      },
+      "defaultBehavior": "USE_STYLE_LOCAL_VALUE",
+      "missingBehavior": "OMIT_EXTENSION",
+      "fallback": null,
+      "compatibilityNotes": "以點形與直標獨立於資料狀態。",
+      "sources": [
+        {
+          "style": "S06",
+          "path": "design-system/styles/S06-visual-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "color.chart.series.primary",
+          "pointer": "/semantic/color.chart.series.primary"
+        }
+      ],
+      "omissionRiskAndMitigation": "省略系列專色；保留直標、點形或具名比較。",
+      "allowedStyles": [
+        "S06"
+      ]
+    },
+    "color.chart.series.secondary": {
+      "canonicalId": "color.chart.series.secondary",
+      "classification": "STYLE_EXTENSION",
+      "meaning": "副序列的系列辨認色",
+      "type": "COLOR",
+      "units": [],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "applicability": {
+        "contexts": "S06 分析圖",
+        "presentationModes": [
+          "SLIDES",
+          "SCROLL",
+          "REPORT"
+        ]
+      },
+      "defaultBehavior": "USE_STYLE_LOCAL_VALUE",
+      "missingBehavior": "OMIT_EXTENSION",
+      "fallback": null,
+      "compatibilityNotes": "不能以顏色對底對比取代系列辨識。",
+      "sources": [
+        {
+          "style": "S06",
+          "path": "design-system/styles/S06-visual-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "color.chart.series.secondary",
+          "pointer": "/semantic/color.chart.series.secondary"
+        }
+      ],
+      "omissionRiskAndMitigation": "省略副級專色；仍須與主系列可辨。",
+      "allowedStyles": [
+        "S06"
+      ]
+    },
+    "color.chart.surface": {
+      "canonicalId": "color.chart.surface",
+      "classification": "REQUIRED",
+      "meaning": "核准不透明圖表畫布",
+      "type": "COLOR",
+      "units": [],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "applicability": {
+        "contexts": "基本金融圖框",
+        "presentationModes": [
+          "SLIDES",
+          "SCROLL",
+          "REPORT"
+        ]
+      },
+      "defaultBehavior": "USE_STYLE_LOCAL_VALUE",
+      "missingBehavior": "ERROR",
+      "fallback": null,
+      "compatibilityNotes": "不可因場景變更而更換圖形表達。",
+      "sources": [
+        {
+          "style": "S01",
+          "path": "design-system/styles/S01-precision-tech/DESIGN_TOKENS.json",
+          "tokenId": "color.chart.surface",
+          "pointer": "/semantic/color.chart.surface"
+        },
+        {
+          "style": "S02",
+          "path": "design-system/styles/S02-modern-premium/DESIGN_TOKENS.json",
+          "tokenId": "color.chart.surface",
+          "pointer": "/semantic/color.chart.surface"
+        },
+        {
+          "style": "S03",
+          "path": "design-system/styles/S03-bold-fintech/DESIGN_TOKENS.json",
+          "tokenId": "color.chart.surface",
+          "pointer": "/semantic/color.chart.surface"
+        },
+        {
+          "style": "S04",
+          "path": "design-system/styles/S04-intelligent-editorial/DESIGN_TOKENS.json",
+          "tokenId": "color.chart.surface",
+          "pointer": "/semantic/color.chart.surface"
+        },
+        {
+          "style": "S05",
+          "path": "design-system/styles/S05-strategic-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "color.chart.surface",
+          "pointer": "/semantic/color.chart.surface"
+        },
+        {
+          "style": "S06",
+          "path": "design-system/styles/S06-visual-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "color.chart.surface",
+          "pointer": "/semantic/color.chart.surface"
+        },
+        {
+          "style": "S07",
+          "path": "design-system/styles/S07-cinematic-impact/DESIGN_TOKENS.json",
+          "tokenId": "color.chart.surface",
+          "pointer": "/semantic/color.chart.surface"
+        }
+      ]
+    },
+    "color.chart.text": {
+      "canonicalId": "color.chart.text",
+      "classification": "REQUIRED",
+      "meaning": "圖表中的可讀文字前景",
+      "type": "COLOR",
+      "units": [],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "applicability": {
+        "contexts": "基本金融圖框",
+        "presentationModes": [
+          "SLIDES",
+          "SCROLL",
+          "REPORT"
+        ]
+      },
+      "defaultBehavior": "USE_STYLE_LOCAL_VALUE",
+      "missingBehavior": "ERROR",
+      "fallback": null,
+      "compatibilityNotes": "須驗證搭配 chart.surface。",
+      "sources": [
+        {
+          "style": "S01",
+          "path": "design-system/styles/S01-precision-tech/DESIGN_TOKENS.json",
+          "tokenId": "color.chart.text",
+          "pointer": "/semantic/color.chart.text"
+        },
+        {
+          "style": "S02",
+          "path": "design-system/styles/S02-modern-premium/DESIGN_TOKENS.json",
+          "tokenId": "color.chart.text",
+          "pointer": "/semantic/color.chart.text"
+        },
+        {
+          "style": "S03",
+          "path": "design-system/styles/S03-bold-fintech/DESIGN_TOKENS.json",
+          "tokenId": "color.chart.text",
+          "pointer": "/semantic/color.chart.text"
+        },
+        {
+          "style": "S04",
+          "path": "design-system/styles/S04-intelligent-editorial/DESIGN_TOKENS.json",
+          "tokenId": "color.chart.text",
+          "pointer": "/semantic/color.chart.text"
+        },
+        {
+          "style": "S05",
+          "path": "design-system/styles/S05-strategic-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "color.chart.text",
+          "pointer": "/semantic/color.chart.text"
+        },
+        {
+          "style": "S06",
+          "path": "design-system/styles/S06-visual-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "color.chart.text",
+          "pointer": "/semantic/color.chart.text"
+        },
+        {
+          "style": "S07",
+          "path": "design-system/styles/S07-cinematic-impact/DESIGN_TOKENS.json",
+          "tokenId": "color.chart.text",
+          "pointer": "/semantic/color.chart.text"
+        }
+      ]
+    },
+    "color.chart.uncertaintyEdge": {
+      "canonicalId": "color.chart.uncertaintyEdge",
+      "classification": "STYLE_EXTENSION",
+      "meaning": "不確定區域的具名邊界",
+      "type": "COLOR",
+      "units": [],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "applicability": {
+        "contexts": "S06 分析圖",
+        "presentationModes": [
+          "SLIDES",
+          "SCROLL",
+          "REPORT"
+        ]
+      },
+      "defaultBehavior": "USE_STYLE_LOCAL_VALUE",
+      "missingBehavior": "OMIT_EXTENSION",
+      "fallback": null,
+      "compatibilityNotes": "區間及資料狀態另有文字及等價線索。",
+      "sources": [
+        {
+          "style": "S06",
+          "path": "design-system/styles/S06-visual-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "color.chart.uncertaintyEdge",
+          "pointer": "/semantic/color.chart.uncertaintyEdge"
+        }
+      ],
+      "omissionRiskAndMitigation": "省略比例尺上的專用區間界線色；保留文字區間或經驗證的等價資料。",
+      "allowedStyles": [
+        "S06"
+      ]
+    },
+    "color.focus.indicator": {
+      "canonicalId": "color.focus.indicator",
+      "classification": "REQUIRED",
+      "meaning": "在已核准實底上的焦點環",
+      "type": "COLOR",
+      "units": [],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "applicability": {
+        "contexts": "鍵盤聚焦",
+        "presentationModes": [
+          "SLIDES",
+          "SCROLL",
+          "REPORT"
+        ]
+      },
+      "defaultBehavior": "USE_STYLE_LOCAL_VALUE",
+      "missingBehavior": "ERROR",
+      "fallback": null,
+      "compatibilityNotes": "維持外環間隙；色值不能證明宿主相容。",
+      "sources": [
+        {
+          "style": "S01",
+          "path": "design-system/styles/S01-precision-tech/DESIGN_TOKENS.json",
+          "tokenId": "color.focus.indicator",
+          "pointer": "/semantic/color.focus.indicator"
+        },
+        {
+          "style": "S02",
+          "path": "design-system/styles/S02-modern-premium/DESIGN_TOKENS.json",
+          "tokenId": "color.focus.indicator",
+          "pointer": "/semantic/color.focus.indicator"
+        },
+        {
+          "style": "S03",
+          "path": "design-system/styles/S03-bold-fintech/DESIGN_TOKENS.json",
+          "tokenId": "color.focus.indicator",
+          "pointer": "/semantic/color.focus.indicator"
+        },
+        {
+          "style": "S04",
+          "path": "design-system/styles/S04-intelligent-editorial/DESIGN_TOKENS.json",
+          "tokenId": "color.focus.indicator",
+          "pointer": "/semantic/color.focus.indicator"
+        },
+        {
+          "style": "S05",
+          "path": "design-system/styles/S05-strategic-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "color.focus.indicator",
+          "pointer": "/semantic/color.focus.indicator"
+        },
+        {
+          "style": "S06",
+          "path": "design-system/styles/S06-visual-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "color.focus.indicator",
+          "pointer": "/semantic/color.focus.indicator"
+        },
+        {
+          "style": "S07",
+          "path": "design-system/styles/S07-cinematic-impact/DESIGN_TOKENS.json",
+          "tokenId": "color.focus.indicator",
+          "pointer": "/semantic/color.focus.indicator"
+        }
+      ]
+    },
+    "color.scene.safe": {
+      "canonicalId": "color.scene.safe",
+      "classification": "STYLE_EXTENSION",
+      "meaning": "只承載核准 scene.text 的實底",
+      "type": "COLOR",
+      "units": [],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "applicability": {
+        "contexts": "S07 分場",
+        "presentationModes": [
+          "SLIDES",
+          "SCROLL",
+          "REPORT"
+        ]
+      },
+      "defaultBehavior": "USE_STYLE_LOCAL_VALUE",
+      "missingBehavior": "OMIT_EXTENSION",
+      "fallback": null,
+      "compatibilityNotes": "圖表、普通文字及控件使用各自核准的實底；照片、透明與漸層不屬此角色。",
+      "sources": [
+        {
+          "style": "S07",
+          "path": "design-system/styles/S07-cinematic-impact/DESIGN_TOKENS.json",
+          "tokenId": "color.scene.safe",
+          "pointer": "/semantic/color.scene.safe"
+        }
+      ],
+      "omissionRiskAndMitigation": "不能啟用場景文字實底組；改用獨立核准宿主並保留同場重大限定。",
+      "allowedStyles": [
+        "S07"
+      ]
+    },
+    "color.scene.text": {
+      "canonicalId": "color.scene.text",
+      "classification": "STYLE_EXTENSION",
+      "meaning": "scene.safe 上的非互動場景文字",
+      "type": "COLOR",
+      "units": [],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "applicability": {
+        "contexts": "S07 分場",
+        "presentationModes": [
+          "SLIDES",
+          "SCROLL",
+          "REPORT"
+        ]
+      },
+      "defaultBehavior": "USE_STYLE_LOCAL_VALUE",
+      "missingBehavior": "OMIT_EXTENSION",
+      "fallback": null,
+      "compatibilityNotes": "與 scene.safe 成對核准。",
+      "sources": [
+        {
+          "style": "S07",
+          "path": "design-system/styles/S07-cinematic-impact/DESIGN_TOKENS.json",
+          "tokenId": "color.scene.text",
+          "pointer": "/semantic/color.scene.text"
+        }
+      ],
+      "omissionRiskAndMitigation": "不能啟用專用場景底文字組；把文字置於已核准的一般閱讀區。",
+      "allowedStyles": [
+        "S07"
+      ]
+    },
+    "color.semantic.information": {
+      "canonicalId": "color.semantic.information",
+      "classification": "OPTIONAL",
+      "meaning": "資訊標記或徽章前景",
+      "type": "COLOR",
+      "units": [],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "applicability": {
+        "contexts": "有資訊提示",
+        "presentationModes": [
+          "SLIDES",
+          "SCROLL",
+          "REPORT"
+        ]
+      },
+      "defaultBehavior": "USE_STYLE_LOCAL_VALUE",
+      "missingBehavior": "OMIT_CAPABILITY",
+      "fallback": null,
+      "compatibilityNotes": "不與警示及資料狀態互代。",
+      "sources": [
+        {
+          "style": "S01",
+          "path": "design-system/styles/S01-precision-tech/DESIGN_TOKENS.json",
+          "tokenId": "color.semantic.information",
+          "pointer": "/semantic/color.semantic.information"
+        },
+        {
+          "style": "S02",
+          "path": "design-system/styles/S02-modern-premium/DESIGN_TOKENS.json",
+          "tokenId": "color.semantic.information",
+          "pointer": "/semantic/color.semantic.information"
+        },
+        {
+          "style": "S03",
+          "path": "design-system/styles/S03-bold-fintech/DESIGN_TOKENS.json",
+          "tokenId": "color.semantic.information",
+          "pointer": "/semantic/color.semantic.information"
+        },
+        {
+          "style": "S04",
+          "path": "design-system/styles/S04-intelligent-editorial/DESIGN_TOKENS.json",
+          "tokenId": "color.semantic.information",
+          "pointer": "/semantic/color.semantic.information"
+        },
+        {
+          "style": "S05",
+          "path": "design-system/styles/S05-strategic-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "color.semantic.information",
+          "pointer": "/semantic/color.semantic.information"
+        },
+        {
+          "style": "S06",
+          "path": "design-system/styles/S06-visual-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "color.semantic.information",
+          "pointer": "/semantic/color.semantic.information"
+        },
+        {
+          "style": "S07",
+          "path": "design-system/styles/S07-cinematic-impact/DESIGN_TOKENS.json",
+          "tokenId": "color.semantic.information",
+          "pointer": "/semantic/color.semantic.information"
+        }
+      ]
+    },
+    "color.semantic.negative": {
+      "canonicalId": "color.semantic.negative",
+      "classification": "REQUIRED",
+      "meaning": "具名錯誤或負向標記的前景",
+      "type": "COLOR",
+      "units": [],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "applicability": {
+        "contexts": "負向或錯誤",
+        "presentationModes": [
+          "SLIDES",
+          "SCROLL",
+          "REPORT"
+        ]
+      },
+      "defaultBehavior": "USE_STYLE_LOCAL_VALUE",
+      "missingBehavior": "ERROR",
+      "fallback": null,
+      "compatibilityNotes": "金融負值與錯誤仍須各有非色彩語意。",
+      "sources": [
+        {
+          "style": "S01",
+          "path": "design-system/styles/S01-precision-tech/DESIGN_TOKENS.json",
+          "tokenId": "color.semantic.negative",
+          "pointer": "/semantic/color.semantic.negative"
+        },
+        {
+          "style": "S02",
+          "path": "design-system/styles/S02-modern-premium/DESIGN_TOKENS.json",
+          "tokenId": "color.semantic.negative",
+          "pointer": "/semantic/color.semantic.negative"
+        },
+        {
+          "style": "S03",
+          "path": "design-system/styles/S03-bold-fintech/DESIGN_TOKENS.json",
+          "tokenId": "color.semantic.negative",
+          "pointer": "/semantic/color.semantic.negative"
+        },
+        {
+          "style": "S04",
+          "path": "design-system/styles/S04-intelligent-editorial/DESIGN_TOKENS.json",
+          "tokenId": "color.semantic.negative",
+          "pointer": "/semantic/color.semantic.negative"
+        },
+        {
+          "style": "S05",
+          "path": "design-system/styles/S05-strategic-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "color.semantic.negative",
+          "pointer": "/semantic/color.semantic.negative"
+        },
+        {
+          "style": "S06",
+          "path": "design-system/styles/S06-visual-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "color.semantic.negative",
+          "pointer": "/semantic/color.semantic.negative"
+        },
+        {
+          "style": "S07",
+          "path": "design-system/styles/S07-cinematic-impact/DESIGN_TOKENS.json",
+          "tokenId": "color.semantic.negative",
+          "pointer": "/semantic/color.semantic.negative"
+        }
+      ]
+    },
+    "color.semantic.positive": {
+      "canonicalId": "color.semantic.positive",
+      "classification": "OPTIONAL",
+      "meaning": "正向提示或正向徽章前景",
+      "type": "COLOR",
+      "units": [],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "applicability": {
+        "contexts": "有正向提示",
+        "presentationModes": [
+          "SLIDES",
+          "SCROLL",
+          "REPORT"
+        ]
+      },
+      "defaultBehavior": "USE_STYLE_LOCAL_VALUE",
+      "missingBehavior": "OMIT_CAPABILITY",
+      "fallback": null,
+      "compatibilityNotes": "省略視覺提示時保留文字語意。",
+      "sources": [
+        {
+          "style": "S01",
+          "path": "design-system/styles/S01-precision-tech/DESIGN_TOKENS.json",
+          "tokenId": "color.semantic.positive",
+          "pointer": "/semantic/color.semantic.positive"
+        },
+        {
+          "style": "S02",
+          "path": "design-system/styles/S02-modern-premium/DESIGN_TOKENS.json",
+          "tokenId": "color.semantic.positive",
+          "pointer": "/semantic/color.semantic.positive"
+        },
+        {
+          "style": "S03",
+          "path": "design-system/styles/S03-bold-fintech/DESIGN_TOKENS.json",
+          "tokenId": "color.semantic.positive",
+          "pointer": "/semantic/color.semantic.positive"
+        },
+        {
+          "style": "S04",
+          "path": "design-system/styles/S04-intelligent-editorial/DESIGN_TOKENS.json",
+          "tokenId": "color.semantic.positive",
+          "pointer": "/semantic/color.semantic.positive"
+        },
+        {
+          "style": "S05",
+          "path": "design-system/styles/S05-strategic-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "color.semantic.positive",
+          "pointer": "/semantic/color.semantic.positive"
+        },
+        {
+          "style": "S06",
+          "path": "design-system/styles/S06-visual-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "color.semantic.positive",
+          "pointer": "/semantic/color.semantic.positive"
+        },
+        {
+          "style": "S07",
+          "path": "design-system/styles/S07-cinematic-impact/DESIGN_TOKENS.json",
+          "tokenId": "color.semantic.positive",
+          "pointer": "/semantic/color.semantic.positive"
+        }
+      ]
+    },
+    "color.semantic.warning": {
+      "canonicalId": "color.semantic.warning",
+      "classification": "OPTIONAL",
+      "meaning": "警示標記或徽章前景",
+      "type": "COLOR",
+      "units": [],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "applicability": {
+        "contexts": "有警示提示",
+        "presentationModes": [
+          "SLIDES",
+          "SCROLL",
+          "REPORT"
+        ]
+      },
+      "defaultBehavior": "USE_STYLE_LOCAL_VALUE",
+      "missingBehavior": "OMIT_CAPABILITY",
+      "fallback": null,
+      "compatibilityNotes": "缺色時保留警示文字和可讀結構。",
+      "sources": [
+        {
+          "style": "S01",
+          "path": "design-system/styles/S01-precision-tech/DESIGN_TOKENS.json",
+          "tokenId": "color.semantic.warning",
+          "pointer": "/semantic/color.semantic.warning"
+        },
+        {
+          "style": "S02",
+          "path": "design-system/styles/S02-modern-premium/DESIGN_TOKENS.json",
+          "tokenId": "color.semantic.warning",
+          "pointer": "/semantic/color.semantic.warning"
+        },
+        {
+          "style": "S03",
+          "path": "design-system/styles/S03-bold-fintech/DESIGN_TOKENS.json",
+          "tokenId": "color.semantic.warning",
+          "pointer": "/semantic/color.semantic.warning"
+        },
+        {
+          "style": "S04",
+          "path": "design-system/styles/S04-intelligent-editorial/DESIGN_TOKENS.json",
+          "tokenId": "color.semantic.warning",
+          "pointer": "/semantic/color.semantic.warning"
+        },
+        {
+          "style": "S05",
+          "path": "design-system/styles/S05-strategic-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "color.semantic.warning",
+          "pointer": "/semantic/color.semantic.warning"
+        },
+        {
+          "style": "S06",
+          "path": "design-system/styles/S06-visual-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "color.semantic.warning",
+          "pointer": "/semantic/color.semantic.warning"
+        },
+        {
+          "style": "S07",
+          "path": "design-system/styles/S07-cinematic-impact/DESIGN_TOKENS.json",
+          "tokenId": "color.semantic.warning",
+          "pointer": "/semantic/color.semantic.warning"
+        }
+      ]
+    },
+    "color.state.disabled.fill": {
+      "canonicalId": "color.state.disabled.fill",
+      "classification": "REQUIRED",
+      "meaning": "真正停用元件的填面",
+      "type": "COLOR",
+      "units": [],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "applicability": {
+        "contexts": "基本停用狀態",
+        "presentationModes": [
+          "SLIDES",
+          "SCROLL",
+          "REPORT"
+        ]
+      },
+      "defaultBehavior": "USE_STYLE_LOCAL_VALUE",
+      "missingBehavior": "ERROR",
+      "fallback": null,
+      "compatibilityNotes": "仍需可辨的停用語意。",
+      "sources": [
+        {
+          "style": "S01",
+          "path": "design-system/styles/S01-precision-tech/DESIGN_TOKENS.json",
+          "tokenId": "color.state.disabled.fill",
+          "pointer": "/semantic/color.state.disabled.fill"
+        },
+        {
+          "style": "S02",
+          "path": "design-system/styles/S02-modern-premium/DESIGN_TOKENS.json",
+          "tokenId": "color.state.disabled.fill",
+          "pointer": "/semantic/color.state.disabled.fill"
+        },
+        {
+          "style": "S03",
+          "path": "design-system/styles/S03-bold-fintech/DESIGN_TOKENS.json",
+          "tokenId": "color.state.disabled.fill",
+          "pointer": "/semantic/color.state.disabled.fill"
+        },
+        {
+          "style": "S04",
+          "path": "design-system/styles/S04-intelligent-editorial/DESIGN_TOKENS.json",
+          "tokenId": "color.state.disabled.fill",
+          "pointer": "/semantic/color.state.disabled.fill"
+        },
+        {
+          "style": "S05",
+          "path": "design-system/styles/S05-strategic-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "color.state.disabled.fill",
+          "pointer": "/semantic/color.state.disabled.fill"
+        },
+        {
+          "style": "S06",
+          "path": "design-system/styles/S06-visual-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "color.state.disabled.fill",
+          "pointer": "/semantic/color.state.disabled.fill"
+        },
+        {
+          "style": "S07",
+          "path": "design-system/styles/S07-cinematic-impact/DESIGN_TOKENS.json",
+          "tokenId": "color.state.disabled.fill",
+          "pointer": "/semantic/color.state.disabled.fill"
+        }
+      ]
+    },
+    "color.state.disabled.text": {
+      "canonicalId": "color.state.disabled.text",
+      "classification": "REQUIRED",
+      "meaning": "真正停用元件的前景",
+      "type": "COLOR",
+      "units": [],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "applicability": {
+        "contexts": "基本停用狀態",
+        "presentationModes": [
+          "SLIDES",
+          "SCROLL",
+          "REPORT"
+        ]
+      },
+      "defaultBehavior": "USE_STYLE_LOCAL_VALUE",
+      "missingBehavior": "ERROR",
+      "fallback": null,
+      "compatibilityNotes": "唯讀或仍可操作的內容不得沿用停用語意。",
+      "sources": [
+        {
+          "style": "S01",
+          "path": "design-system/styles/S01-precision-tech/DESIGN_TOKENS.json",
+          "tokenId": "color.state.disabled.text",
+          "pointer": "/semantic/color.state.disabled.text"
+        },
+        {
+          "style": "S02",
+          "path": "design-system/styles/S02-modern-premium/DESIGN_TOKENS.json",
+          "tokenId": "color.state.disabled.text",
+          "pointer": "/semantic/color.state.disabled.text"
+        },
+        {
+          "style": "S03",
+          "path": "design-system/styles/S03-bold-fintech/DESIGN_TOKENS.json",
+          "tokenId": "color.state.disabled.text",
+          "pointer": "/semantic/color.state.disabled.text"
+        },
+        {
+          "style": "S04",
+          "path": "design-system/styles/S04-intelligent-editorial/DESIGN_TOKENS.json",
+          "tokenId": "color.state.disabled.text",
+          "pointer": "/semantic/color.state.disabled.text"
+        },
+        {
+          "style": "S05",
+          "path": "design-system/styles/S05-strategic-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "color.state.disabled.text",
+          "pointer": "/semantic/color.state.disabled.text"
+        },
+        {
+          "style": "S06",
+          "path": "design-system/styles/S06-visual-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "color.state.disabled.text",
+          "pointer": "/semantic/color.state.disabled.text"
+        },
+        {
+          "style": "S07",
+          "path": "design-system/styles/S07-cinematic-impact/DESIGN_TOKENS.json",
+          "tokenId": "color.state.disabled.text",
+          "pointer": "/semantic/color.state.disabled.text"
+        }
+      ]
+    },
+    "color.state.selected.fill": {
+      "canonicalId": "color.state.selected.fill",
+      "classification": "REQUIRED",
+      "meaning": "具有選取語意的填面",
+      "type": "COLOR",
+      "units": [],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "applicability": {
+        "contexts": "基本選取狀態",
+        "presentationModes": [
+          "SLIDES",
+          "SCROLL",
+          "REPORT"
+        ]
+      },
+      "defaultBehavior": "USE_STYLE_LOCAL_VALUE",
+      "missingBehavior": "ERROR",
+      "fallback": null,
+      "compatibilityNotes": "保留非色彩選取提示；聚焦不得覆寫。",
+      "sources": [
+        {
+          "style": "S01",
+          "path": "design-system/styles/S01-precision-tech/DESIGN_TOKENS.json",
+          "tokenId": "color.state.selected.fill",
+          "pointer": "/semantic/color.state.selected.fill"
+        },
+        {
+          "style": "S02",
+          "path": "design-system/styles/S02-modern-premium/DESIGN_TOKENS.json",
+          "tokenId": "color.state.selected.fill",
+          "pointer": "/semantic/color.state.selected.fill"
+        },
+        {
+          "style": "S03",
+          "path": "design-system/styles/S03-bold-fintech/DESIGN_TOKENS.json",
+          "tokenId": "color.state.selected.fill",
+          "pointer": "/semantic/color.state.selected.fill"
+        },
+        {
+          "style": "S04",
+          "path": "design-system/styles/S04-intelligent-editorial/DESIGN_TOKENS.json",
+          "tokenId": "color.state.selected.fill",
+          "pointer": "/semantic/color.state.selected.fill"
+        },
+        {
+          "style": "S05",
+          "path": "design-system/styles/S05-strategic-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "color.state.selected.fill",
+          "pointer": "/semantic/color.state.selected.fill"
+        },
+        {
+          "style": "S06",
+          "path": "design-system/styles/S06-visual-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "color.state.selected.fill",
+          "pointer": "/semantic/color.state.selected.fill"
+        },
+        {
+          "style": "S07",
+          "path": "design-system/styles/S07-cinematic-impact/DESIGN_TOKENS.json",
+          "tokenId": "color.state.selected.fill",
+          "pointer": "/semantic/color.state.selected.fill"
+        }
+      ]
+    },
+    "color.surface.elevated": {
+      "canonicalId": "color.surface.elevated",
+      "classification": "REQUIRED",
+      "meaning": "次層面板、浮設內容及已核准宿主",
+      "type": "COLOR",
+      "units": [],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "applicability": {
+        "contexts": "分層內容面",
+        "presentationModes": [
+          "SLIDES",
+          "SCROLL",
+          "REPORT"
+        ]
+      },
+      "defaultBehavior": "USE_STYLE_LOCAL_VALUE",
+      "missingBehavior": "ERROR",
+      "fallback": null,
+      "compatibilityNotes": "elevated 指資訊層次，沒有固定高度或陰影。",
+      "sources": [
+        {
+          "style": "S01",
+          "path": "design-system/styles/S01-precision-tech/DESIGN_TOKENS.json",
+          "tokenId": "color.surface.elevated",
+          "pointer": "/semantic/color.surface.elevated"
+        },
+        {
+          "style": "S02",
+          "path": "design-system/styles/S02-modern-premium/DESIGN_TOKENS.json",
+          "tokenId": "color.surface.elevated",
+          "pointer": "/semantic/color.surface.elevated"
+        },
+        {
+          "style": "S03",
+          "path": "design-system/styles/S03-bold-fintech/DESIGN_TOKENS.json",
+          "tokenId": "color.surface.elevated",
+          "pointer": "/semantic/color.surface.elevated"
+        },
+        {
+          "style": "S04",
+          "path": "design-system/styles/S04-intelligent-editorial/DESIGN_TOKENS.json",
+          "tokenId": "color.surface.elevated",
+          "pointer": "/semantic/color.surface.elevated"
+        },
+        {
+          "style": "S05",
+          "path": "design-system/styles/S05-strategic-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "color.surface.elevated",
+          "pointer": "/semantic/color.surface.elevated"
+        },
+        {
+          "style": "S06",
+          "path": "design-system/styles/S06-visual-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "color.surface.elevated",
+          "pointer": "/semantic/color.surface.elevated"
+        },
+        {
+          "style": "S07",
+          "path": "design-system/styles/S07-cinematic-impact/DESIGN_TOKENS.json",
+          "tokenId": "color.surface.elevated",
+          "pointer": "/semantic/color.surface.elevated"
+        }
+      ]
+    },
+    "color.surface.light": {
+      "canonicalId": "color.surface.primary",
+      "classification": "DEPRECATED_MIGRATION",
+      "meaning": "歷史 ID，顯式移轉至 color.surface.primary 的 light 主題。",
+      "type": "COLOR",
+      "units": [],
+      "themes": [
+        "light"
+      ],
+      "applicability": {
+        "contexts": "讀取 S01 歷史設定",
+        "presentationModes": [
+          "SLIDES",
+          "SCROLL",
+          "REPORT"
+        ]
+      },
+      "defaultBehavior": "REJECT_OUTSIDE_MIGRATION",
+      "missingBehavior": "ERROR",
+      "fallback": null,
+      "compatibilityNotes": "只接受原風格及明確相符的主題，禁止把舊 ID 充作原生參照或套往暗色主題。",
+      "sources": [
+        {
+          "style": "S01",
+          "path": "design-system/styles/S01-precision-tech/DESIGN_TOKENS.json",
+          "tokenId": "color.surface.light",
+          "pointer": "/migrations/color.surface.light"
+        }
+      ]
+    },
+    "color.surface.primary": {
+      "canonicalId": "color.surface.primary",
+      "classification": "REQUIRED",
+      "meaning": "主要內容與一般元件實底",
+      "type": "COLOR",
+      "units": [],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "applicability": {
+        "contexts": "基礎內容面",
+        "presentationModes": [
+          "SLIDES",
+          "SCROLL",
+          "REPORT"
+        ]
+      },
+      "defaultBehavior": "USE_STYLE_LOCAL_VALUE",
+      "missingBehavior": "ERROR",
+      "fallback": null,
+      "compatibilityNotes": "與外層頁面分工；對比須按用途驗收。",
+      "sources": [
+        {
+          "style": "S01",
+          "path": "design-system/styles/S01-precision-tech/DESIGN_TOKENS.json",
+          "tokenId": "color.surface.primary",
+          "pointer": "/semantic/color.surface.primary"
+        },
+        {
+          "style": "S02",
+          "path": "design-system/styles/S02-modern-premium/DESIGN_TOKENS.json",
+          "tokenId": "color.surface.primary",
+          "pointer": "/semantic/color.surface.primary"
+        },
+        {
+          "style": "S03",
+          "path": "design-system/styles/S03-bold-fintech/DESIGN_TOKENS.json",
+          "tokenId": "color.surface.primary",
+          "pointer": "/semantic/color.surface.primary"
+        },
+        {
+          "style": "S04",
+          "path": "design-system/styles/S04-intelligent-editorial/DESIGN_TOKENS.json",
+          "tokenId": "color.surface.primary",
+          "pointer": "/semantic/color.surface.primary"
+        },
+        {
+          "style": "S05",
+          "path": "design-system/styles/S05-strategic-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "color.surface.primary",
+          "pointer": "/semantic/color.surface.primary"
+        },
+        {
+          "style": "S06",
+          "path": "design-system/styles/S06-visual-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "color.surface.primary",
+          "pointer": "/semantic/color.surface.primary"
+        },
+        {
+          "style": "S07",
+          "path": "design-system/styles/S07-cinematic-impact/DESIGN_TOKENS.json",
+          "tokenId": "color.surface.primary",
+          "pointer": "/semantic/color.surface.primary"
+        }
+      ]
+    },
+    "color.text.onLight": {
+      "canonicalId": "color.text.primary",
+      "classification": "DEPRECATED_MIGRATION",
+      "meaning": "歷史 ID，顯式移轉至 color.text.primary 的 light 主題。",
+      "type": "COLOR",
+      "units": [],
+      "themes": [
+        "light"
+      ],
+      "applicability": {
+        "contexts": "讀取 S01 歷史設定",
+        "presentationModes": [
+          "SLIDES",
+          "SCROLL",
+          "REPORT"
+        ]
+      },
+      "defaultBehavior": "REJECT_OUTSIDE_MIGRATION",
+      "missingBehavior": "ERROR",
+      "fallback": null,
+      "compatibilityNotes": "只接受原風格及明確相符的主題，禁止把舊 ID 充作原生參照或套往暗色主題。",
+      "sources": [
+        {
+          "style": "S01",
+          "path": "design-system/styles/S01-precision-tech/DESIGN_TOKENS.json",
+          "tokenId": "color.text.onLight",
+          "pointer": "/migrations/color.text.onLight"
+        }
+      ]
+    },
+    "color.text.primary": {
+      "canonicalId": "color.text.primary",
+      "classification": "REQUIRED",
+      "meaning": "正文及主要內容前景",
+      "type": "COLOR",
+      "units": [],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "applicability": {
+        "contexts": "基礎正文",
+        "presentationModes": [
+          "SLIDES",
+          "SCROLL",
+          "REPORT"
+        ]
+      },
+      "defaultBehavior": "USE_STYLE_LOCAL_VALUE",
+      "missingBehavior": "ERROR",
+      "fallback": null,
+      "compatibilityNotes": "依核准實底使用。",
+      "sources": [
+        {
+          "style": "S01",
+          "path": "design-system/styles/S01-precision-tech/DESIGN_TOKENS.json",
+          "tokenId": "color.text.primary",
+          "pointer": "/semantic/color.text.primary"
+        },
+        {
+          "style": "S02",
+          "path": "design-system/styles/S02-modern-premium/DESIGN_TOKENS.json",
+          "tokenId": "color.text.primary",
+          "pointer": "/semantic/color.text.primary"
+        },
+        {
+          "style": "S03",
+          "path": "design-system/styles/S03-bold-fintech/DESIGN_TOKENS.json",
+          "tokenId": "color.text.primary",
+          "pointer": "/semantic/color.text.primary"
+        },
+        {
+          "style": "S04",
+          "path": "design-system/styles/S04-intelligent-editorial/DESIGN_TOKENS.json",
+          "tokenId": "color.text.primary",
+          "pointer": "/semantic/color.text.primary"
+        },
+        {
+          "style": "S05",
+          "path": "design-system/styles/S05-strategic-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "color.text.primary",
+          "pointer": "/semantic/color.text.primary"
+        },
+        {
+          "style": "S06",
+          "path": "design-system/styles/S06-visual-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "color.text.primary",
+          "pointer": "/semantic/color.text.primary"
+        },
+        {
+          "style": "S07",
+          "path": "design-system/styles/S07-cinematic-impact/DESIGN_TOKENS.json",
+          "tokenId": "color.text.primary",
+          "pointer": "/semantic/color.text.primary"
+        }
+      ]
+    },
+    "color.text.secondary": {
+      "canonicalId": "color.text.secondary",
+      "classification": "REQUIRED",
+      "meaning": "圖說、註解或次要內容前景",
+      "type": "COLOR",
+      "units": [],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "applicability": {
+        "contexts": "輔助文字",
+        "presentationModes": [
+          "SLIDES",
+          "SCROLL",
+          "REPORT"
+        ]
+      },
+      "defaultBehavior": "USE_STYLE_LOCAL_VALUE",
+      "missingBehavior": "ERROR",
+      "fallback": null,
+      "compatibilityNotes": "有閱讀義務的註記仍須符合文字對比。",
+      "sources": [
+        {
+          "style": "S01",
+          "path": "design-system/styles/S01-precision-tech/DESIGN_TOKENS.json",
+          "tokenId": "color.text.secondary",
+          "pointer": "/semantic/color.text.secondary"
+        },
+        {
+          "style": "S02",
+          "path": "design-system/styles/S02-modern-premium/DESIGN_TOKENS.json",
+          "tokenId": "color.text.secondary",
+          "pointer": "/semantic/color.text.secondary"
+        },
+        {
+          "style": "S03",
+          "path": "design-system/styles/S03-bold-fintech/DESIGN_TOKENS.json",
+          "tokenId": "color.text.secondary",
+          "pointer": "/semantic/color.text.secondary"
+        },
+        {
+          "style": "S04",
+          "path": "design-system/styles/S04-intelligent-editorial/DESIGN_TOKENS.json",
+          "tokenId": "color.text.secondary",
+          "pointer": "/semantic/color.text.secondary"
+        },
+        {
+          "style": "S05",
+          "path": "design-system/styles/S05-strategic-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "color.text.secondary",
+          "pointer": "/semantic/color.text.secondary"
+        },
+        {
+          "style": "S06",
+          "path": "design-system/styles/S06-visual-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "color.text.secondary",
+          "pointer": "/semantic/color.text.secondary"
+        },
+        {
+          "style": "S07",
+          "path": "design-system/styles/S07-cinematic-impact/DESIGN_TOKENS.json",
+          "tokenId": "color.text.secondary",
+          "pointer": "/semantic/color.text.secondary"
+        }
+      ]
+    },
+    "color.tooltip.border": {
+      "canonicalId": "color.tooltip.border",
+      "classification": "OPTIONAL",
+      "meaning": "工具提示的必要邊界",
+      "type": "COLOR",
+      "units": [],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "applicability": {
+        "contexts": "有工具提示",
+        "presentationModes": [
+          "SLIDES",
+          "SCROLL",
+          "REPORT"
+        ]
+      },
+      "defaultBehavior": "USE_STYLE_LOCAL_VALUE",
+      "missingBehavior": "OMIT_CAPABILITY",
+      "fallback": null,
+      "compatibilityNotes": "確認內側 tooltip 面及外側核准宿主。",
+      "sources": [
+        {
+          "style": "S01",
+          "path": "design-system/styles/S01-precision-tech/DESIGN_TOKENS.json",
+          "tokenId": "color.tooltip.border",
+          "pointer": "/semantic/color.tooltip.border"
+        },
+        {
+          "style": "S02",
+          "path": "design-system/styles/S02-modern-premium/DESIGN_TOKENS.json",
+          "tokenId": "color.tooltip.border",
+          "pointer": "/semantic/color.tooltip.border"
+        },
+        {
+          "style": "S03",
+          "path": "design-system/styles/S03-bold-fintech/DESIGN_TOKENS.json",
+          "tokenId": "color.tooltip.border",
+          "pointer": "/semantic/color.tooltip.border"
+        },
+        {
+          "style": "S04",
+          "path": "design-system/styles/S04-intelligent-editorial/DESIGN_TOKENS.json",
+          "tokenId": "color.tooltip.border",
+          "pointer": "/semantic/color.tooltip.border"
+        },
+        {
+          "style": "S05",
+          "path": "design-system/styles/S05-strategic-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "color.tooltip.border",
+          "pointer": "/semantic/color.tooltip.border"
+        },
+        {
+          "style": "S06",
+          "path": "design-system/styles/S06-visual-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "color.tooltip.border",
+          "pointer": "/semantic/color.tooltip.border"
+        },
+        {
+          "style": "S07",
+          "path": "design-system/styles/S07-cinematic-impact/DESIGN_TOKENS.json",
+          "tokenId": "color.tooltip.border",
+          "pointer": "/semantic/color.tooltip.border"
+        }
+      ]
+    },
+    "color.tooltip.surface": {
+      "canonicalId": "color.tooltip.surface",
+      "classification": "OPTIONAL",
+      "meaning": "工具提示的不透明內容底",
+      "type": "COLOR",
+      "units": [],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "applicability": {
+        "contexts": "有工具提示",
+        "presentationModes": [
+          "SLIDES",
+          "SCROLL",
+          "REPORT"
+        ]
+      },
+      "defaultBehavior": "USE_STYLE_LOCAL_VALUE",
+      "missingBehavior": "OMIT_CAPABILITY",
+      "fallback": null,
+      "compatibilityNotes": "啟用此功能時三個 tooltip 槽需完整。",
+      "sources": [
+        {
+          "style": "S01",
+          "path": "design-system/styles/S01-precision-tech/DESIGN_TOKENS.json",
+          "tokenId": "color.tooltip.surface",
+          "pointer": "/semantic/color.tooltip.surface"
+        },
+        {
+          "style": "S02",
+          "path": "design-system/styles/S02-modern-premium/DESIGN_TOKENS.json",
+          "tokenId": "color.tooltip.surface",
+          "pointer": "/semantic/color.tooltip.surface"
+        },
+        {
+          "style": "S03",
+          "path": "design-system/styles/S03-bold-fintech/DESIGN_TOKENS.json",
+          "tokenId": "color.tooltip.surface",
+          "pointer": "/semantic/color.tooltip.surface"
+        },
+        {
+          "style": "S04",
+          "path": "design-system/styles/S04-intelligent-editorial/DESIGN_TOKENS.json",
+          "tokenId": "color.tooltip.surface",
+          "pointer": "/semantic/color.tooltip.surface"
+        },
+        {
+          "style": "S05",
+          "path": "design-system/styles/S05-strategic-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "color.tooltip.surface",
+          "pointer": "/semantic/color.tooltip.surface"
+        },
+        {
+          "style": "S06",
+          "path": "design-system/styles/S06-visual-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "color.tooltip.surface",
+          "pointer": "/semantic/color.tooltip.surface"
+        },
+        {
+          "style": "S07",
+          "path": "design-system/styles/S07-cinematic-impact/DESIGN_TOKENS.json",
+          "tokenId": "color.tooltip.surface",
+          "pointer": "/semantic/color.tooltip.surface"
+        }
+      ]
+    },
+    "color.tooltip.text": {
+      "canonicalId": "color.tooltip.text",
+      "classification": "OPTIONAL",
+      "meaning": "工具提示的可讀前景",
+      "type": "COLOR",
+      "units": [],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "applicability": {
+        "contexts": "有工具提示",
+        "presentationModes": [
+          "SLIDES",
+          "SCROLL",
+          "REPORT"
+        ]
+      },
+      "defaultBehavior": "USE_STYLE_LOCAL_VALUE",
+      "missingBehavior": "OMIT_CAPABILITY",
+      "fallback": null,
+      "compatibilityNotes": "任務必要資訊須另有持續可見或等價途徑。",
+      "sources": [
+        {
+          "style": "S01",
+          "path": "design-system/styles/S01-precision-tech/DESIGN_TOKENS.json",
+          "tokenId": "color.tooltip.text",
+          "pointer": "/semantic/color.tooltip.text"
+        },
+        {
+          "style": "S02",
+          "path": "design-system/styles/S02-modern-premium/DESIGN_TOKENS.json",
+          "tokenId": "color.tooltip.text",
+          "pointer": "/semantic/color.tooltip.text"
+        },
+        {
+          "style": "S03",
+          "path": "design-system/styles/S03-bold-fintech/DESIGN_TOKENS.json",
+          "tokenId": "color.tooltip.text",
+          "pointer": "/semantic/color.tooltip.text"
+        },
+        {
+          "style": "S04",
+          "path": "design-system/styles/S04-intelligent-editorial/DESIGN_TOKENS.json",
+          "tokenId": "color.tooltip.text",
+          "pointer": "/semantic/color.tooltip.text"
+        },
+        {
+          "style": "S05",
+          "path": "design-system/styles/S05-strategic-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "color.tooltip.text",
+          "pointer": "/semantic/color.tooltip.text"
+        },
+        {
+          "style": "S06",
+          "path": "design-system/styles/S06-visual-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "color.tooltip.text",
+          "pointer": "/semantic/color.tooltip.text"
+        },
+        {
+          "style": "S07",
+          "path": "design-system/styles/S07-cinematic-impact/DESIGN_TOKENS.json",
+          "tokenId": "color.tooltip.text",
+          "pointer": "/semantic/color.tooltip.text"
+        }
+      ]
+    },
+    "glow.ambient": {
+      "canonicalId": "glow.ambient",
+      "classification": "OPTIONAL",
+      "meaning": "外圍氛圍的漸層宣告",
+      "type": "GRADIENT",
+      "units": [
+        "%"
+      ],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "applicability": {
+        "contexts": "有裝飾氛圍",
+        "presentationModes": [
+          "SLIDES",
+          "SCROLL",
+          "REPORT"
+        ]
+      },
+      "defaultBehavior": "USE_STYLE_LOCAL_VALUE",
+      "missingBehavior": "OMIT_CAPABILITY",
+      "fallback": null,
+      "compatibilityNotes": "不承載必讀內容或假設透明合成安全。",
+      "sources": [
+        {
+          "style": "S01",
+          "path": "design-system/styles/S01-precision-tech/DESIGN_TOKENS.json",
+          "tokenId": "glow.ambient",
+          "pointer": "/semantic/glow.ambient"
+        },
+        {
+          "style": "S02",
+          "path": "design-system/styles/S02-modern-premium/DESIGN_TOKENS.json",
+          "tokenId": "glow.ambient",
+          "pointer": "/semantic/glow.ambient"
+        },
+        {
+          "style": "S03",
+          "path": "design-system/styles/S03-bold-fintech/DESIGN_TOKENS.json",
+          "tokenId": "glow.ambient",
+          "pointer": "/semantic/glow.ambient"
+        }
+      ],
+      "omissionRiskAndMitigation": "只失去裝飾氛圍；內容與焦點保留於原核准實底。"
+    },
+    "layout.contentMax": {
+      "canonicalId": "layout.contentMax",
+      "classification": "REQUIRED",
+      "meaning": "內容容器最大寬度",
+      "type": "LENGTH",
+      "units": [
+        "px",
+        "rem"
+      ],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "applicability": {
+        "contexts": "基礎內容布局",
+        "presentationModes": [
+          "SLIDES",
+          "SCROLL",
+          "REPORT"
+        ]
+      },
+      "defaultBehavior": "USE_STYLE_LOCAL_VALUE",
+      "missingBehavior": "ERROR",
+      "fallback": null,
+      "compatibilityNotes": "單位是宣告值，未轉為固定像素。",
+      "sources": [
+        {
+          "style": "S01",
+          "path": "design-system/styles/S01-precision-tech/DESIGN_TOKENS.json",
+          "tokenId": "layout.contentMax",
+          "pointer": "/semantic/layout.contentMax"
+        },
+        {
+          "style": "S02",
+          "path": "design-system/styles/S02-modern-premium/DESIGN_TOKENS.json",
+          "tokenId": "layout.contentMax",
+          "pointer": "/semantic/layout.contentMax"
+        },
+        {
+          "style": "S03",
+          "path": "design-system/styles/S03-bold-fintech/DESIGN_TOKENS.json",
+          "tokenId": "layout.contentMax",
+          "pointer": "/semantic/layout.contentMax"
+        },
+        {
+          "style": "S04",
+          "path": "design-system/styles/S04-intelligent-editorial/DESIGN_TOKENS.json",
+          "tokenId": "layout.contentMax",
+          "pointer": "/semantic/layout.contentMax"
+        },
+        {
+          "style": "S05",
+          "path": "design-system/styles/S05-strategic-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "layout.contentMax",
+          "pointer": "/semantic/layout.contentMax"
+        },
+        {
+          "style": "S06",
+          "path": "design-system/styles/S06-visual-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "layout.contentMax",
+          "pointer": "/semantic/layout.contentMax"
+        },
+        {
+          "style": "S07",
+          "path": "design-system/styles/S07-cinematic-impact/DESIGN_TOKENS.json",
+          "tokenId": "layout.contentMax",
+          "pointer": "/semantic/layout.contentMax"
+        }
+      ]
+    },
+    "layout.desktopColumns": {
+      "canonicalId": "layout.desktopColumns",
+      "classification": "OPTIONAL",
+      "meaning": "桌面適用的欄數",
+      "type": "INTEGER",
+      "units": [],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "applicability": {
+        "contexts": "桌面網格",
+        "presentationModes": [
+          "SLIDES",
+          "SCROLL",
+          "REPORT"
+        ]
+      },
+      "defaultBehavior": "USE_STYLE_LOCAL_VALUE",
+      "missingBehavior": "OMIT_CAPABILITY",
+      "fallback": null,
+      "compatibilityNotes": "缺失時省略該列具名網格。",
+      "sources": [
+        {
+          "style": "S01",
+          "path": "design-system/styles/S01-precision-tech/DESIGN_TOKENS.json",
+          "tokenId": "layout.desktopColumns",
+          "pointer": "/semantic/layout.desktopColumns"
+        },
+        {
+          "style": "S02",
+          "path": "design-system/styles/S02-modern-premium/DESIGN_TOKENS.json",
+          "tokenId": "layout.desktopColumns",
+          "pointer": "/semantic/layout.desktopColumns"
+        },
+        {
+          "style": "S03",
+          "path": "design-system/styles/S03-bold-fintech/DESIGN_TOKENS.json",
+          "tokenId": "layout.desktopColumns",
+          "pointer": "/semantic/layout.desktopColumns"
+        },
+        {
+          "style": "S04",
+          "path": "design-system/styles/S04-intelligent-editorial/DESIGN_TOKENS.json",
+          "tokenId": "layout.desktopColumns",
+          "pointer": "/semantic/layout.desktopColumns"
+        },
+        {
+          "style": "S05",
+          "path": "design-system/styles/S05-strategic-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "layout.desktopColumns",
+          "pointer": "/semantic/layout.desktopColumns"
+        },
+        {
+          "style": "S06",
+          "path": "design-system/styles/S06-visual-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "layout.desktopColumns",
+          "pointer": "/semantic/layout.desktopColumns"
+        },
+        {
+          "style": "S07",
+          "path": "design-system/styles/S07-cinematic-impact/DESIGN_TOKENS.json",
+          "tokenId": "layout.desktopColumns",
+          "pointer": "/semantic/layout.desktopColumns"
+        }
+      ]
+    },
+    "layout.matrixMin": {
+      "canonicalId": "layout.matrixMin",
+      "classification": "STYLE_EXTENSION",
+      "meaning": "重排矩陣的具名尺寸門檻",
+      "type": "LENGTH",
+      "units": [
+        "px",
+        "rem"
+      ],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "applicability": {
+        "contexts": "S05 分析矩陣",
+        "presentationModes": [
+          "SCROLL",
+          "REPORT"
+        ]
+      },
+      "defaultBehavior": "USE_STYLE_LOCAL_VALUE",
+      "missingBehavior": "OMIT_EXTENSION",
+      "fallback": null,
+      "compatibilityNotes": "不代替 S06 圖框。",
+      "sources": [
+        {
+          "style": "S05",
+          "path": "design-system/styles/S05-strategic-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "layout.matrixMin",
+          "pointer": "/semantic/layout.matrixMin"
+        }
+      ],
+      "omissionRiskAndMitigation": "矩陣響應門檻未定；保留比較資料，延後具名重排功能。",
+      "allowedStyles": [
+        "S05"
+      ]
+    },
+    "layout.mobileColumns": {
+      "canonicalId": "layout.mobileColumns",
+      "classification": "OPTIONAL",
+      "meaning": "手機適用的欄數",
+      "type": "INTEGER",
+      "units": [],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "applicability": {
+        "contexts": "手機網格",
+        "presentationModes": [
+          "SLIDES",
+          "SCROLL",
+          "REPORT"
+        ]
+      },
+      "defaultBehavior": "USE_STYLE_LOCAL_VALUE",
+      "missingBehavior": "OMIT_CAPABILITY",
+      "fallback": null,
+      "compatibilityNotes": "局部溢出策略由呈現契約定義。",
+      "sources": [
+        {
+          "style": "S01",
+          "path": "design-system/styles/S01-precision-tech/DESIGN_TOKENS.json",
+          "tokenId": "layout.mobileColumns",
+          "pointer": "/semantic/layout.mobileColumns"
+        },
+        {
+          "style": "S02",
+          "path": "design-system/styles/S02-modern-premium/DESIGN_TOKENS.json",
+          "tokenId": "layout.mobileColumns",
+          "pointer": "/semantic/layout.mobileColumns"
+        },
+        {
+          "style": "S03",
+          "path": "design-system/styles/S03-bold-fintech/DESIGN_TOKENS.json",
+          "tokenId": "layout.mobileColumns",
+          "pointer": "/semantic/layout.mobileColumns"
+        },
+        {
+          "style": "S04",
+          "path": "design-system/styles/S04-intelligent-editorial/DESIGN_TOKENS.json",
+          "tokenId": "layout.mobileColumns",
+          "pointer": "/semantic/layout.mobileColumns"
+        },
+        {
+          "style": "S05",
+          "path": "design-system/styles/S05-strategic-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "layout.mobileColumns",
+          "pointer": "/semantic/layout.mobileColumns"
+        },
+        {
+          "style": "S06",
+          "path": "design-system/styles/S06-visual-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "layout.mobileColumns",
+          "pointer": "/semantic/layout.mobileColumns"
+        },
+        {
+          "style": "S07",
+          "path": "design-system/styles/S07-cinematic-impact/DESIGN_TOKENS.json",
+          "tokenId": "layout.mobileColumns",
+          "pointer": "/semantic/layout.mobileColumns"
+        }
+      ]
+    },
+    "layout.noteMax": {
+      "canonicalId": "layout.noteMax",
+      "classification": "STYLE_EXTENSION",
+      "meaning": "旁註欄位寬度上限",
+      "type": "LENGTH",
+      "units": [
+        "px",
+        "rem"
+      ],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "applicability": {
+        "contexts": "S04 編輯旁註",
+        "presentationModes": [
+          "SCROLL",
+          "REPORT"
+        ]
+      },
+      "defaultBehavior": "USE_STYLE_LOCAL_VALUE",
+      "missingBehavior": "OMIT_EXTENSION",
+      "fallback": null,
+      "compatibilityNotes": "缺少專用欄位時不啟用旁註佈局。",
+      "sources": [
+        {
+          "style": "S04",
+          "path": "design-system/styles/S04-intelligent-editorial/DESIGN_TOKENS.json",
+          "tokenId": "layout.noteMax",
+          "pointer": "/semantic/layout.noteMax"
+        }
+      ],
+      "omissionRiskAndMitigation": "旁註欄寬未定；依文件讀序改為主流內註解。",
+      "allowedStyles": [
+        "S04"
+      ]
+    },
+    "layout.plotMin": {
+      "canonicalId": "layout.plotMin",
+      "classification": "STYLE_EXTENSION",
+      "meaning": "圖區的起測最小寬度",
+      "type": "LENGTH",
+      "units": [
+        "px",
+        "rem"
+      ],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "applicability": {
+        "contexts": "S06 分析圖面",
+        "presentationModes": [
+          "SLIDES",
+          "SCROLL",
+          "REPORT"
+        ]
+      },
+      "defaultBehavior": "USE_STYLE_LOCAL_VALUE",
+      "missingBehavior": "OMIT_EXTENSION",
+      "fallback": null,
+      "compatibilityNotes": "低於門檻須可重排或提供等價值表。",
+      "sources": [
+        {
+          "style": "S06",
+          "path": "design-system/styles/S06-visual-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "layout.plotMin",
+          "pointer": "/semantic/layout.plotMin"
+        }
+      ],
+      "omissionRiskAndMitigation": "欠缺 S06 圖寬門檻；使用有標籤的等價表或已設計的小圖重排。",
+      "allowedStyles": [
+        "S06"
+      ]
+    },
+    "layout.proseMax": {
+      "canonicalId": "layout.proseMax",
+      "classification": "OPTIONAL",
+      "meaning": "拉丁主文最大閱讀寬度",
+      "type": "LENGTH",
+      "units": [
+        "ch"
+      ],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "applicability": {
+        "contexts": "拉丁長文",
+        "presentationModes": [
+          "SLIDES",
+          "SCROLL",
+          "REPORT"
+        ]
+      },
+      "defaultBehavior": "USE_STYLE_LOCAL_VALUE",
+      "missingBehavior": "OMIT_CAPABILITY",
+      "fallback": null,
+      "compatibilityNotes": "與 CJK 行寬分立。",
+      "sources": [
+        {
+          "style": "S01",
+          "path": "design-system/styles/S01-precision-tech/DESIGN_TOKENS.json",
+          "tokenId": "layout.proseMax",
+          "pointer": "/semantic/layout.proseMax"
+        },
+        {
+          "style": "S02",
+          "path": "design-system/styles/S02-modern-premium/DESIGN_TOKENS.json",
+          "tokenId": "layout.proseMax",
+          "pointer": "/semantic/layout.proseMax"
+        },
+        {
+          "style": "S03",
+          "path": "design-system/styles/S03-bold-fintech/DESIGN_TOKENS.json",
+          "tokenId": "layout.proseMax",
+          "pointer": "/semantic/layout.proseMax"
+        },
+        {
+          "style": "S04",
+          "path": "design-system/styles/S04-intelligent-editorial/DESIGN_TOKENS.json",
+          "tokenId": "layout.proseMax",
+          "pointer": "/semantic/layout.proseMax"
+        },
+        {
+          "style": "S05",
+          "path": "design-system/styles/S05-strategic-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "layout.proseMax",
+          "pointer": "/semantic/layout.proseMax"
+        },
+        {
+          "style": "S06",
+          "path": "design-system/styles/S06-visual-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "layout.proseMax",
+          "pointer": "/semantic/layout.proseMax"
+        },
+        {
+          "style": "S07",
+          "path": "design-system/styles/S07-cinematic-impact/DESIGN_TOKENS.json",
+          "tokenId": "layout.proseMax",
+          "pointer": "/semantic/layout.proseMax"
+        }
+      ]
+    },
+    "layout.proseMaxCJK": {
+      "canonicalId": "layout.proseMaxCJK",
+      "classification": "OPTIONAL",
+      "meaning": "中日韓內容最大閱讀寬度",
+      "type": "LENGTH",
+      "units": [
+        "ic"
+      ],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "applicability": {
+        "contexts": "CJK 長文",
+        "presentationModes": [
+          "SLIDES",
+          "SCROLL",
+          "REPORT"
+        ]
+      },
+      "defaultBehavior": "USE_STYLE_LOCAL_VALUE",
+      "missingBehavior": "OMIT_CAPABILITY",
+      "fallback": null,
+      "compatibilityNotes": "不把 ic 按 ch 數值代換。",
+      "sources": [
+        {
+          "style": "S01",
+          "path": "design-system/styles/S01-precision-tech/DESIGN_TOKENS.json",
+          "tokenId": "layout.proseMaxCJK",
+          "pointer": "/semantic/layout.proseMaxCJK"
+        },
+        {
+          "style": "S02",
+          "path": "design-system/styles/S02-modern-premium/DESIGN_TOKENS.json",
+          "tokenId": "layout.proseMaxCJK",
+          "pointer": "/semantic/layout.proseMaxCJK"
+        },
+        {
+          "style": "S03",
+          "path": "design-system/styles/S03-bold-fintech/DESIGN_TOKENS.json",
+          "tokenId": "layout.proseMaxCJK",
+          "pointer": "/semantic/layout.proseMaxCJK"
+        },
+        {
+          "style": "S04",
+          "path": "design-system/styles/S04-intelligent-editorial/DESIGN_TOKENS.json",
+          "tokenId": "layout.proseMaxCJK",
+          "pointer": "/semantic/layout.proseMaxCJK"
+        },
+        {
+          "style": "S05",
+          "path": "design-system/styles/S05-strategic-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "layout.proseMaxCJK",
+          "pointer": "/semantic/layout.proseMaxCJK"
+        },
+        {
+          "style": "S06",
+          "path": "design-system/styles/S06-visual-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "layout.proseMaxCJK",
+          "pointer": "/semantic/layout.proseMaxCJK"
+        },
+        {
+          "style": "S07",
+          "path": "design-system/styles/S07-cinematic-impact/DESIGN_TOKENS.json",
+          "tokenId": "layout.proseMaxCJK",
+          "pointer": "/semantic/layout.proseMaxCJK"
+        }
+      ]
+    },
+    "layout.sceneGap": {
+      "canonicalId": "layout.sceneGap",
+      "classification": "STYLE_EXTENSION",
+      "meaning": "分場之間的節奏間距",
+      "type": "LENGTH",
+      "units": [
+        "px",
+        "rem"
+      ],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "applicability": {
+        "contexts": "S07 分場",
+        "presentationModes": [
+          "SLIDES",
+          "SCROLL",
+          "REPORT"
+        ]
+      },
+      "defaultBehavior": "USE_STYLE_LOCAL_VALUE",
+      "missingBehavior": "OMIT_EXTENSION",
+      "fallback": null,
+      "compatibilityNotes": "與內容載入及進度無關。",
+      "sources": [
+        {
+          "style": "S07",
+          "path": "design-system/styles/S07-cinematic-impact/DESIGN_TOKENS.json",
+          "tokenId": "layout.sceneGap",
+          "pointer": "/semantic/layout.sceneGap"
+        }
+      ],
+      "omissionRiskAndMitigation": "失去 S07 專用節奏；使用自然文檔段落。",
+      "allowedStyles": [
+        "S07"
+      ]
+    },
+    "layout.sceneSafe": {
+      "canonicalId": "layout.sceneSafe",
+      "classification": "STYLE_EXTENSION",
+      "meaning": "場景內安全區比例",
+      "type": "PERCENTAGE",
+      "units": [
+        "%"
+      ],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "applicability": {
+        "contexts": "S07 分場",
+        "presentationModes": [
+          "SLIDES",
+          "SCROLL",
+          "REPORT"
+        ]
+      },
+      "defaultBehavior": "USE_STYLE_LOCAL_VALUE",
+      "missingBehavior": "OMIT_EXTENSION",
+      "fallback": null,
+      "compatibilityNotes": "幾何安全區不證明色彩對比。",
+      "sources": [
+        {
+          "style": "S07",
+          "path": "design-system/styles/S07-cinematic-impact/DESIGN_TOKENS.json",
+          "tokenId": "layout.sceneSafe",
+          "pointer": "/semantic/layout.sceneSafe"
+        }
+      ],
+      "omissionRiskAndMitigation": "缺場景裁切安全區；將文字移到媒體以外的已核准宿主。",
+      "allowedStyles": [
+        "S07"
+      ]
+    },
+    "layout.slideSafe": {
+      "canonicalId": "layout.slideSafe",
+      "classification": "OPTIONAL",
+      "meaning": "投影片有效閱讀區的安全邊距比例",
+      "type": "PERCENTAGE",
+      "units": [
+        "%"
+      ],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "applicability": {
+        "contexts": "16:9 投影片",
+        "presentationModes": [
+          "SLIDES"
+        ]
+      },
+      "defaultBehavior": "USE_STYLE_LOCAL_VALUE",
+      "missingBehavior": "OMIT_CAPABILITY",
+      "fallback": null,
+      "compatibilityNotes": "和場景照片的裁切安全區分開。",
+      "sources": [
+        {
+          "style": "S01",
+          "path": "design-system/styles/S01-precision-tech/DESIGN_TOKENS.json",
+          "tokenId": "layout.slideSafe",
+          "pointer": "/semantic/layout.slideSafe"
+        },
+        {
+          "style": "S02",
+          "path": "design-system/styles/S02-modern-premium/DESIGN_TOKENS.json",
+          "tokenId": "layout.slideSafe",
+          "pointer": "/semantic/layout.slideSafe"
+        },
+        {
+          "style": "S03",
+          "path": "design-system/styles/S03-bold-fintech/DESIGN_TOKENS.json",
+          "tokenId": "layout.slideSafe",
+          "pointer": "/semantic/layout.slideSafe"
+        },
+        {
+          "style": "S04",
+          "path": "design-system/styles/S04-intelligent-editorial/DESIGN_TOKENS.json",
+          "tokenId": "layout.slideSafe",
+          "pointer": "/semantic/layout.slideSafe"
+        },
+        {
+          "style": "S05",
+          "path": "design-system/styles/S05-strategic-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "layout.slideSafe",
+          "pointer": "/semantic/layout.slideSafe"
+        },
+        {
+          "style": "S06",
+          "path": "design-system/styles/S06-visual-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "layout.slideSafe",
+          "pointer": "/semantic/layout.slideSafe"
+        },
+        {
+          "style": "S07",
+          "path": "design-system/styles/S07-cinematic-impact/DESIGN_TOKENS.json",
+          "tokenId": "layout.slideSafe",
+          "pointer": "/semantic/layout.slideSafe"
+        }
+      ]
+    },
+    "layout.tabletColumns": {
+      "canonicalId": "layout.tabletColumns",
+      "classification": "OPTIONAL",
+      "meaning": "平板適用的欄數",
+      "type": "INTEGER",
+      "units": [],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "applicability": {
+        "contexts": "平板網格",
+        "presentationModes": [
+          "SLIDES",
+          "SCROLL",
+          "REPORT"
+        ]
+      },
+      "defaultBehavior": "USE_STYLE_LOCAL_VALUE",
+      "missingBehavior": "OMIT_CAPABILITY",
+      "fallback": null,
+      "compatibilityNotes": "保留相同閱讀次序。",
+      "sources": [
+        {
+          "style": "S01",
+          "path": "design-system/styles/S01-precision-tech/DESIGN_TOKENS.json",
+          "tokenId": "layout.tabletColumns",
+          "pointer": "/semantic/layout.tabletColumns"
+        },
+        {
+          "style": "S02",
+          "path": "design-system/styles/S02-modern-premium/DESIGN_TOKENS.json",
+          "tokenId": "layout.tabletColumns",
+          "pointer": "/semantic/layout.tabletColumns"
+        },
+        {
+          "style": "S03",
+          "path": "design-system/styles/S03-bold-fintech/DESIGN_TOKENS.json",
+          "tokenId": "layout.tabletColumns",
+          "pointer": "/semantic/layout.tabletColumns"
+        },
+        {
+          "style": "S04",
+          "path": "design-system/styles/S04-intelligent-editorial/DESIGN_TOKENS.json",
+          "tokenId": "layout.tabletColumns",
+          "pointer": "/semantic/layout.tabletColumns"
+        },
+        {
+          "style": "S05",
+          "path": "design-system/styles/S05-strategic-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "layout.tabletColumns",
+          "pointer": "/semantic/layout.tabletColumns"
+        },
+        {
+          "style": "S06",
+          "path": "design-system/styles/S06-visual-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "layout.tabletColumns",
+          "pointer": "/semantic/layout.tabletColumns"
+        },
+        {
+          "style": "S07",
+          "path": "design-system/styles/S07-cinematic-impact/DESIGN_TOKENS.json",
+          "tokenId": "layout.tabletColumns",
+          "pointer": "/semantic/layout.tabletColumns"
+        }
+      ]
+    },
+    "motion.duration.entrance": {
+      "canonicalId": "motion.duration.entrance",
+      "classification": "OPTIONAL",
+      "meaning": "入場裝飾過渡時間",
+      "type": "DURATION",
+      "units": [
+        "ms",
+        "s"
+      ],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "applicability": {
+        "contexts": "有入場裝飾",
+        "presentationModes": [
+          "SLIDES",
+          "SCROLL",
+          "REPORT"
+        ]
+      },
+      "defaultBehavior": "USE_STYLE_LOCAL_VALUE",
+      "missingBehavior": "OMIT_CAPABILITY",
+      "fallback": null,
+      "compatibilityNotes": "不可與 reduced 共用 primitive。",
+      "sources": [
+        {
+          "style": "S01",
+          "path": "design-system/styles/S01-precision-tech/DESIGN_TOKENS.json",
+          "tokenId": "motion.duration.entrance",
+          "pointer": "/semantic/motion.duration.entrance"
+        },
+        {
+          "style": "S02",
+          "path": "design-system/styles/S02-modern-premium/DESIGN_TOKENS.json",
+          "tokenId": "motion.duration.entrance",
+          "pointer": "/semantic/motion.duration.entrance"
+        },
+        {
+          "style": "S03",
+          "path": "design-system/styles/S03-bold-fintech/DESIGN_TOKENS.json",
+          "tokenId": "motion.duration.entrance",
+          "pointer": "/semantic/motion.duration.entrance"
+        },
+        {
+          "style": "S04",
+          "path": "design-system/styles/S04-intelligent-editorial/DESIGN_TOKENS.json",
+          "tokenId": "motion.duration.entrance",
+          "pointer": "/semantic/motion.duration.entrance"
+        },
+        {
+          "style": "S05",
+          "path": "design-system/styles/S05-strategic-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "motion.duration.entrance",
+          "pointer": "/semantic/motion.duration.entrance"
+        },
+        {
+          "style": "S06",
+          "path": "design-system/styles/S06-visual-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "motion.duration.entrance",
+          "pointer": "/semantic/motion.duration.entrance"
+        },
+        {
+          "style": "S07",
+          "path": "design-system/styles/S07-cinematic-impact/DESIGN_TOKENS.json",
+          "tokenId": "motion.duration.entrance",
+          "pointer": "/semantic/motion.duration.entrance"
+        }
+      ]
+    },
+    "motion.duration.fast": {
+      "canonicalId": "motion.duration.fast",
+      "classification": "OPTIONAL",
+      "meaning": "快速操作動態的時長",
+      "type": "DURATION",
+      "units": [
+        "ms",
+        "s"
+      ],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "applicability": {
+        "contexts": "有短操作回饋",
+        "presentationModes": [
+          "SLIDES",
+          "SCROLL",
+          "REPORT"
+        ]
+      },
+      "defaultBehavior": "USE_STYLE_LOCAL_VALUE",
+      "missingBehavior": "OMIT_CAPABILITY",
+      "fallback": null,
+      "compatibilityNotes": "若啟用減少動態，只讀 reduced。",
+      "sources": [
+        {
+          "style": "S01",
+          "path": "design-system/styles/S01-precision-tech/DESIGN_TOKENS.json",
+          "tokenId": "motion.duration.fast",
+          "pointer": "/semantic/motion.duration.fast"
+        },
+        {
+          "style": "S02",
+          "path": "design-system/styles/S02-modern-premium/DESIGN_TOKENS.json",
+          "tokenId": "motion.duration.fast",
+          "pointer": "/semantic/motion.duration.fast"
+        },
+        {
+          "style": "S03",
+          "path": "design-system/styles/S03-bold-fintech/DESIGN_TOKENS.json",
+          "tokenId": "motion.duration.fast",
+          "pointer": "/semantic/motion.duration.fast"
+        },
+        {
+          "style": "S04",
+          "path": "design-system/styles/S04-intelligent-editorial/DESIGN_TOKENS.json",
+          "tokenId": "motion.duration.fast",
+          "pointer": "/semantic/motion.duration.fast"
+        },
+        {
+          "style": "S05",
+          "path": "design-system/styles/S05-strategic-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "motion.duration.fast",
+          "pointer": "/semantic/motion.duration.fast"
+        },
+        {
+          "style": "S06",
+          "path": "design-system/styles/S06-visual-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "motion.duration.fast",
+          "pointer": "/semantic/motion.duration.fast"
+        },
+        {
+          "style": "S07",
+          "path": "design-system/styles/S07-cinematic-impact/DESIGN_TOKENS.json",
+          "tokenId": "motion.duration.fast",
+          "pointer": "/semantic/motion.duration.fast"
+        }
+      ]
+    },
+    "motion.duration.reduced": {
+      "canonicalId": "motion.duration.reduced",
+      "classification": "REQUIRED",
+      "meaning": "使用者要求減少動態時的獨立靜態時長",
+      "type": "DURATION",
+      "units": [
+        "ms"
+      ],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "applicability": {
+        "contexts": "可及性基線",
+        "presentationModes": [
+          "SLIDES",
+          "SCROLL",
+          "REPORT"
+        ]
+      },
+      "defaultBehavior": "USE_STYLE_LOCAL_VALUE",
+      "missingBehavior": "ERROR",
+      "fallback": null,
+      "compatibilityNotes": "七風格明暗均解析至獨立的本地 0ms。S04–S06 的 CP05 入場時長耦合保留於歷史移轉紀錄。",
+      "sources": [
+        {
+          "style": "S01",
+          "path": "design-system/styles/S01-precision-tech/DESIGN_TOKENS.json",
+          "tokenId": "motion.duration.reduced",
+          "pointer": "/semantic/motion.duration.reduced"
+        },
+        {
+          "style": "S02",
+          "path": "design-system/styles/S02-modern-premium/DESIGN_TOKENS.json",
+          "tokenId": "motion.duration.reduced",
+          "pointer": "/semantic/motion.duration.reduced"
+        },
+        {
+          "style": "S03",
+          "path": "design-system/styles/S03-bold-fintech/DESIGN_TOKENS.json",
+          "tokenId": "motion.duration.reduced",
+          "pointer": "/semantic/motion.duration.reduced"
+        },
+        {
+          "style": "S04",
+          "path": "design-system/styles/S04-intelligent-editorial/DESIGN_TOKENS.json",
+          "tokenId": "motion.duration.reduced",
+          "pointer": "/semantic/motion.duration.reduced"
+        },
+        {
+          "style": "S05",
+          "path": "design-system/styles/S05-strategic-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "motion.duration.reduced",
+          "pointer": "/semantic/motion.duration.reduced"
+        },
+        {
+          "style": "S06",
+          "path": "design-system/styles/S06-visual-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "motion.duration.reduced",
+          "pointer": "/semantic/motion.duration.reduced"
+        },
+        {
+          "style": "S07",
+          "path": "design-system/styles/S07-cinematic-impact/DESIGN_TOKENS.json",
+          "tokenId": "motion.duration.reduced",
+          "pointer": "/semantic/motion.duration.reduced"
+        }
+      ]
+    },
+    "motion.duration.standard": {
+      "canonicalId": "motion.duration.standard",
+      "classification": "OPTIONAL",
+      "meaning": "標準轉場時長",
+      "type": "DURATION",
+      "units": [
+        "ms",
+        "s"
+      ],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "applicability": {
+        "contexts": "有一般轉場",
+        "presentationModes": [
+          "SLIDES",
+          "SCROLL",
+          "REPORT"
+        ]
+      },
+      "defaultBehavior": "USE_STYLE_LOCAL_VALUE",
+      "missingBehavior": "OMIT_CAPABILITY",
+      "fallback": null,
+      "compatibilityNotes": "缺值則省略該動態，不提供另風格時長。",
+      "sources": [
+        {
+          "style": "S01",
+          "path": "design-system/styles/S01-precision-tech/DESIGN_TOKENS.json",
+          "tokenId": "motion.duration.standard",
+          "pointer": "/semantic/motion.duration.standard"
+        },
+        {
+          "style": "S02",
+          "path": "design-system/styles/S02-modern-premium/DESIGN_TOKENS.json",
+          "tokenId": "motion.duration.standard",
+          "pointer": "/semantic/motion.duration.standard"
+        },
+        {
+          "style": "S03",
+          "path": "design-system/styles/S03-bold-fintech/DESIGN_TOKENS.json",
+          "tokenId": "motion.duration.standard",
+          "pointer": "/semantic/motion.duration.standard"
+        },
+        {
+          "style": "S04",
+          "path": "design-system/styles/S04-intelligent-editorial/DESIGN_TOKENS.json",
+          "tokenId": "motion.duration.standard",
+          "pointer": "/semantic/motion.duration.standard"
+        },
+        {
+          "style": "S05",
+          "path": "design-system/styles/S05-strategic-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "motion.duration.standard",
+          "pointer": "/semantic/motion.duration.standard"
+        },
+        {
+          "style": "S06",
+          "path": "design-system/styles/S06-visual-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "motion.duration.standard",
+          "pointer": "/semantic/motion.duration.standard"
+        },
+        {
+          "style": "S07",
+          "path": "design-system/styles/S07-cinematic-impact/DESIGN_TOKENS.json",
+          "tokenId": "motion.duration.standard",
+          "pointer": "/semantic/motion.duration.standard"
+        }
+      ]
+    },
+    "motion.easing.exit": {
+      "canonicalId": "motion.easing.exit",
+      "classification": "OPTIONAL",
+      "meaning": "退場時間曲線",
+      "type": "EASING",
+      "units": [],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "applicability": {
+        "contexts": "有退場動態",
+        "presentationModes": [
+          "SLIDES",
+          "SCROLL",
+          "REPORT"
+        ]
+      },
+      "defaultBehavior": "USE_STYLE_LOCAL_VALUE",
+      "missingBehavior": "OMIT_CAPABILITY",
+      "fallback": null,
+      "compatibilityNotes": "時長或曲線缺失則省略該動態。",
+      "sources": [
+        {
+          "style": "S01",
+          "path": "design-system/styles/S01-precision-tech/DESIGN_TOKENS.json",
+          "tokenId": "motion.easing.exit",
+          "pointer": "/semantic/motion.easing.exit"
+        },
+        {
+          "style": "S02",
+          "path": "design-system/styles/S02-modern-premium/DESIGN_TOKENS.json",
+          "tokenId": "motion.easing.exit",
+          "pointer": "/semantic/motion.easing.exit"
+        },
+        {
+          "style": "S03",
+          "path": "design-system/styles/S03-bold-fintech/DESIGN_TOKENS.json",
+          "tokenId": "motion.easing.exit",
+          "pointer": "/semantic/motion.easing.exit"
+        },
+        {
+          "style": "S04",
+          "path": "design-system/styles/S04-intelligent-editorial/DESIGN_TOKENS.json",
+          "tokenId": "motion.easing.exit",
+          "pointer": "/semantic/motion.easing.exit"
+        },
+        {
+          "style": "S05",
+          "path": "design-system/styles/S05-strategic-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "motion.easing.exit",
+          "pointer": "/semantic/motion.easing.exit"
+        },
+        {
+          "style": "S06",
+          "path": "design-system/styles/S06-visual-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "motion.easing.exit",
+          "pointer": "/semantic/motion.easing.exit"
+        },
+        {
+          "style": "S07",
+          "path": "design-system/styles/S07-cinematic-impact/DESIGN_TOKENS.json",
+          "tokenId": "motion.easing.exit",
+          "pointer": "/semantic/motion.easing.exit"
+        }
+      ]
+    },
+    "radius.control": {
+      "canonicalId": "radius.control",
+      "classification": "OPTIONAL",
+      "meaning": "控制外輪廓圓角",
+      "type": "LENGTH",
+      "units": [
+        "px",
+        "rem"
+      ],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "applicability": {
+        "contexts": "控制外觀",
+        "presentationModes": [
+          "SLIDES",
+          "SCROLL",
+          "REPORT"
+        ]
+      },
+      "defaultBehavior": "USE_STYLE_LOCAL_VALUE",
+      "missingBehavior": "OMIT_CAPABILITY",
+      "fallback": null,
+      "compatibilityNotes": "缺失時不宣告本風格圓角。",
+      "sources": [
+        {
+          "style": "S01",
+          "path": "design-system/styles/S01-precision-tech/DESIGN_TOKENS.json",
+          "tokenId": "radius.control",
+          "pointer": "/semantic/radius.control"
+        },
+        {
+          "style": "S02",
+          "path": "design-system/styles/S02-modern-premium/DESIGN_TOKENS.json",
+          "tokenId": "radius.control",
+          "pointer": "/semantic/radius.control"
+        },
+        {
+          "style": "S03",
+          "path": "design-system/styles/S03-bold-fintech/DESIGN_TOKENS.json",
+          "tokenId": "radius.control",
+          "pointer": "/semantic/radius.control"
+        },
+        {
+          "style": "S04",
+          "path": "design-system/styles/S04-intelligent-editorial/DESIGN_TOKENS.json",
+          "tokenId": "radius.control",
+          "pointer": "/semantic/radius.control"
+        },
+        {
+          "style": "S05",
+          "path": "design-system/styles/S05-strategic-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "radius.control",
+          "pointer": "/semantic/radius.control"
+        },
+        {
+          "style": "S06",
+          "path": "design-system/styles/S06-visual-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "radius.control",
+          "pointer": "/semantic/radius.control"
+        },
+        {
+          "style": "S07",
+          "path": "design-system/styles/S07-cinematic-impact/DESIGN_TOKENS.json",
+          "tokenId": "radius.control",
+          "pointer": "/semantic/radius.control"
+        }
+      ]
+    },
+    "radius.panel": {
+      "canonicalId": "radius.panel",
+      "classification": "OPTIONAL",
+      "meaning": "面板外輪廓圓角",
+      "type": "LENGTH",
+      "units": [
+        "px",
+        "rem"
+      ],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "applicability": {
+        "contexts": "面板外觀",
+        "presentationModes": [
+          "SLIDES",
+          "SCROLL",
+          "REPORT"
+        ]
+      },
+      "defaultBehavior": "USE_STYLE_LOCAL_VALUE",
+      "missingBehavior": "OMIT_CAPABILITY",
+      "fallback": null,
+      "compatibilityNotes": "不以 spacing.block 代用。",
+      "sources": [
+        {
+          "style": "S01",
+          "path": "design-system/styles/S01-precision-tech/DESIGN_TOKENS.json",
+          "tokenId": "radius.panel",
+          "pointer": "/semantic/radius.panel"
+        },
+        {
+          "style": "S02",
+          "path": "design-system/styles/S02-modern-premium/DESIGN_TOKENS.json",
+          "tokenId": "radius.panel",
+          "pointer": "/semantic/radius.panel"
+        },
+        {
+          "style": "S03",
+          "path": "design-system/styles/S03-bold-fintech/DESIGN_TOKENS.json",
+          "tokenId": "radius.panel",
+          "pointer": "/semantic/radius.panel"
+        },
+        {
+          "style": "S04",
+          "path": "design-system/styles/S04-intelligent-editorial/DESIGN_TOKENS.json",
+          "tokenId": "radius.panel",
+          "pointer": "/semantic/radius.panel"
+        },
+        {
+          "style": "S05",
+          "path": "design-system/styles/S05-strategic-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "radius.panel",
+          "pointer": "/semantic/radius.panel"
+        },
+        {
+          "style": "S06",
+          "path": "design-system/styles/S06-visual-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "radius.panel",
+          "pointer": "/semantic/radius.panel"
+        },
+        {
+          "style": "S07",
+          "path": "design-system/styles/S07-cinematic-impact/DESIGN_TOKENS.json",
+          "tokenId": "radius.panel",
+          "pointer": "/semantic/radius.panel"
+        }
+      ]
+    },
+    "shadow.overlay": {
+      "canonicalId": "shadow.overlay",
+      "classification": "OPTIONAL",
+      "meaning": "浮層外陰影的整組宣告",
+      "type": "SHADOW",
+      "units": [
+        "px",
+        "rem"
+      ],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "applicability": {
+        "contexts": "有裝飾浮層",
+        "presentationModes": [
+          "SLIDES",
+          "SCROLL",
+          "REPORT"
+        ]
+      },
+      "defaultBehavior": "USE_STYLE_LOCAL_VALUE",
+      "missingBehavior": "OMIT_CAPABILITY",
+      "fallback": null,
+      "compatibilityNotes": "陰影省略後仍須可定位浮層。",
+      "sources": [
+        {
+          "style": "S01",
+          "path": "design-system/styles/S01-precision-tech/DESIGN_TOKENS.json",
+          "tokenId": "shadow.overlay",
+          "pointer": "/semantic/shadow.overlay"
+        },
+        {
+          "style": "S02",
+          "path": "design-system/styles/S02-modern-premium/DESIGN_TOKENS.json",
+          "tokenId": "shadow.overlay",
+          "pointer": "/semantic/shadow.overlay"
+        },
+        {
+          "style": "S03",
+          "path": "design-system/styles/S03-bold-fintech/DESIGN_TOKENS.json",
+          "tokenId": "shadow.overlay",
+          "pointer": "/semantic/shadow.overlay"
+        }
+      ],
+      "omissionRiskAndMitigation": "浮層失去陰影深度提示；保留可辨邊界及內容層次。"
+    },
+    "sizing.control": {
+      "canonicalId": "sizing.control",
+      "classification": "REQUIRED",
+      "meaning": "控件的名義外觀尺寸",
+      "type": "LENGTH",
+      "units": [
+        "px",
+        "rem"
+      ],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "applicability": {
+        "contexts": "基本操作控制",
+        "presentationModes": [
+          "SLIDES",
+          "SCROLL",
+          "REPORT"
+        ]
+      },
+      "defaultBehavior": "USE_STYLE_LOCAL_VALUE",
+      "missingBehavior": "ERROR",
+      "fallback": null,
+      "compatibilityNotes": "勿等同點擊區域的最小要求。",
+      "sources": [
+        {
+          "style": "S01",
+          "path": "design-system/styles/S01-precision-tech/DESIGN_TOKENS.json",
+          "tokenId": "sizing.control",
+          "pointer": "/semantic/sizing.control"
+        },
+        {
+          "style": "S02",
+          "path": "design-system/styles/S02-modern-premium/DESIGN_TOKENS.json",
+          "tokenId": "sizing.control",
+          "pointer": "/semantic/sizing.control"
+        },
+        {
+          "style": "S03",
+          "path": "design-system/styles/S03-bold-fintech/DESIGN_TOKENS.json",
+          "tokenId": "sizing.control",
+          "pointer": "/semantic/sizing.control"
+        },
+        {
+          "style": "S04",
+          "path": "design-system/styles/S04-intelligent-editorial/DESIGN_TOKENS.json",
+          "tokenId": "sizing.control",
+          "pointer": "/semantic/sizing.control"
+        },
+        {
+          "style": "S05",
+          "path": "design-system/styles/S05-strategic-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "sizing.control",
+          "pointer": "/semantic/sizing.control"
+        },
+        {
+          "style": "S06",
+          "path": "design-system/styles/S06-visual-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "sizing.control",
+          "pointer": "/semantic/sizing.control"
+        },
+        {
+          "style": "S07",
+          "path": "design-system/styles/S07-cinematic-impact/DESIGN_TOKENS.json",
+          "tokenId": "sizing.control",
+          "pointer": "/semantic/sizing.control"
+        }
+      ]
+    },
+    "sizing.targetPreferred": {
+      "canonicalId": "sizing.targetPreferred",
+      "classification": "OPTIONAL",
+      "meaning": "偏好的可點擊區域尺寸",
+      "type": "LENGTH",
+      "units": [
+        "px",
+        "rem"
+      ],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "applicability": {
+        "contexts": "需要觸控的控制",
+        "presentationModes": [
+          "SLIDES",
+          "SCROLL",
+          "REPORT"
+        ]
+      },
+      "defaultBehavior": "USE_STYLE_LOCAL_VALUE",
+      "missingBehavior": "OMIT_CAPABILITY",
+      "fallback": null,
+      "compatibilityNotes": "缺失不豁免共用可及性驗證。",
+      "sources": [
+        {
+          "style": "S01",
+          "path": "design-system/styles/S01-precision-tech/DESIGN_TOKENS.json",
+          "tokenId": "sizing.targetPreferred",
+          "pointer": "/semantic/sizing.targetPreferred"
+        },
+        {
+          "style": "S02",
+          "path": "design-system/styles/S02-modern-premium/DESIGN_TOKENS.json",
+          "tokenId": "sizing.targetPreferred",
+          "pointer": "/semantic/sizing.targetPreferred"
+        },
+        {
+          "style": "S03",
+          "path": "design-system/styles/S03-bold-fintech/DESIGN_TOKENS.json",
+          "tokenId": "sizing.targetPreferred",
+          "pointer": "/semantic/sizing.targetPreferred"
+        },
+        {
+          "style": "S04",
+          "path": "design-system/styles/S04-intelligent-editorial/DESIGN_TOKENS.json",
+          "tokenId": "sizing.targetPreferred",
+          "pointer": "/semantic/sizing.targetPreferred"
+        },
+        {
+          "style": "S05",
+          "path": "design-system/styles/S05-strategic-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "sizing.targetPreferred",
+          "pointer": "/semantic/sizing.targetPreferred"
+        },
+        {
+          "style": "S06",
+          "path": "design-system/styles/S06-visual-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "sizing.targetPreferred",
+          "pointer": "/semantic/sizing.targetPreferred"
+        },
+        {
+          "style": "S07",
+          "path": "design-system/styles/S07-cinematic-impact/DESIGN_TOKENS.json",
+          "tokenId": "sizing.targetPreferred",
+          "pointer": "/semantic/sizing.targetPreferred"
+        }
+      ]
+    },
+    "spacing.block": {
+      "canonicalId": "spacing.block",
+      "classification": "REQUIRED",
+      "meaning": "相鄰內容區塊垂直間距",
+      "type": "LENGTH",
+      "units": [
+        "px",
+        "rem"
+      ],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "applicability": {
+        "contexts": "基礎間距",
+        "presentationModes": [
+          "SLIDES",
+          "SCROLL",
+          "REPORT"
+        ]
+      },
+      "defaultBehavior": "USE_STYLE_LOCAL_VALUE",
+      "missingBehavior": "ERROR",
+      "fallback": null,
+      "compatibilityNotes": "保留書寫方向和資訊群組。",
+      "sources": [
+        {
+          "style": "S01",
+          "path": "design-system/styles/S01-precision-tech/DESIGN_TOKENS.json",
+          "tokenId": "spacing.block",
+          "pointer": "/semantic/spacing.block"
+        },
+        {
+          "style": "S02",
+          "path": "design-system/styles/S02-modern-premium/DESIGN_TOKENS.json",
+          "tokenId": "spacing.block",
+          "pointer": "/semantic/spacing.block"
+        },
+        {
+          "style": "S03",
+          "path": "design-system/styles/S03-bold-fintech/DESIGN_TOKENS.json",
+          "tokenId": "spacing.block",
+          "pointer": "/semantic/spacing.block"
+        },
+        {
+          "style": "S04",
+          "path": "design-system/styles/S04-intelligent-editorial/DESIGN_TOKENS.json",
+          "tokenId": "spacing.block",
+          "pointer": "/semantic/spacing.block"
+        },
+        {
+          "style": "S05",
+          "path": "design-system/styles/S05-strategic-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "spacing.block",
+          "pointer": "/semantic/spacing.block"
+        },
+        {
+          "style": "S06",
+          "path": "design-system/styles/S06-visual-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "spacing.block",
+          "pointer": "/semantic/spacing.block"
+        },
+        {
+          "style": "S07",
+          "path": "design-system/styles/S07-cinematic-impact/DESIGN_TOKENS.json",
+          "tokenId": "spacing.block",
+          "pointer": "/semantic/spacing.block"
+        }
+      ]
+    },
+    "spacing.inline": {
+      "canonicalId": "spacing.inline",
+      "classification": "REQUIRED",
+      "meaning": "同行相鄰元素間距",
+      "type": "LENGTH",
+      "units": [
+        "px",
+        "rem"
+      ],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "applicability": {
+        "contexts": "基礎間距",
+        "presentationModes": [
+          "SLIDES",
+          "SCROLL",
+          "REPORT"
+        ]
+      },
+      "defaultBehavior": "USE_STYLE_LOCAL_VALUE",
+      "missingBehavior": "ERROR",
+      "fallback": null,
+      "compatibilityNotes": "勿改成相同數值的控件半徑。",
+      "sources": [
+        {
+          "style": "S01",
+          "path": "design-system/styles/S01-precision-tech/DESIGN_TOKENS.json",
+          "tokenId": "spacing.inline",
+          "pointer": "/semantic/spacing.inline"
+        },
+        {
+          "style": "S02",
+          "path": "design-system/styles/S02-modern-premium/DESIGN_TOKENS.json",
+          "tokenId": "spacing.inline",
+          "pointer": "/semantic/spacing.inline"
+        },
+        {
+          "style": "S03",
+          "path": "design-system/styles/S03-bold-fintech/DESIGN_TOKENS.json",
+          "tokenId": "spacing.inline",
+          "pointer": "/semantic/spacing.inline"
+        },
+        {
+          "style": "S04",
+          "path": "design-system/styles/S04-intelligent-editorial/DESIGN_TOKENS.json",
+          "tokenId": "spacing.inline",
+          "pointer": "/semantic/spacing.inline"
+        },
+        {
+          "style": "S05",
+          "path": "design-system/styles/S05-strategic-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "spacing.inline",
+          "pointer": "/semantic/spacing.inline"
+        },
+        {
+          "style": "S06",
+          "path": "design-system/styles/S06-visual-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "spacing.inline",
+          "pointer": "/semantic/spacing.inline"
+        },
+        {
+          "style": "S07",
+          "path": "design-system/styles/S07-cinematic-impact/DESIGN_TOKENS.json",
+          "tokenId": "spacing.inline",
+          "pointer": "/semantic/spacing.inline"
+        }
+      ]
+    },
+    "spacing.micro": {
+      "canonicalId": "spacing.micro",
+      "classification": "OPTIONAL",
+      "meaning": "元素內最小具名間距",
+      "type": "LENGTH",
+      "units": [
+        "px",
+        "rem"
+      ],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "applicability": {
+        "contexts": "有需要微間距的局部版型",
+        "presentationModes": [
+          "SLIDES",
+          "SCROLL",
+          "REPORT"
+        ]
+      },
+      "defaultBehavior": "USE_STYLE_LOCAL_VALUE",
+      "missingBehavior": "OMIT_CAPABILITY",
+      "fallback": null,
+      "compatibilityNotes": "現行 v2 元件無專屬消費者。省略局部微間距能力，保留必要操作距離、可讀性及既有版型規則。",
+      "sources": [
+        {
+          "style": "S01",
+          "path": "design-system/styles/S01-precision-tech/DESIGN_TOKENS.json",
+          "tokenId": "spacing.micro",
+          "pointer": "/semantic/spacing.micro"
+        },
+        {
+          "style": "S02",
+          "path": "design-system/styles/S02-modern-premium/DESIGN_TOKENS.json",
+          "tokenId": "spacing.micro",
+          "pointer": "/semantic/spacing.micro"
+        },
+        {
+          "style": "S03",
+          "path": "design-system/styles/S03-bold-fintech/DESIGN_TOKENS.json",
+          "tokenId": "spacing.micro",
+          "pointer": "/semantic/spacing.micro"
+        },
+        {
+          "style": "S04",
+          "path": "design-system/styles/S04-intelligent-editorial/DESIGN_TOKENS.json",
+          "tokenId": "spacing.micro",
+          "pointer": "/semantic/spacing.micro"
+        },
+        {
+          "style": "S05",
+          "path": "design-system/styles/S05-strategic-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "spacing.micro",
+          "pointer": "/semantic/spacing.micro"
+        },
+        {
+          "style": "S06",
+          "path": "design-system/styles/S06-visual-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "spacing.micro",
+          "pointer": "/semantic/spacing.micro"
+        },
+        {
+          "style": "S07",
+          "path": "design-system/styles/S07-cinematic-impact/DESIGN_TOKENS.json",
+          "tokenId": "spacing.micro",
+          "pointer": "/semantic/spacing.micro"
+        }
+      ]
+    },
+    "spacing.panel": {
+      "canonicalId": "spacing.panel",
+      "classification": "OPTIONAL",
+      "meaning": "面板內距",
+      "type": "LENGTH",
+      "units": [
+        "px",
+        "rem"
+      ],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "applicability": {
+        "contexts": "有面板",
+        "presentationModes": [
+          "SLIDES",
+          "SCROLL",
+          "REPORT"
+        ]
+      },
+      "defaultBehavior": "USE_STYLE_LOCAL_VALUE",
+      "missingBehavior": "OMIT_CAPABILITY",
+      "fallback": null,
+      "compatibilityNotes": "未宣告的面板樣式延後由元件契約處理。",
+      "sources": [
+        {
+          "style": "S01",
+          "path": "design-system/styles/S01-precision-tech/DESIGN_TOKENS.json",
+          "tokenId": "spacing.panel",
+          "pointer": "/semantic/spacing.panel"
+        },
+        {
+          "style": "S02",
+          "path": "design-system/styles/S02-modern-premium/DESIGN_TOKENS.json",
+          "tokenId": "spacing.panel",
+          "pointer": "/semantic/spacing.panel"
+        },
+        {
+          "style": "S03",
+          "path": "design-system/styles/S03-bold-fintech/DESIGN_TOKENS.json",
+          "tokenId": "spacing.panel",
+          "pointer": "/semantic/spacing.panel"
+        },
+        {
+          "style": "S04",
+          "path": "design-system/styles/S04-intelligent-editorial/DESIGN_TOKENS.json",
+          "tokenId": "spacing.panel",
+          "pointer": "/semantic/spacing.panel"
+        },
+        {
+          "style": "S05",
+          "path": "design-system/styles/S05-strategic-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "spacing.panel",
+          "pointer": "/semantic/spacing.panel"
+        },
+        {
+          "style": "S06",
+          "path": "design-system/styles/S06-visual-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "spacing.panel",
+          "pointer": "/semantic/spacing.panel"
+        },
+        {
+          "style": "S07",
+          "path": "design-system/styles/S07-cinematic-impact/DESIGN_TOKENS.json",
+          "tokenId": "spacing.panel",
+          "pointer": "/semantic/spacing.panel"
+        }
+      ]
+    },
+    "spacing.section": {
+      "canonicalId": "spacing.section",
+      "classification": "OPTIONAL",
+      "meaning": "章節之間的節奏間距",
+      "type": "LENGTH",
+      "units": [
+        "px",
+        "rem"
+      ],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "applicability": {
+        "contexts": "有章節",
+        "presentationModes": [
+          "SLIDES",
+          "SCROLL",
+          "REPORT"
+        ]
+      },
+      "defaultBehavior": "USE_STYLE_LOCAL_VALUE",
+      "missingBehavior": "OMIT_CAPABILITY",
+      "fallback": null,
+      "compatibilityNotes": "各風格維持原有單位及密度。",
+      "sources": [
+        {
+          "style": "S01",
+          "path": "design-system/styles/S01-precision-tech/DESIGN_TOKENS.json",
+          "tokenId": "spacing.section",
+          "pointer": "/semantic/spacing.section"
+        },
+        {
+          "style": "S02",
+          "path": "design-system/styles/S02-modern-premium/DESIGN_TOKENS.json",
+          "tokenId": "spacing.section",
+          "pointer": "/semantic/spacing.section"
+        },
+        {
+          "style": "S03",
+          "path": "design-system/styles/S03-bold-fintech/DESIGN_TOKENS.json",
+          "tokenId": "spacing.section",
+          "pointer": "/semantic/spacing.section"
+        },
+        {
+          "style": "S04",
+          "path": "design-system/styles/S04-intelligent-editorial/DESIGN_TOKENS.json",
+          "tokenId": "spacing.section",
+          "pointer": "/semantic/spacing.section"
+        },
+        {
+          "style": "S05",
+          "path": "design-system/styles/S05-strategic-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "spacing.section",
+          "pointer": "/semantic/spacing.section"
+        },
+        {
+          "style": "S06",
+          "path": "design-system/styles/S06-visual-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "spacing.section",
+          "pointer": "/semantic/spacing.section"
+        },
+        {
+          "style": "S07",
+          "path": "design-system/styles/S07-cinematic-impact/DESIGN_TOKENS.json",
+          "tokenId": "spacing.section",
+          "pointer": "/semantic/spacing.section"
+        }
+      ]
+    },
+    "typography.body": {
+      "canonicalId": "typography.body",
+      "classification": "REQUIRED",
+      "meaning": "一般正文規格",
+      "type": "TYPOGRAPHY_OBJECT",
+      "units": [
+        "px",
+        "rem",
+        "vw"
+      ],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "applicability": {
+        "contexts": "基礎正文",
+        "presentationModes": [
+          "SLIDES",
+          "SCROLL",
+          "REPORT"
+        ]
+      },
+      "defaultBehavior": "USE_STYLE_LOCAL_VALUE",
+      "missingBehavior": "ERROR",
+      "fallback": null,
+      "compatibilityNotes": "保留行高、大小、字重三個屬性。",
+      "sources": [
+        {
+          "style": "S01",
+          "path": "design-system/styles/S01-precision-tech/DESIGN_TOKENS.json",
+          "tokenId": "typography.body",
+          "pointer": "/semantic/typography.body"
+        },
+        {
+          "style": "S02",
+          "path": "design-system/styles/S02-modern-premium/DESIGN_TOKENS.json",
+          "tokenId": "typography.body",
+          "pointer": "/semantic/typography.body"
+        },
+        {
+          "style": "S03",
+          "path": "design-system/styles/S03-bold-fintech/DESIGN_TOKENS.json",
+          "tokenId": "typography.body",
+          "pointer": "/semantic/typography.body"
+        },
+        {
+          "style": "S04",
+          "path": "design-system/styles/S04-intelligent-editorial/DESIGN_TOKENS.json",
+          "tokenId": "typography.body",
+          "pointer": "/semantic/typography.body"
+        },
+        {
+          "style": "S05",
+          "path": "design-system/styles/S05-strategic-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "typography.body",
+          "pointer": "/semantic/typography.body"
+        },
+        {
+          "style": "S06",
+          "path": "design-system/styles/S06-visual-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "typography.body",
+          "pointer": "/semantic/typography.body"
+        },
+        {
+          "style": "S07",
+          "path": "design-system/styles/S07-cinematic-impact/DESIGN_TOKENS.json",
+          "tokenId": "typography.body",
+          "pointer": "/semantic/typography.body"
+        }
+      ]
+    },
+    "typography.caption": {
+      "canonicalId": "typography.caption",
+      "classification": "REQUIRED",
+      "meaning": "圖說與附註的字體規格",
+      "type": "TYPOGRAPHY_OBJECT",
+      "units": [
+        "px",
+        "rem",
+        "vw"
+      ],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "applicability": {
+        "contexts": "基本圖說",
+        "presentationModes": [
+          "SLIDES",
+          "SCROLL",
+          "REPORT"
+        ]
+      },
+      "defaultBehavior": "USE_STYLE_LOCAL_VALUE",
+      "missingBehavior": "ERROR",
+      "fallback": null,
+      "compatibilityNotes": "關鍵金融限定持續可讀。",
+      "sources": [
+        {
+          "style": "S01",
+          "path": "design-system/styles/S01-precision-tech/DESIGN_TOKENS.json",
+          "tokenId": "typography.caption",
+          "pointer": "/semantic/typography.caption"
+        },
+        {
+          "style": "S02",
+          "path": "design-system/styles/S02-modern-premium/DESIGN_TOKENS.json",
+          "tokenId": "typography.caption",
+          "pointer": "/semantic/typography.caption"
+        },
+        {
+          "style": "S03",
+          "path": "design-system/styles/S03-bold-fintech/DESIGN_TOKENS.json",
+          "tokenId": "typography.caption",
+          "pointer": "/semantic/typography.caption"
+        },
+        {
+          "style": "S04",
+          "path": "design-system/styles/S04-intelligent-editorial/DESIGN_TOKENS.json",
+          "tokenId": "typography.caption",
+          "pointer": "/semantic/typography.caption"
+        },
+        {
+          "style": "S05",
+          "path": "design-system/styles/S05-strategic-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "typography.caption",
+          "pointer": "/semantic/typography.caption"
+        },
+        {
+          "style": "S06",
+          "path": "design-system/styles/S06-visual-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "typography.caption",
+          "pointer": "/semantic/typography.caption"
+        },
+        {
+          "style": "S07",
+          "path": "design-system/styles/S07-cinematic-impact/DESIGN_TOKENS.json",
+          "tokenId": "typography.caption",
+          "pointer": "/semantic/typography.caption"
+        }
+      ]
+    },
+    "typography.family.display": {
+      "canonicalId": "typography.family.display",
+      "classification": "STYLE_EXTENSION",
+      "meaning": "S02 顯示用途的專用字族",
+      "type": "FONT_FAMILY",
+      "units": [],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "applicability": {
+        "contexts": "S02 品牌顯示字",
+        "presentationModes": [
+          "SLIDES",
+          "SCROLL",
+          "REPORT"
+        ]
+      },
+      "defaultBehavior": "USE_STYLE_LOCAL_VALUE",
+      "missingBehavior": "OMIT_EXTENSION",
+      "fallback": null,
+      "compatibilityNotes": "其他風格不採用此局部字型。",
+      "sources": [
+        {
+          "style": "S02",
+          "path": "design-system/styles/S02-modern-premium/DESIGN_TOKENS.json",
+          "tokenId": "typography.family.display",
+          "pointer": "/semantic/typography.family.display"
+        }
+      ],
+      "omissionRiskAndMitigation": "省略品牌展示字處理；維持已定義的標題層級。",
+      "allowedStyles": [
+        "S02"
+      ]
+    },
+    "typography.family.interface": {
+      "canonicalId": "typography.family.interface",
+      "classification": "OPTIONAL",
+      "meaning": "獨立於正文的介面字族",
+      "type": "FONT_FAMILY",
+      "units": [],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "applicability": {
+        "contexts": "介面標籤字族",
+        "presentationModes": [
+          "SLIDES",
+          "SCROLL",
+          "REPORT"
+        ]
+      },
+      "defaultBehavior": "USE_STYLE_LOCAL_VALUE",
+      "missingBehavior": "APPROVED_FALLBACK_OR_OMIT_CAPABILITY",
+      "fallback": {
+        "target": "typography.family.latin",
+        "contexts": [
+          "LATIN_INTERFACE_LABEL"
+        ],
+        "approval": "APPROVED_STATIC_CONTRACT"
+      },
+      "compatibilityNotes": "只在拉丁字元介面允許使用同風格拉丁堆疊作備援；其餘遵循 locale。",
+      "sources": [
+        {
+          "style": "S04",
+          "path": "design-system/styles/S04-intelligent-editorial/DESIGN_TOKENS.json",
+          "tokenId": "typography.family.interface",
+          "pointer": "/semantic/typography.family.interface"
+        },
+        {
+          "style": "S05",
+          "path": "design-system/styles/S05-strategic-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "typography.family.interface",
+          "pointer": "/semantic/typography.family.interface"
+        },
+        {
+          "style": "S06",
+          "path": "design-system/styles/S06-visual-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "typography.family.interface",
+          "pointer": "/semantic/typography.family.interface"
+        },
+        {
+          "style": "S07",
+          "path": "design-system/styles/S07-cinematic-impact/DESIGN_TOKENS.json",
+          "tokenId": "typography.family.interface",
+          "pointer": "/semantic/typography.family.interface"
+        }
+      ],
+      "omissionRiskAndMitigation": "失去專用介面堆疊；只可使用指定的拉丁備援或沿用已宣告的內容語系字型。"
+    },
+    "typography.family.ja": {
+      "canonicalId": "typography.family.ja",
+      "classification": "REQUIRED",
+      "meaning": "日文字型堆疊",
+      "type": "FONT_FAMILY",
+      "units": [],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "applicability": {
+        "contexts": "日語",
+        "presentationModes": [
+          "SLIDES",
+          "SCROLL",
+          "REPORT"
+        ]
+      },
+      "defaultBehavior": "USE_STYLE_LOCAL_VALUE",
+      "missingBehavior": "ERROR",
+      "fallback": null,
+      "compatibilityNotes": "字形、標點與字族裝置可用性另驗。",
+      "sources": [
+        {
+          "style": "S01",
+          "path": "design-system/styles/S01-precision-tech/DESIGN_TOKENS.json",
+          "tokenId": "typography.family.ja",
+          "pointer": "/semantic/typography.family.ja"
+        },
+        {
+          "style": "S02",
+          "path": "design-system/styles/S02-modern-premium/DESIGN_TOKENS.json",
+          "tokenId": "typography.family.ja",
+          "pointer": "/semantic/typography.family.ja"
+        },
+        {
+          "style": "S03",
+          "path": "design-system/styles/S03-bold-fintech/DESIGN_TOKENS.json",
+          "tokenId": "typography.family.ja",
+          "pointer": "/semantic/typography.family.ja"
+        },
+        {
+          "style": "S04",
+          "path": "design-system/styles/S04-intelligent-editorial/DESIGN_TOKENS.json",
+          "tokenId": "typography.family.ja",
+          "pointer": "/semantic/typography.family.ja"
+        },
+        {
+          "style": "S05",
+          "path": "design-system/styles/S05-strategic-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "typography.family.ja",
+          "pointer": "/semantic/typography.family.ja"
+        },
+        {
+          "style": "S06",
+          "path": "design-system/styles/S06-visual-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "typography.family.ja",
+          "pointer": "/semantic/typography.family.ja"
+        },
+        {
+          "style": "S07",
+          "path": "design-system/styles/S07-cinematic-impact/DESIGN_TOKENS.json",
+          "tokenId": "typography.family.ja",
+          "pointer": "/semantic/typography.family.ja"
+        }
+      ]
+    },
+    "typography.family.ko": {
+      "canonicalId": "typography.family.ko",
+      "classification": "REQUIRED",
+      "meaning": "韓文字型堆疊",
+      "type": "FONT_FAMILY",
+      "units": [],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "applicability": {
+        "contexts": "韓語",
+        "presentationModes": [
+          "SLIDES",
+          "SCROLL",
+          "REPORT"
+        ]
+      },
+      "defaultBehavior": "USE_STYLE_LOCAL_VALUE",
+      "missingBehavior": "ERROR",
+      "fallback": null,
+      "compatibilityNotes": "字形與輸出另驗。",
+      "sources": [
+        {
+          "style": "S01",
+          "path": "design-system/styles/S01-precision-tech/DESIGN_TOKENS.json",
+          "tokenId": "typography.family.ko",
+          "pointer": "/semantic/typography.family.ko"
+        },
+        {
+          "style": "S02",
+          "path": "design-system/styles/S02-modern-premium/DESIGN_TOKENS.json",
+          "tokenId": "typography.family.ko",
+          "pointer": "/semantic/typography.family.ko"
+        },
+        {
+          "style": "S03",
+          "path": "design-system/styles/S03-bold-fintech/DESIGN_TOKENS.json",
+          "tokenId": "typography.family.ko",
+          "pointer": "/semantic/typography.family.ko"
+        },
+        {
+          "style": "S04",
+          "path": "design-system/styles/S04-intelligent-editorial/DESIGN_TOKENS.json",
+          "tokenId": "typography.family.ko",
+          "pointer": "/semantic/typography.family.ko"
+        },
+        {
+          "style": "S05",
+          "path": "design-system/styles/S05-strategic-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "typography.family.ko",
+          "pointer": "/semantic/typography.family.ko"
+        },
+        {
+          "style": "S06",
+          "path": "design-system/styles/S06-visual-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "typography.family.ko",
+          "pointer": "/semantic/typography.family.ko"
+        },
+        {
+          "style": "S07",
+          "path": "design-system/styles/S07-cinematic-impact/DESIGN_TOKENS.json",
+          "tokenId": "typography.family.ko",
+          "pointer": "/semantic/typography.family.ko"
+        }
+      ]
+    },
+    "typography.family.latin": {
+      "canonicalId": "typography.family.latin",
+      "classification": "REQUIRED",
+      "meaning": "拉丁字體堆疊",
+      "type": "FONT_FAMILY",
+      "units": [],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "applicability": {
+        "contexts": "基礎英語文字",
+        "presentationModes": [
+          "SLIDES",
+          "SCROLL",
+          "REPORT"
+        ]
+      },
+      "defaultBehavior": "USE_STYLE_LOCAL_VALUE",
+      "missingBehavior": "ERROR",
+      "fallback": null,
+      "compatibilityNotes": "只適用拉丁字體；混排的 locale 另外聲明。",
+      "sources": [
+        {
+          "style": "S01",
+          "path": "design-system/styles/S01-precision-tech/DESIGN_TOKENS.json",
+          "tokenId": "typography.family.latin",
+          "pointer": "/semantic/typography.family.latin"
+        },
+        {
+          "style": "S02",
+          "path": "design-system/styles/S02-modern-premium/DESIGN_TOKENS.json",
+          "tokenId": "typography.family.latin",
+          "pointer": "/semantic/typography.family.latin"
+        },
+        {
+          "style": "S03",
+          "path": "design-system/styles/S03-bold-fintech/DESIGN_TOKENS.json",
+          "tokenId": "typography.family.latin",
+          "pointer": "/semantic/typography.family.latin"
+        },
+        {
+          "style": "S04",
+          "path": "design-system/styles/S04-intelligent-editorial/DESIGN_TOKENS.json",
+          "tokenId": "typography.family.latin",
+          "pointer": "/semantic/typography.family.latin"
+        },
+        {
+          "style": "S05",
+          "path": "design-system/styles/S05-strategic-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "typography.family.latin",
+          "pointer": "/semantic/typography.family.latin"
+        },
+        {
+          "style": "S06",
+          "path": "design-system/styles/S06-visual-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "typography.family.latin",
+          "pointer": "/semantic/typography.family.latin"
+        },
+        {
+          "style": "S07",
+          "path": "design-system/styles/S07-cinematic-impact/DESIGN_TOKENS.json",
+          "tokenId": "typography.family.latin",
+          "pointer": "/semantic/typography.family.latin"
+        }
+      ]
+    },
+    "typography.family.numeric": {
+      "canonicalId": "typography.family.numeric",
+      "classification": "REQUIRED",
+      "meaning": "金融數字使用的字族堆疊",
+      "type": "FONT_FAMILY",
+      "units": [],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "applicability": {
+        "contexts": "基本金融數字",
+        "presentationModes": [
+          "SLIDES",
+          "SCROLL",
+          "REPORT"
+        ]
+      },
+      "defaultBehavior": "USE_STYLE_LOCAL_VALUE",
+      "missingBehavior": "ERROR",
+      "fallback": null,
+      "compatibilityNotes": "等寬字族及 tabular-nums 結果需實際驗證。",
+      "sources": [
+        {
+          "style": "S01",
+          "path": "design-system/styles/S01-precision-tech/DESIGN_TOKENS.json",
+          "tokenId": "typography.family.numeric",
+          "pointer": "/semantic/typography.family.numeric"
+        },
+        {
+          "style": "S02",
+          "path": "design-system/styles/S02-modern-premium/DESIGN_TOKENS.json",
+          "tokenId": "typography.family.numeric",
+          "pointer": "/semantic/typography.family.numeric"
+        },
+        {
+          "style": "S03",
+          "path": "design-system/styles/S03-bold-fintech/DESIGN_TOKENS.json",
+          "tokenId": "typography.family.numeric",
+          "pointer": "/semantic/typography.family.numeric"
+        },
+        {
+          "style": "S04",
+          "path": "design-system/styles/S04-intelligent-editorial/DESIGN_TOKENS.json",
+          "tokenId": "typography.family.numeric",
+          "pointer": "/semantic/typography.family.numeric"
+        },
+        {
+          "style": "S05",
+          "path": "design-system/styles/S05-strategic-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "typography.family.numeric",
+          "pointer": "/semantic/typography.family.numeric"
+        },
+        {
+          "style": "S06",
+          "path": "design-system/styles/S06-visual-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "typography.family.numeric",
+          "pointer": "/semantic/typography.family.numeric"
+        },
+        {
+          "style": "S07",
+          "path": "design-system/styles/S07-cinematic-impact/DESIGN_TOKENS.json",
+          "tokenId": "typography.family.numeric",
+          "pointer": "/semantic/typography.family.numeric"
+        }
+      ]
+    },
+    "typography.family.zhHans": {
+      "canonicalId": "typography.family.zhHans",
+      "classification": "REQUIRED",
+      "meaning": "簡中字型堆疊",
+      "type": "FONT_FAMILY",
+      "units": [],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "applicability": {
+        "contexts": "簡體中文",
+        "presentationModes": [
+          "SLIDES",
+          "SCROLL",
+          "REPORT"
+        ]
+      },
+      "defaultBehavior": "USE_STYLE_LOCAL_VALUE",
+      "missingBehavior": "ERROR",
+      "fallback": null,
+      "compatibilityNotes": "不跨書寫系統靜默代用。",
+      "sources": [
+        {
+          "style": "S01",
+          "path": "design-system/styles/S01-precision-tech/DESIGN_TOKENS.json",
+          "tokenId": "typography.family.zhHans",
+          "pointer": "/semantic/typography.family.zhHans"
+        },
+        {
+          "style": "S02",
+          "path": "design-system/styles/S02-modern-premium/DESIGN_TOKENS.json",
+          "tokenId": "typography.family.zhHans",
+          "pointer": "/semantic/typography.family.zhHans"
+        },
+        {
+          "style": "S03",
+          "path": "design-system/styles/S03-bold-fintech/DESIGN_TOKENS.json",
+          "tokenId": "typography.family.zhHans",
+          "pointer": "/semantic/typography.family.zhHans"
+        },
+        {
+          "style": "S04",
+          "path": "design-system/styles/S04-intelligent-editorial/DESIGN_TOKENS.json",
+          "tokenId": "typography.family.zhHans",
+          "pointer": "/semantic/typography.family.zhHans"
+        },
+        {
+          "style": "S05",
+          "path": "design-system/styles/S05-strategic-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "typography.family.zhHans",
+          "pointer": "/semantic/typography.family.zhHans"
+        },
+        {
+          "style": "S06",
+          "path": "design-system/styles/S06-visual-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "typography.family.zhHans",
+          "pointer": "/semantic/typography.family.zhHans"
+        },
+        {
+          "style": "S07",
+          "path": "design-system/styles/S07-cinematic-impact/DESIGN_TOKENS.json",
+          "tokenId": "typography.family.zhHans",
+          "pointer": "/semantic/typography.family.zhHans"
+        }
+      ]
+    },
+    "typography.family.zhHant": {
+      "canonicalId": "typography.family.zhHant",
+      "classification": "REQUIRED",
+      "meaning": "一般繁中字型堆疊",
+      "type": "FONT_FAMILY",
+      "units": [],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "applicability": {
+        "contexts": "繁體中文",
+        "presentationModes": [
+          "SLIDES",
+          "SCROLL",
+          "REPORT"
+        ]
+      },
+      "defaultBehavior": "USE_STYLE_LOCAL_VALUE",
+      "missingBehavior": "ERROR",
+      "fallback": null,
+      "compatibilityNotes": "不代替香港地區字形。",
+      "sources": [
+        {
+          "style": "S01",
+          "path": "design-system/styles/S01-precision-tech/DESIGN_TOKENS.json",
+          "tokenId": "typography.family.zhHant",
+          "pointer": "/semantic/typography.family.zhHant"
+        },
+        {
+          "style": "S02",
+          "path": "design-system/styles/S02-modern-premium/DESIGN_TOKENS.json",
+          "tokenId": "typography.family.zhHant",
+          "pointer": "/semantic/typography.family.zhHant"
+        },
+        {
+          "style": "S03",
+          "path": "design-system/styles/S03-bold-fintech/DESIGN_TOKENS.json",
+          "tokenId": "typography.family.zhHant",
+          "pointer": "/semantic/typography.family.zhHant"
+        },
+        {
+          "style": "S04",
+          "path": "design-system/styles/S04-intelligent-editorial/DESIGN_TOKENS.json",
+          "tokenId": "typography.family.zhHant",
+          "pointer": "/semantic/typography.family.zhHant"
+        },
+        {
+          "style": "S05",
+          "path": "design-system/styles/S05-strategic-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "typography.family.zhHant",
+          "pointer": "/semantic/typography.family.zhHant"
+        },
+        {
+          "style": "S06",
+          "path": "design-system/styles/S06-visual-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "typography.family.zhHant",
+          "pointer": "/semantic/typography.family.zhHant"
+        },
+        {
+          "style": "S07",
+          "path": "design-system/styles/S07-cinematic-impact/DESIGN_TOKENS.json",
+          "tokenId": "typography.family.zhHant",
+          "pointer": "/semantic/typography.family.zhHant"
+        }
+      ]
+    },
+    "typography.family.zhHantHK": {
+      "canonicalId": "typography.family.zhHantHK",
+      "classification": "REQUIRED",
+      "meaning": "香港繁中字型堆疊",
+      "type": "FONT_FAMILY",
+      "units": [],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "applicability": {
+        "contexts": "香港繁體中文",
+        "presentationModes": [
+          "SLIDES",
+          "SCROLL",
+          "REPORT"
+        ]
+      },
+      "defaultBehavior": "USE_STYLE_LOCAL_VALUE",
+      "missingBehavior": "ERROR",
+      "fallback": null,
+      "compatibilityNotes": "缺值不跨 locale 捏造字形支援。",
+      "sources": [
+        {
+          "style": "S01",
+          "path": "design-system/styles/S01-precision-tech/DESIGN_TOKENS.json",
+          "tokenId": "typography.family.zhHantHK",
+          "pointer": "/semantic/typography.family.zhHantHK"
+        },
+        {
+          "style": "S02",
+          "path": "design-system/styles/S02-modern-premium/DESIGN_TOKENS.json",
+          "tokenId": "typography.family.zhHantHK",
+          "pointer": "/semantic/typography.family.zhHantHK"
+        },
+        {
+          "style": "S03",
+          "path": "design-system/styles/S03-bold-fintech/DESIGN_TOKENS.json",
+          "tokenId": "typography.family.zhHantHK",
+          "pointer": "/semantic/typography.family.zhHantHK"
+        },
+        {
+          "style": "S04",
+          "path": "design-system/styles/S04-intelligent-editorial/DESIGN_TOKENS.json",
+          "tokenId": "typography.family.zhHantHK",
+          "pointer": "/semantic/typography.family.zhHantHK"
+        },
+        {
+          "style": "S05",
+          "path": "design-system/styles/S05-strategic-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "typography.family.zhHantHK",
+          "pointer": "/semantic/typography.family.zhHantHK"
+        },
+        {
+          "style": "S06",
+          "path": "design-system/styles/S06-visual-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "typography.family.zhHantHK",
+          "pointer": "/semantic/typography.family.zhHantHK"
+        },
+        {
+          "style": "S07",
+          "path": "design-system/styles/S07-cinematic-impact/DESIGN_TOKENS.json",
+          "tokenId": "typography.family.zhHantHK",
+          "pointer": "/semantic/typography.family.zhHantHK"
+        }
+      ]
+    },
+    "typography.heading.hero": {
+      "canonicalId": "typography.heading.hero",
+      "classification": "OPTIONAL",
+      "meaning": "開場顯示標題規格",
+      "type": "TYPOGRAPHY_OBJECT",
+      "units": [
+        "px",
+        "rem",
+        "vw"
+      ],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "applicability": {
+        "contexts": "有大型首屏標題",
+        "presentationModes": [
+          "SLIDES",
+          "SCROLL",
+          "REPORT"
+        ]
+      },
+      "defaultBehavior": "USE_STYLE_LOCAL_VALUE",
+      "missingBehavior": "OMIT_CAPABILITY",
+      "fallback": null,
+      "compatibilityNotes": "只設定視覺階層，語意標題等級由內容決定。",
+      "sources": [
+        {
+          "style": "S01",
+          "path": "design-system/styles/S01-precision-tech/DESIGN_TOKENS.json",
+          "tokenId": "typography.heading.hero",
+          "pointer": "/semantic/typography.heading.hero"
+        },
+        {
+          "style": "S02",
+          "path": "design-system/styles/S02-modern-premium/DESIGN_TOKENS.json",
+          "tokenId": "typography.heading.hero",
+          "pointer": "/semantic/typography.heading.hero"
+        },
+        {
+          "style": "S03",
+          "path": "design-system/styles/S03-bold-fintech/DESIGN_TOKENS.json",
+          "tokenId": "typography.heading.hero",
+          "pointer": "/semantic/typography.heading.hero"
+        },
+        {
+          "style": "S04",
+          "path": "design-system/styles/S04-intelligent-editorial/DESIGN_TOKENS.json",
+          "tokenId": "typography.heading.hero",
+          "pointer": "/semantic/typography.heading.hero"
+        },
+        {
+          "style": "S05",
+          "path": "design-system/styles/S05-strategic-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "typography.heading.hero",
+          "pointer": "/semantic/typography.heading.hero"
+        },
+        {
+          "style": "S06",
+          "path": "design-system/styles/S06-visual-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "typography.heading.hero",
+          "pointer": "/semantic/typography.heading.hero"
+        },
+        {
+          "style": "S07",
+          "path": "design-system/styles/S07-cinematic-impact/DESIGN_TOKENS.json",
+          "tokenId": "typography.heading.hero",
+          "pointer": "/semantic/typography.heading.hero"
+        }
+      ]
+    },
+    "typography.heading.scroll": {
+      "canonicalId": "typography.heading.scroll",
+      "classification": "OPTIONAL",
+      "meaning": "捲動分節標題規格",
+      "type": "TYPOGRAPHY_OBJECT",
+      "units": [
+        "px",
+        "rem",
+        "vw"
+      ],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "applicability": {
+        "contexts": "捲動簡報",
+        "presentationModes": [
+          "SCROLL"
+        ]
+      },
+      "defaultBehavior": "USE_STYLE_LOCAL_VALUE",
+      "missingBehavior": "OMIT_CAPABILITY",
+      "fallback": null,
+      "compatibilityNotes": "不得變更 DOM 讀序。",
+      "sources": [
+        {
+          "style": "S01",
+          "path": "design-system/styles/S01-precision-tech/DESIGN_TOKENS.json",
+          "tokenId": "typography.heading.scroll",
+          "pointer": "/semantic/typography.heading.scroll"
+        },
+        {
+          "style": "S02",
+          "path": "design-system/styles/S02-modern-premium/DESIGN_TOKENS.json",
+          "tokenId": "typography.heading.scroll",
+          "pointer": "/semantic/typography.heading.scroll"
+        },
+        {
+          "style": "S03",
+          "path": "design-system/styles/S03-bold-fintech/DESIGN_TOKENS.json",
+          "tokenId": "typography.heading.scroll",
+          "pointer": "/semantic/typography.heading.scroll"
+        },
+        {
+          "style": "S04",
+          "path": "design-system/styles/S04-intelligent-editorial/DESIGN_TOKENS.json",
+          "tokenId": "typography.heading.scroll",
+          "pointer": "/semantic/typography.heading.scroll"
+        },
+        {
+          "style": "S05",
+          "path": "design-system/styles/S05-strategic-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "typography.heading.scroll",
+          "pointer": "/semantic/typography.heading.scroll"
+        },
+        {
+          "style": "S06",
+          "path": "design-system/styles/S06-visual-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "typography.heading.scroll",
+          "pointer": "/semantic/typography.heading.scroll"
+        },
+        {
+          "style": "S07",
+          "path": "design-system/styles/S07-cinematic-impact/DESIGN_TOKENS.json",
+          "tokenId": "typography.heading.scroll",
+          "pointer": "/semantic/typography.heading.scroll"
+        }
+      ]
+    },
+    "typography.heading.section": {
+      "canonicalId": "typography.heading.section",
+      "classification": "REQUIRED",
+      "meaning": "章節標題規格",
+      "type": "TYPOGRAPHY_OBJECT",
+      "units": [
+        "px",
+        "rem",
+        "vw"
+      ],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "applicability": {
+        "contexts": "基礎段落標題",
+        "presentationModes": [
+          "SLIDES",
+          "SCROLL",
+          "REPORT"
+        ]
+      },
+      "defaultBehavior": "USE_STYLE_LOCAL_VALUE",
+      "missingBehavior": "ERROR",
+      "fallback": null,
+      "compatibilityNotes": "保留資料與章節閱讀順序。",
+      "sources": [
+        {
+          "style": "S01",
+          "path": "design-system/styles/S01-precision-tech/DESIGN_TOKENS.json",
+          "tokenId": "typography.heading.section",
+          "pointer": "/semantic/typography.heading.section"
+        },
+        {
+          "style": "S02",
+          "path": "design-system/styles/S02-modern-premium/DESIGN_TOKENS.json",
+          "tokenId": "typography.heading.section",
+          "pointer": "/semantic/typography.heading.section"
+        },
+        {
+          "style": "S03",
+          "path": "design-system/styles/S03-bold-fintech/DESIGN_TOKENS.json",
+          "tokenId": "typography.heading.section",
+          "pointer": "/semantic/typography.heading.section"
+        },
+        {
+          "style": "S04",
+          "path": "design-system/styles/S04-intelligent-editorial/DESIGN_TOKENS.json",
+          "tokenId": "typography.heading.section",
+          "pointer": "/semantic/typography.heading.section"
+        },
+        {
+          "style": "S05",
+          "path": "design-system/styles/S05-strategic-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "typography.heading.section",
+          "pointer": "/semantic/typography.heading.section"
+        },
+        {
+          "style": "S06",
+          "path": "design-system/styles/S06-visual-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "typography.heading.section",
+          "pointer": "/semantic/typography.heading.section"
+        },
+        {
+          "style": "S07",
+          "path": "design-system/styles/S07-cinematic-impact/DESIGN_TOKENS.json",
+          "tokenId": "typography.heading.section",
+          "pointer": "/semantic/typography.heading.section"
+        }
+      ]
+    },
+    "typography.heading.slide": {
+      "canonicalId": "typography.heading.slide",
+      "classification": "OPTIONAL",
+      "meaning": "頁面標題大小、字重及行高",
+      "type": "TYPOGRAPHY_OBJECT",
+      "units": [
+        "px",
+        "rem",
+        "vw"
+      ],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "applicability": {
+        "contexts": "16:9 投影片",
+        "presentationModes": [
+          "SLIDES"
+        ]
+      },
+      "defaultBehavior": "USE_STYLE_LOCAL_VALUE",
+      "missingBehavior": "OMIT_CAPABILITY",
+      "fallback": null,
+      "compatibilityNotes": "S01 明暗保留有型別的 DESIGN_RANGE。Phase 3F.4 依投影片安全區、輸出尺寸、語系字形、標題長度及換行與分頁規則選取實際字級。",
+      "sources": [
+        {
+          "style": "S01",
+          "path": "design-system/styles/S01-precision-tech/DESIGN_TOKENS.json",
+          "tokenId": "typography.heading.slide",
+          "pointer": "/semantic/typography.heading.slide"
+        },
+        {
+          "style": "S02",
+          "path": "design-system/styles/S02-modern-premium/DESIGN_TOKENS.json",
+          "tokenId": "typography.heading.slide",
+          "pointer": "/semantic/typography.heading.slide"
+        },
+        {
+          "style": "S03",
+          "path": "design-system/styles/S03-bold-fintech/DESIGN_TOKENS.json",
+          "tokenId": "typography.heading.slide",
+          "pointer": "/semantic/typography.heading.slide"
+        },
+        {
+          "style": "S04",
+          "path": "design-system/styles/S04-intelligent-editorial/DESIGN_TOKENS.json",
+          "tokenId": "typography.heading.slide",
+          "pointer": "/semantic/typography.heading.slide"
+        },
+        {
+          "style": "S05",
+          "path": "design-system/styles/S05-strategic-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "typography.heading.slide",
+          "pointer": "/semantic/typography.heading.slide"
+        },
+        {
+          "style": "S06",
+          "path": "design-system/styles/S06-visual-intelligence/DESIGN_TOKENS.json",
+          "tokenId": "typography.heading.slide",
+          "pointer": "/semantic/typography.heading.slide"
+        },
+        {
+          "style": "S07",
+          "path": "design-system/styles/S07-cinematic-impact/DESIGN_TOKENS.json",
+          "tokenId": "typography.heading.slide",
+          "pointer": "/semantic/typography.heading.slide"
+        }
+      ]
+    }
+  }
+}

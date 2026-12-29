@@ -1,0 +1,772 @@
+[
+  {
+    "name": "missing-required-role",
+    "style": "S07",
+    "document": "tokens",
+    "path": [
+      "semantic",
+      "color.text.primary"
+    ],
+    "operation": "remove",
+    "expectedCode": "REQUIRED_ROLE_MISSING"
+  },
+  {
+    "name": "wrong-layer-reference",
+    "style": "S07",
+    "document": "tokens",
+    "path": [
+      "semantic",
+      "color.background.primary",
+      "light",
+      "ref"
+    ],
+    "operation": "set",
+    "value": "color.chart.text",
+    "expectedCode": "WRONG_LAYER"
+  },
+  {
+    "name": "component-alias-cycle",
+    "style": "S07",
+    "document": "tokens",
+    "path": [
+      "component",
+      "textLink.hover",
+      "componentRef"
+    ],
+    "operation": "set",
+    "value": "textLink.hover",
+    "expectedCode": "REFERENCE_CYCLE"
+  },
+  {
+    "name": "incompatible-fallback",
+    "style": "S07",
+    "document": "catalog",
+    "path": [
+      "typography.family.interface",
+      "fallback",
+      "target"
+    ],
+    "operation": "set",
+    "value": "color.text.primary",
+    "expectedCode": "INCOMPATIBLE_FALLBACK"
+  },
+  {
+    "name": "invalid-duration-unit",
+    "style": "S07",
+    "document": "tokens",
+    "path": [
+      "primitive",
+      "motion.duration.fast",
+      "value"
+    ],
+    "operation": "set",
+    "value": "120px",
+    "expectedCode": "UNSUPPORTED_UNIT"
+  },
+  {
+    "name": "reduced-aliases-entrance",
+    "style": "S07",
+    "document": "tokens",
+    "path": [
+      "semantic",
+      "motion.duration.reduced",
+      "light",
+      "ref"
+    ],
+    "operation": "set",
+    "value": "motion.duration.entrance",
+    "expectedCode": "REDUCED_DURATION_VALUE"
+  },
+  {
+    "name": "missing-theme-mapping",
+    "style": "S07",
+    "document": "tokens",
+    "path": [
+      "semantic",
+      "color.text.primary",
+      "dark"
+    ],
+    "operation": "remove",
+    "expectedCode": "THEME_COVERAGE"
+  },
+  {
+    "name": "equal-zero-alias-still-unsafe",
+    "style": "S01",
+    "document": "tokens",
+    "path": [
+      "semantic",
+      "motion.duration.entrance",
+      "light",
+      "ref"
+    ],
+    "operation": "set",
+    "value": "motion.duration.reduced",
+    "expectedCode": "REDUCED_DURATION_ALIAS"
+  },
+  {
+    "name": "migration-ambiguity",
+    "style": "S01",
+    "document": "tokens",
+    "path": [
+      "migrations",
+      "color.background.light",
+      "theme"
+    ],
+    "operation": "set",
+    "value": "dark",
+    "expectedCode": "INVALID_MIGRATION"
+  },
+  {
+    "name": "typography-size-is-not-text",
+    "style": "S07",
+    "document": "tokens",
+    "path": [
+      "primitive",
+      "typography.heading.hero",
+      "value"
+    ],
+    "operation": "set",
+    "value": "hero",
+    "expectedCode": "INVALID_TYPOGRAPHY_OBJECT"
+  },
+  {
+    "name": "same-type-unapproved-fallback",
+    "style": "S07",
+    "document": "catalog",
+    "path": [
+      "typography.family.interface",
+      "fallback",
+      "target"
+    ],
+    "operation": "set",
+    "value": "typography.family.numeric",
+    "expectedCode": "INCOMPATIBLE_FALLBACK"
+  },
+  {
+    "name": "cp05-new-s04-coupling",
+    "style": "S04",
+    "mode": "cp05",
+    "document": "tokens",
+    "path": [
+      "semantic",
+      "motion.duration.fast",
+      "dark",
+      "ref"
+    ],
+    "operation": "set",
+    "value": "motion.duration.entrance",
+    "expectedCode": "CP05_SOURCE_DRIFT"
+  },
+  {
+    "name": "cp05-changed-slide-weight",
+    "style": "S01",
+    "mode": "cp05",
+    "document": "tokens",
+    "path": [
+      "primitive",
+      "typography.heading.slide",
+      "value",
+      "weight"
+    ],
+    "operation": "set",
+    "value": 100,
+    "expectedCode": "CP05_SOURCE_DRIFT"
+  },
+  {
+    "name": "cp05-forged-snapshots",
+    "style": "S04",
+    "mode": "cp05-forged-snapshot",
+    "document": "tokens",
+    "path": [
+      "semantic",
+      "motion.duration.fast",
+      "dark",
+      "ref"
+    ],
+    "operation": "set",
+    "value": "motion.duration.entrance",
+    "expectedCode": "CP05_SOURCE_DRIFT"
+  },
+  {
+    "name": "cp05-changed-known-exception",
+    "style": "S04",
+    "mode": "cp05",
+    "document": "tokens",
+    "path": [
+      "primitive",
+      "motion.duration.entrance",
+      "value"
+    ],
+    "operation": "set",
+    "value": "1ms",
+    "expectedCode": "CP05_SOURCE_DRIFT"
+  },
+  {
+    "name": "unsupported-catalog-duration-unit",
+    "style": "S07",
+    "document": "catalog",
+    "path": [
+      "motion.duration.fast",
+      "units"
+    ],
+    "operation": "set",
+    "value": [
+      "bananas"
+    ],
+    "expectedCode": "UNSUPPORTED_TYPE_UNIT"
+  },
+  {
+    "name": "unsupported-duration-unit-with-matching-catalog",
+    "style": "S07",
+    "edits": [
+      {
+        "document": "catalog",
+        "path": [
+          "motion.duration.fast",
+          "units"
+        ],
+        "operation": "set",
+        "value": [
+          "bananas"
+        ]
+      },
+      {
+        "document": "tokens",
+        "path": [
+          "primitive",
+          "motion.duration.fast",
+          "value"
+        ],
+        "operation": "set",
+        "value": "2bananas"
+      }
+    ],
+    "expectedCode": "UNSUPPORTED_TYPE_UNIT"
+  },
+  {
+    "name": "negative-duration",
+    "style": "S07",
+    "document": "tokens",
+    "path": [
+      "primitive",
+      "motion.duration.fast",
+      "value"
+    ],
+    "operation": "set",
+    "value": "-1ms",
+    "expectedCode": "INVALID_DIMENSION"
+  },
+  {
+    "name": "zero-focus-width",
+    "style": "S01",
+    "document": "tokens",
+    "path": [
+      "primitive",
+      "border.focus",
+      "value"
+    ],
+    "operation": "set",
+    "value": "0px",
+    "expectedCode": "NON_POSITIVE_FOCUS_WIDTH"
+  },
+  {
+    "name": "negative-focus-width",
+    "style": "S01",
+    "document": "tokens",
+    "path": [
+      "primitive",
+      "border.focus",
+      "value"
+    ],
+    "operation": "set",
+    "value": "-1px",
+    "expectedCode": "INVALID_DIMENSION"
+  },
+  {
+    "name": "font-carriage-return",
+    "style": "S07",
+    "document": "tokens",
+    "path": [
+      "primitive",
+      "typography.family.numeric",
+      "value"
+    ],
+    "operation": "set",
+    "value": "\"Bad\rName\", serif",
+    "expectedCode": "INVALID_FONT_FAMILY"
+  },
+  {
+    "name": "font-control-character",
+    "style": "S07",
+    "document": "tokens",
+    "path": [
+      "primitive",
+      "typography.family.numeric",
+      "value"
+    ],
+    "operation": "set",
+    "value": "\"Bad\fName\", serif",
+    "expectedCode": "INVALID_FONT_FAMILY"
+  },
+  {
+    "name": "font-backslash-escapes-closing-quote",
+    "style": "S07",
+    "document": "tokens",
+    "path": [
+      "primitive",
+      "typography.family.numeric",
+      "value"
+    ],
+    "operation": "set",
+    "value": "\"Bad\\\", serif",
+    "expectedCode": "INVALID_FONT_FAMILY"
+  },
+  {
+    "name": "non-ascii-rgb-syntax",
+    "style": "S01",
+    "document": "tokens",
+    "path": [
+      "primitive",
+      "shadow.overlay",
+      "value"
+    ],
+    "operation": "set",
+    "value": "0 8px 28px rgb(٠ ٠ ٠ / 30%)",
+    "expectedCode": "INVALID_SHADOW"
+  },
+  {
+    "name": "rgb-channel-out-of-range",
+    "style": "S01",
+    "document": "tokens",
+    "path": [
+      "primitive",
+      "shadow.overlay",
+      "value"
+    ],
+    "operation": "set",
+    "value": "0 8px 28px rgb(256 0 0 / 30%)",
+    "expectedCode": "INVALID_COLOR_CHANNEL"
+  },
+  {
+    "name": "rgb-alpha-out-of-range",
+    "style": "S01",
+    "document": "tokens",
+    "path": [
+      "primitive",
+      "shadow.overlay",
+      "value"
+    ],
+    "operation": "set",
+    "value": "0 8px 28px rgb(0 0 0 / 101%)",
+    "expectedCode": "INVALID_COLOR_CHANNEL"
+  },
+  {
+    "name": "shadow-trailing-expression",
+    "style": "S01",
+    "document": "tokens",
+    "path": [
+      "primitive",
+      "shadow.overlay",
+      "value"
+    ],
+    "operation": "set",
+    "value": "0 8px 28px rgb(0 0 0 / 30%) junk",
+    "expectedCode": "INVALID_SHADOW"
+  },
+  {
+    "name": "clamp-trailing-expression",
+    "style": "S07",
+    "document": "tokens",
+    "path": [
+      "primitive",
+      "typography.heading.slide",
+      "value",
+      "size"
+    ],
+    "operation": "set",
+    "value": "clamp(2rem, 4vw, 3rem) junk",
+    "expectedCode": "INVALID_CLAMP"
+  },
+  {
+    "name": "invalid-line-height-type",
+    "style": "S07",
+    "document": "tokens",
+    "path": [
+      "primitive",
+      "typography.heading.slide",
+      "value",
+      "lineHeight"
+    ],
+    "operation": "set",
+    "value": true,
+    "expectedCode": "INVALID_LINE_HEIGHT"
+  },
+  {
+    "name": "non-finite-json-literal",
+    "style": "S07",
+    "mode": "json",
+    "text": "{\"value\": NaN}",
+    "expectedCode": "NON_FINITE_JSON"
+  },
+  {
+    "name": "non-finite-json-exponent",
+    "style": "S07",
+    "mode": "json",
+    "text": "{\"value\": 1e400}",
+    "expectedCode": "NON_FINITE_JSON"
+  },
+  {
+    "name": "scene-safe-button-background",
+    "style": "S07",
+    "document": "tokens",
+    "path": [
+      "component",
+      "secondaryButton.default",
+      "bg",
+      "ref"
+    ],
+    "operation": "set",
+    "value": "color.scene.safe",
+    "expectedCode": "SCENE_COMPONENT_HOST"
+  },
+  {
+    "name": "scene-safe-via-component-alias",
+    "style": "S07",
+    "edits": [
+      {
+        "document": "tokens",
+        "path": [
+          "component",
+          "z.fixtureScene"
+        ],
+        "operation": "set",
+        "value": {
+          "classification": "PROPOSED",
+          "bg": {
+            "ref": "color.scene.safe"
+          }
+        }
+      },
+      {
+        "document": "tokens",
+        "path": [
+          "component",
+          "secondaryButton.default"
+        ],
+        "operation": "set",
+        "value": {
+          "classification": "PROPOSED",
+          "componentRef": "z.fixtureScene"
+        }
+      }
+    ],
+    "expectedCode": "SCENE_COMPONENT_HOST"
+  },
+  {
+    "name": "incomplete-scene-capability",
+    "style": "S07",
+    "edits": [
+      {
+        "document": "tokens",
+        "path": [
+          "semantic",
+          "color.scene.text"
+        ],
+        "operation": "remove"
+      },
+      {
+        "document": "tokens",
+        "path": [
+          "primitive",
+          "color.hex.ffffff"
+        ],
+        "operation": "remove"
+      }
+    ],
+    "expectedCode": "INCOMPLETE_SCENE_COLORS"
+  },
+  {
+    "name": "scene-extension-in-other-style",
+    "style": "S01",
+    "document": "tokens",
+    "path": [
+      "semantic",
+      "color.scene.safe"
+    ],
+    "operation": "set",
+    "value": {
+      "classification": "PROPOSED",
+      "light": {
+        "ref": "color.background.primary"
+      },
+      "dark": {
+        "ref": "color.background.primary"
+      }
+    },
+    "expectedCode": "EXTENSION_SCOPE"
+  },
+  {
+    "name": "chart-extension-in-other-style",
+    "style": "S07",
+    "document": "tokens",
+    "path": [
+      "semantic",
+      "color.chart.series.primary"
+    ],
+    "operation": "set",
+    "value": {
+      "classification": "PROPOSED",
+      "light": {
+        "ref": "color.chart.surface"
+      },
+      "dark": {
+        "ref": "color.chart.surface"
+      }
+    },
+    "expectedCode": "EXTENSION_SCOPE"
+  },
+  {
+    "name": "chart-extension-on-interactive-component",
+    "style": "S06",
+    "document": "tokens",
+    "path": [
+      "component",
+      "secondaryButton.default",
+      "bg",
+      "ref"
+    ],
+    "operation": "set",
+    "value": "color.chart.series.primary",
+    "expectedCode": "CHART_EXTENSION_COMPONENT_SCOPE"
+  },
+  {
+    "name": "tooltip-missing-border",
+    "style": "S07",
+    "document": "tokens",
+    "path": [
+      "component",
+      "tooltip.default",
+      "border"
+    ],
+    "operation": "remove",
+    "expectedCode": "TOOLTIP_REQUIRED_SLOTS"
+  },
+  {
+    "name": "tooltip-wrong-border-role",
+    "style": "S07",
+    "document": "tokens",
+    "path": [
+      "component",
+      "tooltip.default",
+      "border",
+      "ref"
+    ],
+    "operation": "set",
+    "value": "color.background.primary",
+    "expectedCode": "TOOLTIP_SLOT_ROLE"
+  },
+  {
+    "name": "tooltip-another-slot-cannot-use-approved-outer-host",
+    "style": "S07",
+    "document": "tokens",
+    "path": [
+      "component",
+      "tooltip.default",
+      "bg",
+      "ref"
+    ],
+    "operation": "set",
+    "value": "color.surface.primary",
+    "expectedCode": "TOOLTIP_SLOT_ROLE"
+  },
+  {
+    "name": "request-missing-native-theme",
+    "style": "S07",
+    "mode": "request",
+    "document": "tokens",
+    "path": [
+      "semantic",
+      "typography.family.interface",
+      "dark"
+    ],
+    "operation": "remove",
+    "request": [
+      "typography.family.interface",
+      "dark",
+      "LATIN_INTERFACE_LABEL"
+    ],
+    "expectedCode": "THEME_COVERAGE"
+  },
+  {
+    "name": "request-invalid-present-optional",
+    "style": "S07",
+    "mode": "request",
+    "document": "tokens",
+    "path": [
+      "semantic",
+      "typography.family.interface",
+      "dark",
+      "ref"
+    ],
+    "operation": "set",
+    "value": "color.hex.251b12",
+    "request": [
+      "typography.family.interface",
+      "dark",
+      "LATIN_INTERFACE_LABEL"
+    ],
+    "expectedCode": "INVALID_FONT_FAMILY"
+  },
+  {
+    "name": "request-missing-fallback-theme",
+    "style": "S01",
+    "mode": "request",
+    "document": "tokens",
+    "path": [
+      "semantic",
+      "typography.family.latin",
+      "dark"
+    ],
+    "operation": "remove",
+    "request": [
+      "typography.family.interface",
+      "dark",
+      "LATIN_INTERFACE_LABEL"
+    ],
+    "expectedCode": "THEME_COVERAGE"
+  },
+  {
+    "name": "coordinated-migration-target-change",
+    "style": "S01",
+    "edits": [
+      {
+        "document": "tokens",
+        "path": [
+          "migrations",
+          "color.background.light",
+          "target"
+        ],
+        "operation": "set",
+        "value": "color.text.primary"
+      },
+      {
+        "document": "catalog",
+        "path": [
+          "color.background.light",
+          "canonicalId"
+        ],
+        "operation": "set",
+        "value": "color.text.primary"
+      }
+    ],
+    "expectedCode": "INVALID_MIGRATION"
+  },
+  {
+    "name": "non-positive-design-range",
+    "style": "S01",
+    "document": "tokens",
+    "path": [
+      "primitive",
+      "typography.heading.slide",
+      "value",
+      "size",
+      "min"
+    ],
+    "operation": "set",
+    "value": "0rem",
+    "expectedCode": "INVALID_DESIGN_RANGE_BOUNDS"
+  },
+  {
+    "name": "reversed-design-range",
+    "style": "S01",
+    "document": "tokens",
+    "path": [
+      "primitive",
+      "typography.heading.slide",
+      "value",
+      "size",
+      "min"
+    ],
+    "operation": "set",
+    "value": "5rem",
+    "expectedCode": "INVALID_DESIGN_RANGE_BOUNDS"
+  },
+  {
+    "name": "incompatible-design-range-units",
+    "style": "S01",
+    "document": "tokens",
+    "path": [
+      "primitive",
+      "typography.heading.slide",
+      "value",
+      "size",
+      "min"
+    ],
+    "operation": "set",
+    "value": "2px",
+    "expectedCode": "INVALID_DESIGN_RANGE_BOUNDS"
+  },
+  {
+    "name": "missing-design-range-bound",
+    "style": "S01",
+    "document": "tokens",
+    "path": [
+      "primitive",
+      "typography.heading.slide",
+      "value",
+      "size",
+      "max"
+    ],
+    "operation": "remove",
+    "expectedCode": "INVALID_DESIGN_RANGE"
+  },
+  {
+    "name": "malformed-design-range-bound",
+    "style": "S01",
+    "document": "tokens",
+    "path": [
+      "primitive",
+      "typography.heading.slide",
+      "value",
+      "size",
+      "min"
+    ],
+    "operation": "set",
+    "value": "2.75rem junk",
+    "expectedCode": "INVALID_DIMENSION"
+  },
+  {
+    "name": "design-range-as-css-font-size",
+    "style": "S01",
+    "mode": "css",
+    "edits": [],
+    "expectedCode": "PRESENTATION_SIZE_REQUIRED"
+  },
+  {
+    "name": "new-reduced-coupling-after-migration",
+    "style": "S04",
+    "document": "tokens",
+    "path": [
+      "semantic",
+      "motion.duration.fast",
+      "dark",
+      "ref"
+    ],
+    "operation": "set",
+    "value": "motion.duration.reduced",
+    "expectedCode": "REDUCED_DURATION_ALIAS"
+  },
+  {
+    "name": "unsupported-duration-value-with-approved-catalog",
+    "style": "S07",
+    "document": "tokens",
+    "path": [
+      "primitive",
+      "motion.duration.fast",
+      "value"
+    ],
+    "operation": "set",
+    "value": "2bananas",
+    "expectedCode": "UNSUPPORTED_UNIT"
+  }
+]
