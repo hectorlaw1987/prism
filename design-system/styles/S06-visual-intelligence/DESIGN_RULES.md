@@ -25,9 +25,9 @@
 ### S06-003　小圖群共用比較尺度
 
 - 目的與優先級｜讓平行走勢可比較。SHOULD。
-- 證據與信心｜[DS02-C01](../../../research/phase-3e/EVIDENCE_REUSE_REGISTER.md#ds02-c01)，OBSERVED 支持範圍：個例帶出模擬，窄版比較視圖堆疊，有 Flip coin 和 Reset；兩組財富圖各用自己的量級。 控件存在不證實完整重設及滾動曲線。 風格採納屬 PROPOSED，來源類比信心中。
+- 證據與信心｜[DS02-C01](../../../research/phase-3e/EVIDENCE_REUSE_REGISTER.md#ds02-c01)（OBSERVED）支持並置與窄版堆疊；原案量級各異。可比量共用尺度依 [DS-VIS-001](../../data-storytelling/DESIGN_RULES.md#ds-vis-001)，小圖群編排為 PRISM 提案（類比信心中）。
 - 適用與禁忌｜適用於小圖群所述情境。不同單位拆群並標軸。
-- 驗證｜同一數值在各子圖落於同高。
+- 驗證｜核對可比小圖的量尺、單位、起點及同值相對位置；口徑不同者拆群並標註。
 
 <a id="s06-004"></a>
 
@@ -49,12 +49,12 @@
 
 <a id="s06-006"></a>
 
-### S06-006　以形狀和線型編碼類別
+### S06-006　類別必須可在無色彩時辨認
 
-- 目的與優先級｜類別可在灰階分辨。MUST。
-- 證據與信心｜[DS03-C03](../../../research/phase-3e/EVIDENCE_REUSE_REGISTER.md#ds03-c03)，OBSERVED 支持範圍：靜態環形類別矩陣與文字索引。 不支持連續色階、可及操作或動態。 風格採納屬 PROPOSED，來源類比信心中。
-- 適用與禁忌｜適用於分類或多條曲線所述情境。多於可辨識系列時拆圖。
-- 驗證｜灰階遮去色鍵仍能識別系列。
+- 目的與優先級｜保留類別辨識。MUST。
+- 證據與信心｜[DS03-C03](../../../research/phase-3e/EVIDENCE_REUSE_REGISTER.md#ds03-c03)（OBSERVED）支持類別及文字索引；非色彩要求依 [DS-A11Y-002](../../data-storytelling/DESIGN_RULES.md#ds-a11y-002)，選用線索為 PRISM 提案（類比信心中）。
+- 適用與禁忌｜適用於多類別圖。依圖型採形狀、直標、文字欄或小圖。折線中線型只承載資料狀態；不適用點形或線型時改用等價線索。
+- 驗證｜移除色彩後辨認兩條實績系列、其後估計／預測及缺值；重疊時以標籤或分圖保留等價。
 
 <a id="s06-007"></a>
 
@@ -85,12 +85,12 @@
 
 <a id="s06-010"></a>
 
-### S06-010　缺值用紋理與文字
+### S06-010　缺值必須可與零區分
 
 - 目的與優先級｜保存缺值與零的差異。MUST。
-- 證據與信心｜[DS01-C03](../../../research/phase-3e/EVIDENCE_REUSE_REGISTER.md#ds01-c03)，OBSERVED 支持範圍：色階及缺值圖例、地圖與表格入口。 不證實地區插補算法、點選及觸控。 風格採納屬 PROPOSED，來源類比信心中。
-- 適用與禁忌｜適用於有缺失與零值的資料所述情境。小標記用中空加文字。
-- 驗證｜灰階和表格均能分辨缺失對零。
+- 證據與信心｜[DS01-C03](../../../research/phase-3e/EVIDENCE_REUSE_REGISTER.md#ds01-c03)（OBSERVED）支持缺值圖例；區分缺值與零依 [DS-DAT-002](../../data-storytelling/DESIGN_RULES.md#ds-dat-002)，紋理及候選做法為 PRISM 提案（類比信心中）。
+- 適用與禁忌｜適用於可能缺值或為零的資料。可用斷點、紋理、中空或文字，依圖型及等價途徑選用，不把缺值插補為零或推估。
+- 驗證｜灰階和等價表能分辨缺值、零、估計及預測。
 
 <a id="s06-011"></a>
 
@@ -99,14 +99,14 @@
 - 目的與優先級｜避免把區間邊界當實績序列。MUST。
 - 證據與信心｜[DS01-C02](../../../research/phase-3e/EVIDENCE_REUSE_REGISTER.md#ds01-c02)，OBSERVED 支持範圍：散佈、圖例與地區色；提供時間及表格入口。 入口不證實播放、跨圖過濾、因果或回歸模型。 風格採納屬 PROPOSED，來源類比信心中。
 - 適用與禁忌｜適用於估計或模型區間所述情境。未知區間標明未知。
-- 驗證｜檢查斷點、線型、區間名稱。
+- 驗證｜以 A、B 兩條序列測實績、估計、預測和一處缺值。讀者能以直標或點形辨認系列，再用線型與文字辨認狀態。
 
 <a id="s06-012"></a>
 
 ### S06-012　按穩定資料鍵定位註解
 
 - 目的與優先級｜換視圖後仍指同一事件。SHOULD。
-- 證據與信心｜[DS02-C03](../../../research/phase-3e/EVIDENCE_REUSE_REGISTER.md#ds02-c03)，OBSERVED 支持範圍：流程與成品可切換；桌面記錄兩項運行中效果。 不移植速度，也不視為模型或數據正確的證明。 風格採納屬 PROPOSED，來源類比信心中。
+- 證據與信心｜[DS02-C03](../../../research/phase-3e/EVIDENCE_REUSE_REGISTER.md#ds02-c03)（OBSERVED）支持切換與對照，未驗證穩定資料鍵。按 [DS-INT-007](../../data-storytelling/DESIGN_RULES.md#ds-int-007) 追溯事件及資料點，換視圖後的行為為 PRISM 提案（類比信心低）。
 - 適用與禁忌｜適用於時點與事件標註所述情境。移除資料點時移到可讀清單。
 - 驗證｜更改時間窗再返回後指同值。
 
@@ -160,9 +160,9 @@
 ### S06-018　風險回報同時標示量尺
 
 - 目的與優先級｜辨別相對位置與實際單位。SHOULD。
-- 證據與信心｜[DS01-C02](../../../research/phase-3e/EVIDENCE_REUSE_REGISTER.md#ds01-c02)，OBSERVED 支持範圍：散佈、圖例與地區色；提供時間及表格入口。 入口不證實播放、跨圖過濾、因果或回歸模型。 風格採納屬 PROPOSED，來源類比信心中。
-- 適用與禁忌｜適用於不同維度的風險與回報所述情境。風險樣本不足時只示區間。
-- 驗證｜抽查兩軸年化及期間。
+- 證據與信心｜[DS01-C02](../../../research/phase-3e/EVIDENCE_REUSE_REGISTER.md#ds01-c02)（OBSERVED）支持散佈圖與多種量尺。軸定義與轉換遵循 [DS-ENC-005](../../data-storytelling/DESIGN_RULES.md#ds-enc-005) 及 [DS-DAT-006](../../data-storytelling/DESIGN_RULES.md#ds-dat-006)；風險回報編排為 PRISM 提案（類比信心中）。
+- 適用與禁忌｜適用於風險回報。實際指標須標明定義、期間、單位；按適用口徑揭露年化及對數轉換。最大回撤等以原定義和取樣頻率呈現。
+- 驗證｜核對兩軸定義、起訖、單位和尺度；只驗適用指標的年化方法。對數軸查刻度、底數及非正資料的排除或替代。
 
 <a id="s06-019"></a>
 
@@ -214,9 +214,9 @@
 ### S06-024　ETF 與回測標明成本和基準
 
 - 目的與優先級｜保留費後日曆口徑及倖存偏誤。MUST。
-- 證據與信心｜[DS03-C01](../../../research/phase-3e/EVIDENCE_REUSE_REGISTER.md#ds03-c01)，OBSERVED 支持範圍：桌面實際選 finance，其他點淡化縮小並出現 Reset。 跨來源嵌入內部 CSS、完整重設和縮放比例未驗；原案補拍時直開嵌入曾回傳 404。 風格採納屬 PROPOSED，來源類比信心中。 重大限定依 [3D.1](../../../research/phase-3d/REMEDIATION_REPORT.md)，保障與保證性依 [3C.1](../../../research/phase-3c/REMEDIATION_REPORT.md)。
+- 證據與信心｜[DS03-C01](../../../research/phase-3e/EVIDENCE_REUSE_REGISTER.md#ds03-c01)（OBSERVED）只支持圖與篩選上下文並置。ETF 費用、交易成本及回測方法屬 PRISM 金融規格，承接 [DS-DAT-001](../../data-storytelling/DESIGN_RULES.md#ds-dat-001)、[DS-DAT-004](../../data-storytelling/DESIGN_RULES.md#ds-dat-004) 與 [3D.1 限定要求](../../../research/phase-3d/REMEDIATION_REPORT.md)。來源圖與金融決策類比信心低。
 - 適用與禁忌｜適用於產品比較與回測所述情境。無成本估計列為未知。
-- 驗證｜獨立截取仍辨來源和模擬限制。
+- 驗證｜獨立頁仍明載期間、共同基準、年費、成本與排除項；回測另核對樣本內外、滑價、存續偏誤與重大假設。
 
 <a id="s06-025"></a>
 

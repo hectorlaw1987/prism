@@ -9,7 +9,7 @@
 | CP02 | 本機標籤 prism-v0.2.0，指向已核准的 3B／3B.1 提交。 |
 | Phase 3C | S02 Modern Premium、S03 Bold Fintech 研究、交叉比較及獨立 High 審查已完成。Phase 3C.1 修正與規格獲核准納入 CP03，保留原驗收限制。 |
 | Phase 3D | S04 Intelligent Editorial、S05 Strategic Intelligence 研究、獨立 High 審查及 Phase 3D.1 修正已完成，規格獲核准納入 CP04。 |
-| Phase 3E | S06 Visual Intelligence、S07 Cinematic Impact 研究與驗收自評已交付，待獨立 High 審查。 |
-| 後續 | Phase 3F 未開始，整合及實作各依授權。 |
+| Phase 3E | S06 Visual Intelligence、S07 Cinematic Impact 研究、獨立 High 審查及 3E.1 修正完成。CP05 已獲核准，七個風格的個別研究規格全部驗收。 |
+| 後續 | Phase 3F 為下一階段，整合及實作尚未開始。 |
 
 Phase 3F 須整合共用 token 架構及複合元件狀態契約（含選用錯誤槽）、統一財務資料語意、保留決策關鍵限定、制定簡報分頁契約及按需載入規格，並建立自動驗證套件，涵蓋執行時風格切換及無障礙。

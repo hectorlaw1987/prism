@@ -17,3 +17,5 @@ OBSERVED：桌面標題與導語並列並留白；首屏後段已可見多個車
 ## CI01-C03｜GT3 世代工程史
 
 OBSERVED：桌面圖、出版日期、過時提示與圖庫入口並存；下捲出現歷代工程段落。 UNVERIFIED：播放與圖庫未操作；首屏外框不代表視頻內部。 [第一方來源](https://newsroom.porsche.com/en/2019/products/porsche-20-years-911-gt3-jubilee-six-generations-18311.html)。
+
+CI01-C01 的首屏構圖敘述來自代表畫面；原始 `hero` 欄只量到首屏以下的圖片候選。見[量測解讀](DESIGN_EXTRACTION.md)。

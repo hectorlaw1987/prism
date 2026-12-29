@@ -366,6 +366,10 @@
     "color.hex.1a1720": {
       "value": "#1A1720",
       "classification": "PROPOSED"
+    },
+    "motion.duration.reduced": {
+      "value": "0ms",
+      "classification": "PROPOSED"
     }
   },
   "semantic": {
@@ -894,10 +898,10 @@
     "motion.duration.reduced": {
       "classification": "PROPOSED",
       "light": {
-        "ref": "motion.duration.entrance"
+        "ref": "motion.duration.reduced"
       },
       "dark": {
-        "ref": "motion.duration.entrance"
+        "ref": "motion.duration.reduced"
       }
     },
     "motion.easing.exit": {

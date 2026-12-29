@@ -7,11 +7,11 @@
 | [S06-003](DESIGN_RULES.md#s06-003) | SHOULD | 小圖群共用比較尺度 |
 | [S06-004](DESIGN_RULES.md#s06-004) | MUST | 圖框內保留報告期間及單位 |
 | [S06-005](DESIGN_RULES.md#s06-005) | MUST | 散佈圖旁標明非因果 |
-| [S06-006](DESIGN_RULES.md#s06-006) | MUST | 以形狀和線型編碼類別 |
+| [S06-006](DESIGN_RULES.md#s06-006) | MUST | 類別必須可在無色彩時辨認 |
 | [S06-007](DESIGN_RULES.md#s06-007) | SHOULD | 序列色只對應有序量 |
 | [S06-008](DESIGN_RULES.md#s06-008) | SHOULD | 發散色中心標註制度基準 |
 | [S06-009](DESIGN_RULES.md#s06-009) | SHOULD | 面積圖旁附精確值入口 |
-| [S06-010](DESIGN_RULES.md#s06-010) | MUST | 缺值用紋理與文字 |
+| [S06-010](DESIGN_RULES.md#s06-010) | MUST | 缺值必須可與零區分 |
 | [S06-011](DESIGN_RULES.md#s06-011) | MUST | 估值與區間各有獨立語義 |
 | [S06-012](DESIGN_RULES.md#s06-012) | SHOULD | 按穩定資料鍵定位註解 |
 | [S06-013](DESIGN_RULES.md#s06-013) | SHOULD | 背景序列淡化仍可索引 |

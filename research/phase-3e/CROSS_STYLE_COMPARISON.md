@@ -13,3 +13,16 @@
 Phase 3A 提供適用七風格的編碼與資料／可及底線；S06 將分析圖擺在版型中心並讓讀者探索。S05 則以決策、證據及接續行動組織同一資料。S07 以場景聲量及控制節奏推動敘事，S02 採以材質物件和節制留白呈現的短序列，S01 的位移和焦點先服務功能操作。
 
 S06／S07 保留 v2 三層與已用元件槽，具有專用圖表／場景語意 ID。先定合併語意、缺槽 fallback 和共用宿主，再驗實際主題切換。Phase 3F 整合共用 token、複合狀態、資料語義、重大限定同區、簡報分頁契約、按需載入、自動驗證、地域字形、真機及輔助工具。本輪只記錄需求。
+
+## Phase 3F 整合盤點
+
+審查前盤點為 68 個共用語意 ID、83 個語意 ID 聯集及 62 種跨風格重複 primitive 值（按 JSON 值比對）。3E.1 獨立的零時長不增加語意 ID，也不改變跨風格重複值種類。用途相異即保留各自的語意，合併須基於契約及相容性。
+
+| 範圍 | 未來整合需求 | 階段門檻 |
+|---|---|---|
+| Token | 共用、選用與風格擴充角色；定義缺槽 fallback、別名型別及時長單位。減少動態解析到 0ms，且獨立於入場。 | BLOCKING_BEFORE_COMPONENT_LIBRARY |
+| 元件 | fg、bg 和適用的 border／marker／focus 等按元件定義；hint、messageFg/Bg 依狀態選用。S01 缺 input.error／errorFocusVisible；S02／S03 的 input.hover、active、focusVisible 欠 hint 槽。選取優先保留自身槽，聚焦只加 focus；錯誤保留訊息與可及語意。明定核准宿主和角色，含 S07 場景底與互動區隔。 | BLOCKING_BEFORE_COMPONENT_LIBRARY |
+| 資料 | 以獨立視覺線索表達系列、資料狀態與缺值；共同口徑含資料版本、期間、費用、結論旁的風險、保證性及假設。 | REQUIRED_BEFORE_PRESENTATION_ENGINE |
+| 分頁 | 獨立頁可辨日期、狀態、必要假設與公平比較口徑。統一讀序、窄版溢出、可逆及靜態等價。 | REQUIRED_BEFORE_PRESENTATION_ENGINE |
+| 載入與驗證 | 先治理及共用規則，再按風格與索引載入細節。元件驗證 schema、別名、語意不變式、配對和複合狀態；交付另驗證清單、規則、索引、連結與 Git 基線／忽略規則。 | 元件驗證 BLOCKING_BEFORE_COMPONENT_LIBRARY；交付驗證 REQUIRED_BEFORE_PRESENTATION_ENGINE |
+| 渲染 | 真機、地域字形、讀屏、鍵盤、動態等價、影像合成與風格切換。 | DEFERRED_TO_RUNTIME_VALIDATION |

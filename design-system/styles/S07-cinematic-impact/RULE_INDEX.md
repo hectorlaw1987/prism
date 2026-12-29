@@ -13,12 +13,12 @@
 | [S07-009](DESIGN_RULES.md#s07-009) | MUST | 比較場對齊尺度與情境 |
 | [S07-010](DESIGN_RULES.md#s07-010) | SHOULD | 章節用短句標明目的 |
 | [S07-011](DESIGN_RULES.md#s07-011) | MUST | 揭露採手動下一步或普通捲動 |
-| [S07-012](DESIGN_RULES.md#s07-012) | MUST | 可選轉場支援取消及暫停 |
+| [S07-012](DESIGN_RULES.md#s07-012) | MUST | 轉場可取消，適用的持續播放可暫停或停止 |
 | [S07-013](DESIGN_RULES.md#s07-013) | MUST | 禁止依賴動畫提供必要資訊 |
 | [S07-014](DESIGN_RULES.md#s07-014) | MAY | 以短淡入提示新場景 |
 | [S07-015](DESIGN_RULES.md#s07-015) | MUST | 避免視差覆蓋文字與焦點 |
 | [S07-016](DESIGN_RULES.md#s07-016) | EXPERIMENTAL | 僅試作可逆的場景過渡 |
-| [S07-017](DESIGN_RULES.md#s07-017) | MUST | 降低動態時用靜態等價場 |
+| [S07-017](DESIGN_RULES.md#s07-017) | MUST | 減少動態以 0ms 呈現同序的靜態場 |
 | [S07-018](DESIGN_RULES.md#s07-018) | SHOULD | 情緒影像與論證證據分槽 |
 | [S07-019](DESIGN_RULES.md#s07-019) | MUST | 比較報酬旁保留風險及費用 |
 | [S07-020](DESIGN_RULES.md#s07-020) | MUST | 保障與預估收益採獨立結構 |

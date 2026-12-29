@@ -122,11 +122,15 @@ PROPOSED。依線性化 sRGB 相對亮度，以未四捨五入比值判定。一
 | dark | tooltip.border | surface.elevated | #95ABBD | #19364E | tooltip.default 外側邊界 | 3 | 5.26 | PASS |
 | light | chart.series.primary | chart.surface | #254FA2 | #F8FFFF | 直標主序列 | 3 | 7.63 | PASS |
 | light | chart.series.secondary | chart.surface | #963A64 | #F8FFFF | 短虛線及形狀副序列 | 3 | 6.72 | PASS |
-| light | chart.highlight | chart.surface | #794820 | #F8FFFF | 選中描邊及文字 | 3 | 7.51 | PASS |
+| light | chart.highlight | chart.surface | #794820 | #F8FFFF | 選中描邊 | 3 | 7.51 | PASS |
+| light | chart.highlight | chart.surface | #794820 | #F8FFFF | 選中文字 | 4.5 | 7.51 | PASS |
 | light | chart.uncertaintyEdge | chart.surface | #52667A | #F8FFFF | 區間實線界標 | 3 | 5.86 | PASS |
 | dark | chart.series.primary | chart.surface | #A3BAFF | #112A40 | 直標主序列 | 3 | 7.71 | PASS |
 | dark | chart.series.secondary | chart.surface | #FFABD0 | #112A40 | 短虛線及形狀副序列 | 3 | 8.39 | PASS |
-| dark | chart.highlight | chart.surface | #FFD3A6 | #112A40 | 選中描邊及文字 | 3 | 10.58 | PASS |
+| dark | chart.highlight | chart.surface | #FFD3A6 | #112A40 | 選中描邊 | 3 | 10.58 | PASS |
+| dark | chart.highlight | chart.surface | #FFD3A6 | #112A40 | 選中文字 | 4.5 | 10.58 | PASS |
 | dark | chart.uncertaintyEdge | chart.surface | #A0B8D0 | #112A40 | 區間實線界標 | 3 | 7.18 | PASS |
 
 區間有清楚邊界、文字及折線區別。透明填色、標記互疊、相鄰系列及任意使用者配色未驗，不能以色差代替形狀、線型或明文標示。
+
+系列色及區間邊界只核准表列圖面實底。直標文字使用 chart.text；高亮文字另以 4.5:1 驗證。系列、資料狀態與缺值由各自的可辨線索表達。配色對底色通過不足以證明系列能互辨。
