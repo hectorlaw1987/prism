@@ -1127,15 +1127,51 @@
     },
     "input.hover": {
       "classification": "PROPOSED",
-      "componentRef": "secondaryButton.hover"
+      "fg": {
+        "ref": "color.text.primary"
+      },
+      "bg": {
+        "ref": "color.action.secondary.hover"
+      },
+      "border": {
+        "ref": "color.border.control"
+      },
+      "hint": {
+        "ref": "color.text.secondary"
+      }
     },
     "input.active": {
       "classification": "PROPOSED",
-      "componentRef": "secondaryButton.active"
+      "fg": {
+        "ref": "color.text.primary"
+      },
+      "bg": {
+        "ref": "color.action.secondary.active"
+      },
+      "border": {
+        "ref": "color.border.control"
+      },
+      "hint": {
+        "ref": "color.text.secondary"
+      }
     },
     "input.focusVisible": {
       "classification": "PROPOSED",
-      "componentRef": "secondaryButton.focusVisible"
+      "fg": {
+        "ref": "color.text.primary"
+      },
+      "bg": {
+        "ref": "color.action.secondary.fill"
+      },
+      "border": {
+        "ref": "color.border.control"
+      },
+      "focus": {
+        "ref": "color.focus.indicator"
+      },
+      "hint": {
+        "ref": "color.text.secondary"
+      }
     },
     "input.disabled": {
       "classification": "PROPOSED",

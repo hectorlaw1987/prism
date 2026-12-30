@@ -20,6 +20,6 @@
 - `RESOLVED_CSS_LENGTH` 可用正 `px` 或 `rem`。限定 `clamp()` 要求同單位、正且按序的上下限，以及正 `vw` 偏好值。靜態驗證保留原表達式。
 - `DESIGN_RANGE` 限 `typography.heading.slide`。`size` 為 `{"kind":"DESIGN_RANGE","min":"2.75rem","max":"4rem"}`。兩端必須是合法正長度、同單位且 `min ≤ max`，不接受多餘欄位。`lineHeight` 及 `weight` 留在原字體物件。CSS 尺寸輸出入口遇到設計範圍回報 `PRESENTATION_SIZE_REQUIRED`。
 
-Phase 3F.4 Presentation Contract 依輸出尺寸、內容安全區、語系與字形、標題長度、換行及分頁政策選出實際字級。CP05 的字串原值保存在[移轉登錄](../../research/phase-3f/TOKEN_MIGRATION_REGISTER.md)。
+Phase 4 的最小呈現規格 依輸出尺寸、內容安全區、語系與字形、標題長度、換行及分頁政策選出實際字級。CP05 的字串原值保存在[移轉登錄](../../research/phase-3f/TOKEN_MIGRATION_REGISTER.md)。
 
 `BROWSER_CSS_VALIDATION` 須由目標瀏覽器確認實際宣告及算出值。`RUNTIME_RENDER_VALIDATION` 須確認字形、縮放、溢出、宿主、可見焦點、對比與狀態行為。現行驗證範圍為靜態契約，矩陣維持 `RUNTIME_UNVERIFIED`。

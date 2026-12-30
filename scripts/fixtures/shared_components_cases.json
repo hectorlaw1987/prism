@@ -1,0 +1,497 @@
+[
+  {
+    "id": "native-direct-and-alias",
+    "check": [
+      39,
+      6,
+      0
+    ]
+  },
+  {
+    "id": "cp06-existing-s01-gaps",
+    "style": "S01",
+    "check": [
+      37,
+      5,
+      5
+    ]
+  },
+  {
+    "id": "cp06-existing-s02-gaps",
+    "style": "S02",
+    "check": [
+      39,
+      6,
+      3
+    ]
+  },
+  {
+    "id": "conditional-tooltip-omitted-together",
+    "check": [
+      38,
+      6,
+      0
+    ],
+    "edits": [
+      {
+        "target": "raw",
+        "path": [
+          "component",
+          "tooltip.default"
+        ]
+      },
+      {
+        "target": "raw",
+        "path": [
+          "semantic",
+          "color.tooltip.text"
+        ]
+      },
+      {
+        "target": "raw",
+        "path": [
+          "semantic",
+          "color.tooltip.surface"
+        ]
+      },
+      {
+        "target": "raw",
+        "path": [
+          "semantic",
+          "color.tooltip.border"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "optional-error-message-surface",
+    "check": [
+      39,
+      6,
+      0
+    ],
+    "edits": [
+      {
+        "target": "raw",
+        "path": [
+          "component",
+          "input.error",
+          "messageBg"
+        ]
+      },
+      {
+        "target": "raw",
+        "path": [
+          "component",
+          "input.errorFocusVisible",
+          "messageBg"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "alias-cycle",
+    "expect": "ALIAS_CYCLE",
+    "edits": [
+      {
+        "target": "raw",
+        "path": [
+          "component",
+          "textLink.default"
+        ],
+        "value": {
+          "classification": "PROPOSED",
+          "componentRef": "textLink.hover"
+        }
+      }
+    ]
+  },
+  {
+    "id": "alias-missing-target",
+    "expect": "ALIAS_TARGET_MISSING",
+    "edits": [
+      {
+        "target": "raw",
+        "path": [
+          "component",
+          "textLink.hover",
+          "componentRef"
+        ],
+        "value": "textLink.unknown"
+      }
+    ]
+  },
+  {
+    "id": "alias-override",
+    "expect": "ALIAS_SLOT_OVERRIDE",
+    "edits": [
+      {
+        "target": "raw",
+        "path": [
+          "component",
+          "textLink.hover",
+          "fg"
+        ],
+        "value": {
+          "ref": "color.accent.primary"
+        }
+      }
+    ]
+  },
+  {
+    "id": "alias-wrong-local-target",
+    "expect": "ALIAS_SCOPE",
+    "edits": [
+      {
+        "target": "raw",
+        "path": [
+          "component",
+          "textLink.hover",
+          "componentRef"
+        ],
+        "value": "card.default"
+      }
+    ]
+  },
+  {
+    "id": "cross-style-alias",
+    "expect": "CROSS_STYLE_ALIAS",
+    "edits": [
+      {
+        "target": "raw",
+        "path": [
+          "component",
+          "textLink.hover",
+          "componentRef"
+        ],
+        "value": "S01:textLink.default"
+      }
+    ]
+  },
+  {
+    "id": "unknown-family",
+    "expect": "COMPONENT_FAMILY",
+    "edits": [
+      {
+        "target": "raw",
+        "path": [
+          "component",
+          "unknown.default"
+        ],
+        "value": {
+          "classification": "PROPOSED"
+        }
+      }
+    ]
+  },
+  {
+    "id": "unknown-state",
+    "expect": "STATE_NAME",
+    "edits": [
+      {
+        "target": "raw",
+        "path": [
+          "component",
+          "card.hover"
+        ],
+        "value": {
+          "classification": "PROPOSED"
+        }
+      }
+    ]
+  },
+  {
+    "id": "missing-selected-marker",
+    "expect": "MISSING_SELECTED_MARKER",
+    "edits": [
+      {
+        "target": "raw",
+        "path": [
+          "component",
+          "tab.selected",
+          "marker"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "selected-focus-erases-selection",
+    "expect": "SELECTED_STATE_ERASED",
+    "edits": [
+      {
+        "target": "model",
+        "path": [
+          "composites",
+          "selected+focusVisible",
+          "importSlots"
+        ],
+        "value": [
+          "fg",
+          "bg",
+          "border",
+          "focus"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "selected-press-erases-selection",
+    "expect": "SELECTED_STATE_ERASED",
+    "edits": [
+      {
+        "target": "model",
+        "path": [
+          "composites",
+          "active+selected",
+          "importSlots"
+        ],
+        "value": [
+          "bg"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "error-focus-erases-border",
+    "expect": "ERROR_BORDER_LOST",
+    "edits": [],
+    "composition": {
+      "binding": "input.error+focusVisible",
+      "drop": "border"
+    }
+  },
+  {
+    "id": "error-focus-message-lost",
+    "expect": "ERROR_MESSAGE_LOST",
+    "edits": [],
+    "composition": {
+      "binding": "input.error+focusVisible",
+      "drop": "messageFg"
+    }
+  },
+  {
+    "id": "error-focus-source-message-background-lost",
+    "expect": "ERROR_FOCUS_ERASES_ERROR",
+    "edits": [
+      {
+        "target": "raw",
+        "path": [
+          "component",
+          "input.errorFocusVisible",
+          "messageBg"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "missing-aria-invalid",
+    "expect": "MISSING_ARIA_INVALID",
+    "edits": [
+      {
+        "target": "model",
+        "path": [
+          "semantics",
+          "error",
+          "aria-invalid"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "missing-aria-describedby",
+    "expect": "MISSING_ARIA_DESCRIBEDBY",
+    "edits": [
+      {
+        "target": "model",
+        "path": [
+          "semantics",
+          "error",
+          "aria-describedby"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tooltip-missing-border",
+    "expect": "TOOLTIP_REQUIRED_SLOTS",
+    "edits": [
+      {
+        "target": "raw",
+        "path": [
+          "component",
+          "tooltip.default",
+          "border"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tooltip-invalid-host",
+    "expect": "TOOLTIP_HOST",
+    "edits": [
+      {
+        "target": "model",
+        "path": [
+          "tooltip",
+          "hosts"
+        ],
+        "value": [
+          "color.chart.surface"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tooltip-incomplete-capability",
+    "expect": "TOOLTIP_CAPABILITY",
+    "edits": [
+      {
+        "target": "raw",
+        "path": [
+          "component",
+          "tooltip.default"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "scene-safe-button",
+    "expect": "SCENE_COMPONENT_HOST",
+    "edits": [
+      {
+        "target": "raw",
+        "path": [
+          "component",
+          "primaryButton.default",
+          "bg"
+        ],
+        "value": {
+          "ref": "color.scene.safe"
+        }
+      }
+    ],
+    "style": "S07"
+  },
+  {
+    "id": "invalid-slot-semantic-type",
+    "expect": "SLOT_SEMANTIC_TYPE",
+    "edits": [
+      {
+        "target": "raw",
+        "path": [
+          "component",
+          "card.default",
+          "fg"
+        ],
+        "value": {
+          "ref": "border.focus"
+        }
+      }
+    ]
+  },
+  {
+    "id": "invalid-color-role",
+    "expect": "SLOT_ROLE",
+    "edits": [
+      {
+        "target": "raw",
+        "path": [
+          "component",
+          "tooltip.default",
+          "border"
+        ],
+        "value": {
+          "ref": "color.border.control"
+        }
+      }
+    ]
+  },
+  {
+    "id": "chart-extension-on-button",
+    "expect": "EXTENSION_SCOPE",
+    "edits": [
+      {
+        "target": "raw",
+        "path": [
+          "component",
+          "primaryButton.default",
+          "bg"
+        ],
+        "value": {
+          "ref": "color.chart.series.primary"
+        }
+      }
+    ],
+    "style": "S06"
+  },
+  {
+    "id": "missing-theme-value",
+    "expect": "THEME_COVERAGE",
+    "edits": [
+      {
+        "target": "raw",
+        "path": [
+          "semantic",
+          "color.tooltip.text",
+          "dark"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "disabled-opacity-only",
+    "expect": "DISABLED_SEMANTICS",
+    "edits": [
+      {
+        "target": "model",
+        "path": [
+          "semantics",
+          "disabled",
+          "opacityOnly"
+        ],
+        "value": true
+      }
+    ]
+  },
+  {
+    "id": "incorrect-migration-inventory",
+    "expect": "MIGRATION_INVENTORY",
+    "edits": [
+      {
+        "target": "model",
+        "path": [
+          "declaredMigrations"
+        ],
+        "value": []
+      }
+    ]
+  },
+  {
+    "id": "required-ordinary-slot",
+    "expect": "REQUIRED_SLOT",
+    "edits": [
+      {
+        "target": "raw",
+        "path": [
+          "component",
+          "input.default",
+          "border"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "missing-focus-slot",
+    "expect": "REQUIRED_SLOT",
+    "edits": [
+      {
+        "target": "raw",
+        "path": [
+          "component",
+          "input.focusVisible",
+          "focus"
+        ]
+      }
+    ]
+  }
+]

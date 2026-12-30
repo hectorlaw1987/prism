@@ -6504,6 +6504,10 @@
               "slot": "marker"
             },
             {
+              "componentId": "input.errorFocusVisible",
+              "slot": "focus"
+            },
+            {
               "componentId": "input.focusVisible",
               "slot": "focus"
             },
@@ -7550,6 +7554,30 @@
             {
               "componentId": "badge.negative",
               "slot": "fg"
+            },
+            {
+              "componentId": "input.error",
+              "slot": "border"
+            },
+            {
+              "componentId": "input.error",
+              "slot": "marker"
+            },
+            {
+              "componentId": "input.error",
+              "slot": "messageFg"
+            },
+            {
+              "componentId": "input.errorFocusVisible",
+              "slot": "border"
+            },
+            {
+              "componentId": "input.errorFocusVisible",
+              "slot": "marker"
+            },
+            {
+              "componentId": "input.errorFocusVisible",
+              "slot": "messageFg"
             }
           ],
           "approvedFallback": null,
@@ -9989,6 +10017,14 @@
               "slot": "bg"
             },
             {
+              "componentId": "input.error",
+              "slot": "bg"
+            },
+            {
+              "componentId": "input.errorFocusVisible",
+              "slot": "bg"
+            },
+            {
               "componentId": "textLink.active",
               "slot": "bg"
             },
@@ -10673,6 +10709,14 @@
             },
             {
               "componentId": "input.default",
+              "slot": "fg"
+            },
+            {
+              "componentId": "input.error",
+              "slot": "fg"
+            },
+            {
+              "componentId": "input.errorFocusVisible",
               "slot": "fg"
             },
             {
@@ -11433,7 +11477,19 @@
               "slot": "fg"
             },
             {
+              "componentId": "input.active",
+              "slot": "hint"
+            },
+            {
               "componentId": "input.default",
+              "slot": "hint"
+            },
+            {
+              "componentId": "input.focusVisible",
+              "slot": "hint"
+            },
+            {
+              "componentId": "input.hover",
               "slot": "hint"
             }
           ],
@@ -11472,7 +11528,19 @@
               "slot": "fg"
             },
             {
+              "componentId": "input.active",
+              "slot": "hint"
+            },
+            {
               "componentId": "input.default",
+              "slot": "hint"
+            },
+            {
+              "componentId": "input.focusVisible",
+              "slot": "hint"
+            },
+            {
+              "componentId": "input.hover",
               "slot": "hint"
             }
           ],
@@ -11511,7 +11579,19 @@
               "slot": "fg"
             },
             {
+              "componentId": "input.active",
+              "slot": "hint"
+            },
+            {
               "componentId": "input.default",
+              "slot": "hint"
+            },
+            {
+              "componentId": "input.focusVisible",
+              "slot": "hint"
+            },
+            {
+              "componentId": "input.hover",
               "slot": "hint"
             }
           ],

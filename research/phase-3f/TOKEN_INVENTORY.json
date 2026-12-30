@@ -13,13 +13,13 @@
     "INCOMPATIBLE": 18,
     "SEMANTICALLY_EQUIVALENT": 388
   },
-  "componentAliasCount": 72,
-  "expandedComponentSlotCount": 797,
+  "componentAliasCount": 63,
+  "expandedComponentSlotCount": 817,
   "counts": {
     "primitive": 555,
     "semantic": 498,
-    "component": 271,
-    "total": 1324
+    "component": 273,
+    "total": 1326
   },
   "commonSemanticIds": [
     "border.default",
@@ -10594,6 +10594,10 @@
               "slot": "marker"
             },
             {
+              "componentId": "input.errorFocusVisible",
+              "slot": "focus"
+            },
+            {
               "componentId": "input.focusVisible",
               "slot": "focus"
             },
@@ -10686,6 +10690,30 @@
             {
               "componentId": "badge.negative",
               "slot": "fg"
+            },
+            {
+              "componentId": "input.error",
+              "slot": "border"
+            },
+            {
+              "componentId": "input.error",
+              "slot": "marker"
+            },
+            {
+              "componentId": "input.error",
+              "slot": "messageFg"
+            },
+            {
+              "componentId": "input.errorFocusVisible",
+              "slot": "border"
+            },
+            {
+              "componentId": "input.errorFocusVisible",
+              "slot": "marker"
+            },
+            {
+              "componentId": "input.errorFocusVisible",
+              "slot": "messageFg"
             }
           ]
         },
@@ -10989,6 +11017,14 @@
               "slot": "bg"
             },
             {
+              "componentId": "input.error",
+              "slot": "bg"
+            },
+            {
+              "componentId": "input.errorFocusVisible",
+              "slot": "bg"
+            },
+            {
               "componentId": "textLink.active",
               "slot": "bg"
             },
@@ -11061,6 +11097,14 @@
             },
             {
               "componentId": "input.default",
+              "slot": "fg"
+            },
+            {
+              "componentId": "input.error",
+              "slot": "fg"
+            },
+            {
+              "componentId": "input.errorFocusVisible",
               "slot": "fg"
             },
             {
@@ -11143,7 +11187,19 @@
               "slot": "fg"
             },
             {
+              "componentId": "input.active",
+              "slot": "hint"
+            },
+            {
               "componentId": "input.default",
+              "slot": "hint"
+            },
+            {
+              "componentId": "input.focusVisible",
+              "slot": "hint"
+            },
+            {
+              "componentId": "input.hover",
               "slot": "hint"
             }
           ]
@@ -12667,12 +12723,24 @@
           },
           "definition": {
             "classification": "PROPOSED",
-            "componentRef": "secondaryButton.active"
+            "fg": {
+              "ref": "color.text.primary"
+            },
+            "bg": {
+              "ref": "color.action.secondary.active"
+            },
+            "border": {
+              "ref": "color.border.control"
+            },
+            "hint": {
+              "ref": "color.text.secondary"
+            }
           },
           "resolvedSlots": {
             "fg": "color.text.primary",
             "bg": "color.action.secondary.active",
-            "border": "color.border.control"
+            "border": "color.border.control",
+            "hint": "color.text.secondary"
           }
         },
         "input.default": {
@@ -12720,6 +12788,76 @@
             "bg": "color.state.disabled.fill"
           }
         },
+        "input.error": {
+          "source": {
+            "style": "S01",
+            "path": "design-system/styles/S01-precision-tech/DESIGN_TOKENS.json",
+            "tokenId": "input.error",
+            "pointer": "/component/input.error"
+          },
+          "definition": {
+            "classification": "PROPOSED",
+            "fg": {
+              "ref": "color.text.primary"
+            },
+            "bg": {
+              "ref": "color.surface.primary"
+            },
+            "border": {
+              "ref": "color.semantic.negative"
+            },
+            "marker": {
+              "ref": "color.semantic.negative"
+            },
+            "messageFg": {
+              "ref": "color.semantic.negative"
+            }
+          },
+          "resolvedSlots": {
+            "fg": "color.text.primary",
+            "bg": "color.surface.primary",
+            "border": "color.semantic.negative",
+            "marker": "color.semantic.negative",
+            "messageFg": "color.semantic.negative"
+          }
+        },
+        "input.errorFocusVisible": {
+          "source": {
+            "style": "S01",
+            "path": "design-system/styles/S01-precision-tech/DESIGN_TOKENS.json",
+            "tokenId": "input.errorFocusVisible",
+            "pointer": "/component/input.errorFocusVisible"
+          },
+          "definition": {
+            "classification": "PROPOSED",
+            "fg": {
+              "ref": "color.text.primary"
+            },
+            "bg": {
+              "ref": "color.surface.primary"
+            },
+            "border": {
+              "ref": "color.semantic.negative"
+            },
+            "marker": {
+              "ref": "color.semantic.negative"
+            },
+            "messageFg": {
+              "ref": "color.semantic.negative"
+            },
+            "focus": {
+              "ref": "color.focus.indicator"
+            }
+          },
+          "resolvedSlots": {
+            "fg": "color.text.primary",
+            "bg": "color.surface.primary",
+            "border": "color.semantic.negative",
+            "marker": "color.semantic.negative",
+            "messageFg": "color.semantic.negative",
+            "focus": "color.focus.indicator"
+          }
+        },
         "input.focusVisible": {
           "source": {
             "style": "S01",
@@ -12729,13 +12867,28 @@
           },
           "definition": {
             "classification": "PROPOSED",
-            "componentRef": "secondaryButton.focusVisible"
+            "fg": {
+              "ref": "color.text.primary"
+            },
+            "bg": {
+              "ref": "color.action.secondary.fill"
+            },
+            "border": {
+              "ref": "color.border.control"
+            },
+            "focus": {
+              "ref": "color.focus.indicator"
+            },
+            "hint": {
+              "ref": "color.text.secondary"
+            }
           },
           "resolvedSlots": {
             "fg": "color.text.primary",
             "bg": "color.action.secondary.fill",
             "border": "color.border.control",
-            "focus": "color.focus.indicator"
+            "focus": "color.focus.indicator",
+            "hint": "color.text.secondary"
           }
         },
         "input.hover": {
@@ -12747,12 +12900,24 @@
           },
           "definition": {
             "classification": "PROPOSED",
-            "componentRef": "secondaryButton.hover"
+            "fg": {
+              "ref": "color.text.primary"
+            },
+            "bg": {
+              "ref": "color.action.secondary.hover"
+            },
+            "border": {
+              "ref": "color.border.control"
+            },
+            "hint": {
+              "ref": "color.text.secondary"
+            }
           },
           "resolvedSlots": {
             "fg": "color.text.primary",
             "bg": "color.action.secondary.hover",
-            "border": "color.border.control"
+            "border": "color.border.control",
+            "hint": "color.text.secondary"
           }
         },
         "primaryButton.active": {
@@ -13262,7 +13427,7 @@
       "counts": {
         "primitive": 73,
         "semantic": 70,
-        "component": 37
+        "component": 39
       },
       "reducedMotionMutations": [
         {
@@ -16936,7 +17101,19 @@
               "slot": "fg"
             },
             {
+              "componentId": "input.active",
+              "slot": "hint"
+            },
+            {
               "componentId": "input.default",
+              "slot": "hint"
+            },
+            {
+              "componentId": "input.focusVisible",
+              "slot": "hint"
+            },
+            {
+              "componentId": "input.hover",
               "slot": "hint"
             }
           ]
@@ -18482,12 +18659,24 @@
           },
           "definition": {
             "classification": "PROPOSED",
-            "componentRef": "secondaryButton.active"
+            "fg": {
+              "ref": "color.text.primary"
+            },
+            "bg": {
+              "ref": "color.action.secondary.active"
+            },
+            "border": {
+              "ref": "color.border.control"
+            },
+            "hint": {
+              "ref": "color.text.secondary"
+            }
           },
           "resolvedSlots": {
             "fg": "color.text.primary",
             "bg": "color.action.secondary.active",
-            "border": "color.border.control"
+            "border": "color.border.control",
+            "hint": "color.text.secondary"
           }
         },
         "input.default": {
@@ -18622,13 +18811,28 @@
           },
           "definition": {
             "classification": "PROPOSED",
-            "componentRef": "secondaryButton.focusVisible"
+            "fg": {
+              "ref": "color.text.primary"
+            },
+            "bg": {
+              "ref": "color.action.secondary.fill"
+            },
+            "border": {
+              "ref": "color.border.control"
+            },
+            "focus": {
+              "ref": "color.focus.indicator"
+            },
+            "hint": {
+              "ref": "color.text.secondary"
+            }
           },
           "resolvedSlots": {
             "fg": "color.text.primary",
             "bg": "color.action.secondary.fill",
             "border": "color.border.control",
-            "focus": "color.focus.indicator"
+            "focus": "color.focus.indicator",
+            "hint": "color.text.secondary"
           }
         },
         "input.hover": {
@@ -18640,12 +18844,24 @@
           },
           "definition": {
             "classification": "PROPOSED",
-            "componentRef": "secondaryButton.hover"
+            "fg": {
+              "ref": "color.text.primary"
+            },
+            "bg": {
+              "ref": "color.action.secondary.hover"
+            },
+            "border": {
+              "ref": "color.border.control"
+            },
+            "hint": {
+              "ref": "color.text.secondary"
+            }
           },
           "resolvedSlots": {
             "fg": "color.text.primary",
             "bg": "color.action.secondary.hover",
-            "border": "color.border.control"
+            "border": "color.border.control",
+            "hint": "color.text.secondary"
           }
         },
         "primaryButton.active": {
@@ -22724,7 +22940,19 @@
               "slot": "fg"
             },
             {
+              "componentId": "input.active",
+              "slot": "hint"
+            },
+            {
               "componentId": "input.default",
+              "slot": "hint"
+            },
+            {
+              "componentId": "input.focusVisible",
+              "slot": "hint"
+            },
+            {
+              "componentId": "input.hover",
               "slot": "hint"
             }
           ]
@@ -24240,12 +24468,24 @@
           },
           "definition": {
             "classification": "PROPOSED",
-            "componentRef": "secondaryButton.active"
+            "fg": {
+              "ref": "color.text.primary"
+            },
+            "bg": {
+              "ref": "color.action.secondary.active"
+            },
+            "border": {
+              "ref": "color.border.control"
+            },
+            "hint": {
+              "ref": "color.text.secondary"
+            }
           },
           "resolvedSlots": {
             "fg": "color.text.primary",
             "bg": "color.action.secondary.active",
-            "border": "color.border.control"
+            "border": "color.border.control",
+            "hint": "color.text.secondary"
           }
         },
         "input.default": {
@@ -24380,13 +24620,28 @@
           },
           "definition": {
             "classification": "PROPOSED",
-            "componentRef": "secondaryButton.focusVisible"
+            "fg": {
+              "ref": "color.text.primary"
+            },
+            "bg": {
+              "ref": "color.action.secondary.fill"
+            },
+            "border": {
+              "ref": "color.border.control"
+            },
+            "focus": {
+              "ref": "color.focus.indicator"
+            },
+            "hint": {
+              "ref": "color.text.secondary"
+            }
           },
           "resolvedSlots": {
             "fg": "color.text.primary",
             "bg": "color.action.secondary.fill",
             "border": "color.border.control",
-            "focus": "color.focus.indicator"
+            "focus": "color.focus.indicator",
+            "hint": "color.text.secondary"
           }
         },
         "input.hover": {
@@ -24398,12 +24653,24 @@
           },
           "definition": {
             "classification": "PROPOSED",
-            "componentRef": "secondaryButton.hover"
+            "fg": {
+              "ref": "color.text.primary"
+            },
+            "bg": {
+              "ref": "color.action.secondary.hover"
+            },
+            "border": {
+              "ref": "color.border.control"
+            },
+            "hint": {
+              "ref": "color.text.secondary"
+            }
           },
           "resolvedSlots": {
             "fg": "color.text.primary",
             "bg": "color.action.secondary.hover",
-            "border": "color.border.control"
+            "border": "color.border.control",
+            "hint": "color.text.secondary"
           }
         },
         "primaryButton.active": {

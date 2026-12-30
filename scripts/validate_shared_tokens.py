@@ -648,7 +648,7 @@ def matrix_markdown(matrix):
         "各原生格顯示明暗共用型別，或「明色／暗色」的型別。", "",
         "- 原生角色已核對 schema、參照及限定型別。JSON 各列另列正焦點寬度、減少動態、"
         "場景／tooltip 組別及風格擴充檢查的適用範圍。",
-        "- S01 的 `DESIGN_RANGE` 已通過設計輸入驗證。Phase 3F.4 須決定實際 CSS 尺寸。",
+        "- S01 的 `DESIGN_RANGE` 已通過設計輸入驗證。Phase 4 須決定實際 CSS 尺寸。",
         "- 各格保留 `RUNTIME_UNVERIFIED`。歷史移轉只作用於 S01 明色，選用缺值按核准備援或省略。", "",
         "| 語意 ID | 分類 | " + " | ".join(styles) + " | 移轉／備援／呈現依賴 |",
         "|" + "---|" * (len(styles) + 3),
@@ -663,7 +663,7 @@ def matrix_markdown(matrix):
                           for v in themes.values()]
                 cells.append(labels[0] if labels[0] == labels[1] else "／".join(labels))
                 if cell["presentationDependency"]:
-                    notes.append(f"{style} 字級選擇待 Phase 3F.4")
+                    notes.append(f"{style} 字級選擇待 Phase 4")
             elif cell["presence"] == "LEGACY_MIGRATION":
                 target = themes["light"]
                 cells.append(f"明色 {target['type']}／—（移轉）")

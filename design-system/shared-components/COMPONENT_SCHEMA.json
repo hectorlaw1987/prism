@@ -1,0 +1,3137 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PRISM v2 component bindings and Phase 3F.2 contract",
+  "description": "Final structural schema for the v2 component map. The Python validator checks conditional capabilities and the pinned CP06 transition.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "primaryButton.default": {
+      "$ref": "#/$defs/primaryButton.default"
+    },
+    "primaryButton.hover": {
+      "$ref": "#/$defs/primaryButton.hover"
+    },
+    "primaryButton.active": {
+      "$ref": "#/$defs/primaryButton.active"
+    },
+    "primaryButton.focusVisible": {
+      "$ref": "#/$defs/primaryButton.focusVisible"
+    },
+    "primaryButton.disabled": {
+      "$ref": "#/$defs/primaryButton.disabled"
+    },
+    "secondaryButton.default": {
+      "$ref": "#/$defs/secondaryButton.default"
+    },
+    "secondaryButton.hover": {
+      "$ref": "#/$defs/secondaryButton.hover"
+    },
+    "secondaryButton.active": {
+      "$ref": "#/$defs/secondaryButton.active"
+    },
+    "secondaryButton.focusVisible": {
+      "$ref": "#/$defs/secondaryButton.focusVisible"
+    },
+    "secondaryButton.disabled": {
+      "$ref": "#/$defs/secondaryButton.disabled"
+    },
+    "textLink.default": {
+      "$ref": "#/$defs/textLink.default"
+    },
+    "textLink.hover": {
+      "$ref": "#/$defs/textLink.hover"
+    },
+    "textLink.active": {
+      "$ref": "#/$defs/textLink.active"
+    },
+    "textLink.focusVisible": {
+      "$ref": "#/$defs/textLink.focusVisible"
+    },
+    "card.default": {
+      "$ref": "#/$defs/card.default"
+    },
+    "input.default": {
+      "$ref": "#/$defs/input.default"
+    },
+    "input.hover": {
+      "$ref": "#/$defs/input.hover"
+    },
+    "input.active": {
+      "$ref": "#/$defs/input.active"
+    },
+    "input.focusVisible": {
+      "$ref": "#/$defs/input.focusVisible"
+    },
+    "input.disabled": {
+      "$ref": "#/$defs/input.disabled"
+    },
+    "input.error": {
+      "$ref": "#/$defs/input.error"
+    },
+    "input.errorFocusVisible": {
+      "$ref": "#/$defs/input.errorFocusVisible"
+    },
+    "tab.default": {
+      "$ref": "#/$defs/tab.default"
+    },
+    "tab.hover": {
+      "$ref": "#/$defs/tab.hover"
+    },
+    "tab.active": {
+      "$ref": "#/$defs/tab.active"
+    },
+    "tab.focusVisible": {
+      "$ref": "#/$defs/tab.focusVisible"
+    },
+    "tab.disabled": {
+      "$ref": "#/$defs/tab.disabled"
+    },
+    "tab.selected": {
+      "$ref": "#/$defs/tab.selected"
+    },
+    "badge.default": {
+      "$ref": "#/$defs/badge.default"
+    },
+    "badge.positive": {
+      "$ref": "#/$defs/badge.positive"
+    },
+    "badge.warning": {
+      "$ref": "#/$defs/badge.warning"
+    },
+    "badge.negative": {
+      "$ref": "#/$defs/badge.negative"
+    },
+    "badge.information": {
+      "$ref": "#/$defs/badge.information"
+    },
+    "tooltip.default": {
+      "$ref": "#/$defs/tooltip.default"
+    },
+    "dataTable.default": {
+      "$ref": "#/$defs/dataTable.default"
+    },
+    "dataTable.hover": {
+      "$ref": "#/$defs/dataTable.hover"
+    },
+    "dataTable.selected": {
+      "$ref": "#/$defs/dataTable.selected"
+    },
+    "dataTable.focusVisible": {
+      "$ref": "#/$defs/dataTable.focusVisible"
+    },
+    "chartContainer.default": {
+      "$ref": "#/$defs/chartContainer.default"
+    }
+  },
+  "required": [
+    "primaryButton.default",
+    "primaryButton.hover",
+    "primaryButton.active",
+    "primaryButton.focusVisible",
+    "primaryButton.disabled",
+    "secondaryButton.default",
+    "secondaryButton.hover",
+    "secondaryButton.active",
+    "secondaryButton.focusVisible",
+    "secondaryButton.disabled",
+    "textLink.default",
+    "textLink.hover",
+    "textLink.active",
+    "textLink.focusVisible",
+    "card.default",
+    "input.default",
+    "input.hover",
+    "input.active",
+    "input.focusVisible",
+    "input.disabled",
+    "input.error",
+    "input.errorFocusVisible",
+    "tab.default",
+    "tab.hover",
+    "tab.active",
+    "tab.focusVisible",
+    "tab.disabled",
+    "tab.selected",
+    "badge.default",
+    "badge.positive",
+    "badge.warning",
+    "badge.negative",
+    "badge.information",
+    "dataTable.default",
+    "dataTable.hover",
+    "dataTable.selected",
+    "dataTable.focusVisible",
+    "chartContainer.default"
+  ],
+  "$defs": {
+    "primaryButton.default": {
+      "type": "object",
+      "properties": {
+        "classification": {
+          "const": "PROPOSED"
+        },
+        "fg": {
+          "type": "object",
+          "properties": {
+            "ref": {
+              "const": "color.action.primary.text"
+            }
+          },
+          "required": [
+            "ref"
+          ],
+          "additionalProperties": false
+        },
+        "bg": {
+          "type": "object",
+          "properties": {
+            "ref": {
+              "const": "color.action.primary.fill"
+            }
+          },
+          "required": [
+            "ref"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "classification",
+        "fg",
+        "bg"
+      ]
+    },
+    "primaryButton.hover": {
+      "type": "object",
+      "properties": {
+        "classification": {
+          "const": "PROPOSED"
+        },
+        "fg": {
+          "type": "object",
+          "properties": {
+            "ref": {
+              "const": "color.action.primary.text"
+            }
+          },
+          "required": [
+            "ref"
+          ],
+          "additionalProperties": false
+        },
+        "bg": {
+          "type": "object",
+          "properties": {
+            "ref": {
+              "const": "color.action.primary.hover"
+            }
+          },
+          "required": [
+            "ref"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "classification",
+        "fg",
+        "bg"
+      ]
+    },
+    "primaryButton.active": {
+      "type": "object",
+      "properties": {
+        "classification": {
+          "const": "PROPOSED"
+        },
+        "fg": {
+          "type": "object",
+          "properties": {
+            "ref": {
+              "const": "color.action.primary.text"
+            }
+          },
+          "required": [
+            "ref"
+          ],
+          "additionalProperties": false
+        },
+        "bg": {
+          "type": "object",
+          "properties": {
+            "ref": {
+              "const": "color.action.primary.active"
+            }
+          },
+          "required": [
+            "ref"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "classification",
+        "fg",
+        "bg"
+      ]
+    },
+    "primaryButton.focusVisible": {
+      "type": "object",
+      "properties": {
+        "classification": {
+          "const": "PROPOSED"
+        },
+        "fg": {
+          "type": "object",
+          "properties": {
+            "ref": {
+              "const": "color.action.primary.text"
+            }
+          },
+          "required": [
+            "ref"
+          ],
+          "additionalProperties": false
+        },
+        "bg": {
+          "type": "object",
+          "properties": {
+            "ref": {
+              "const": "color.action.primary.fill"
+            }
+          },
+          "required": [
+            "ref"
+          ],
+          "additionalProperties": false
+        },
+        "focus": {
+          "type": "object",
+          "properties": {
+            "ref": {
+              "const": "color.focus.indicator"
+            }
+          },
+          "required": [
+            "ref"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "classification",
+        "fg",
+        "bg",
+        "focus"
+      ]
+    },
+    "primaryButton.disabled": {
+      "type": "object",
+      "properties": {
+        "classification": {
+          "const": "PROPOSED"
+        },
+        "fg": {
+          "type": "object",
+          "properties": {
+            "ref": {
+              "const": "color.state.disabled.text"
+            }
+          },
+          "required": [
+            "ref"
+          ],
+          "additionalProperties": false
+        },
+        "bg": {
+          "type": "object",
+          "properties": {
+            "ref": {
+              "const": "color.state.disabled.fill"
+            }
+          },
+          "required": [
+            "ref"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "classification",
+        "fg",
+        "bg"
+      ]
+    },
+    "secondaryButton.default": {
+      "type": "object",
+      "properties": {
+        "classification": {
+          "const": "PROPOSED"
+        },
+        "fg": {
+          "type": "object",
+          "properties": {
+            "ref": {
+              "const": "color.text.primary"
+            }
+          },
+          "required": [
+            "ref"
+          ],
+          "additionalProperties": false
+        },
+        "bg": {
+          "type": "object",
+          "properties": {
+            "ref": {
+              "const": "color.action.secondary.fill"
+            }
+          },
+          "required": [
+            "ref"
+          ],
+          "additionalProperties": false
+        },
+        "border": {
+          "type": "object",
+          "properties": {
+            "ref": {
+              "const": "color.border.control"
+            }
+          },
+          "required": [
+            "ref"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "classification",
+        "fg",
+        "bg",
+        "border"
+      ]
+    },
+    "secondaryButton.hover": {
+      "type": "object",
+      "properties": {
+        "classification": {
+          "const": "PROPOSED"
+        },
+        "fg": {
+          "type": "object",
+          "properties": {
+            "ref": {
+              "const": "color.text.primary"
+            }
+          },
+          "required": [
+            "ref"
+          ],
+          "additionalProperties": false
+        },
+        "bg": {
+          "type": "object",
+          "properties": {
+            "ref": {
+              "const": "color.action.secondary.hover"
+            }
+          },
+          "required": [
+            "ref"
+          ],
+          "additionalProperties": false
+        },
+        "border": {
+          "type": "object",
+          "properties": {
+            "ref": {
+              "const": "color.border.control"
+            }
+          },
+          "required": [
+            "ref"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "classification",
+        "fg",
+        "bg",
+        "border"
+      ]
+    },
+    "secondaryButton.active": {
+      "type": "object",
+      "properties": {
+        "classification": {
+          "const": "PROPOSED"
+        },
+        "fg": {
+          "type": "object",
+          "properties": {
+            "ref": {
+              "const": "color.text.primary"
+            }
+          },
+          "required": [
+            "ref"
+          ],
+          "additionalProperties": false
+        },
+        "bg": {
+          "type": "object",
+          "properties": {
+            "ref": {
+              "const": "color.action.secondary.active"
+            }
+          },
+          "required": [
+            "ref"
+          ],
+          "additionalProperties": false
+        },
+        "border": {
+          "type": "object",
+          "properties": {
+            "ref": {
+              "const": "color.border.control"
+            }
+          },
+          "required": [
+            "ref"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "classification",
+        "fg",
+        "bg",
+        "border"
+      ]
+    },
+    "secondaryButton.focusVisible": {
+      "type": "object",
+      "properties": {
+        "classification": {
+          "const": "PROPOSED"
+        },
+        "fg": {
+          "type": "object",
+          "properties": {
+            "ref": {
+              "const": "color.text.primary"
+            }
+          },
+          "required": [
+            "ref"
+          ],
+          "additionalProperties": false
+        },
+        "bg": {
+          "type": "object",
+          "properties": {
+            "ref": {
+              "const": "color.action.secondary.fill"
+            }
+          },
+          "required": [
+            "ref"
+          ],
+          "additionalProperties": false
+        },
+        "border": {
+          "type": "object",
+          "properties": {
+            "ref": {
+              "const": "color.border.control"
+            }
+          },
+          "required": [
+            "ref"
+          ],
+          "additionalProperties": false
+        },
+        "focus": {
+          "type": "object",
+          "properties": {
+            "ref": {
+              "const": "color.focus.indicator"
+            }
+          },
+          "required": [
+            "ref"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "classification",
+        "fg",
+        "bg",
+        "border",
+        "focus"
+      ]
+    },
+    "secondaryButton.disabled": {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "classification": {
+              "const": "PROPOSED"
+            },
+            "fg": {
+              "type": "object",
+              "properties": {
+                "ref": {
+                  "const": "color.state.disabled.text"
+                }
+              },
+              "required": [
+                "ref"
+              ],
+              "additionalProperties": false
+            },
+            "bg": {
+              "type": "object",
+              "properties": {
+                "ref": {
+                  "const": "color.state.disabled.fill"
+                }
+              },
+              "required": [
+                "ref"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "additionalProperties": false,
+          "required": [
+            "classification",
+            "fg",
+            "bg"
+          ]
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "classification": {
+              "const": "PROPOSED"
+            },
+            "componentRef": {
+              "enum": [
+                "primaryButton.disabled"
+              ]
+            }
+          },
+          "required": [
+            "classification",
+            "componentRef"
+          ]
+        }
+      ]
+    },
+    "textLink.default": {
+      "type": "object",
+      "properties": {
+        "classification": {
+          "const": "PROPOSED"
+        },
+        "fg": {
+          "type": "object",
+          "properties": {
+            "ref": {
+              "const": "color.accent.primary"
+            }
+          },
+          "required": [
+            "ref"
+          ],
+          "additionalProperties": false
+        },
+        "bg": {
+          "type": "object",
+          "properties": {
+            "ref": {
+              "const": "color.surface.primary"
+            }
+          },
+          "required": [
+            "ref"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "classification",
+        "fg",
+        "bg"
+      ]
+    },
+    "textLink.hover": {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "classification": {
+              "const": "PROPOSED"
+            },
+            "fg": {
+              "type": "object",
+              "properties": {
+                "ref": {
+                  "const": "color.accent.primary"
+                }
+              },
+              "required": [
+                "ref"
+              ],
+              "additionalProperties": false
+            },
+            "bg": {
+              "type": "object",
+              "properties": {
+                "ref": {
+                  "const": "color.surface.primary"
+                }
+              },
+              "required": [
+                "ref"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "additionalProperties": false,
+          "required": [
+            "classification",
+            "fg",
+            "bg"
+          ]
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "classification": {
+              "const": "PROPOSED"
+            },
+            "componentRef": {
+              "enum": [
+                "textLink.default"
+              ]
+            }
+          },
+          "required": [
+            "classification",
+            "componentRef"
+          ]
+        }
+      ]
+    },
+    "textLink.active": {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "classification": {
+              "const": "PROPOSED"
+            },
+            "fg": {
+              "type": "object",
+              "properties": {
+                "ref": {
+                  "const": "color.accent.primary"
+                }
+              },
+              "required": [
+                "ref"
+              ],
+              "additionalProperties": false
+            },
+            "bg": {
+              "type": "object",
+              "properties": {
+                "ref": {
+                  "const": "color.surface.primary"
+                }
+              },
+              "required": [
+                "ref"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "additionalProperties": false,
+          "required": [
+            "classification",
+            "fg",
+            "bg"
+          ]
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "classification": {
+              "const": "PROPOSED"
+            },
+            "componentRef": {
+              "enum": [
+                "textLink.default"
+              ]
+            }
+          },
+          "required": [
+            "classification",
+            "componentRef"
+          ]
+        }
+      ]
+    },
+    "textLink.focusVisible": {
+      "type": "object",
+      "properties": {
+        "classification": {
+          "const": "PROPOSED"
+        },
+        "fg": {
+          "type": "object",
+          "properties": {
+            "ref": {
+              "const": "color.accent.primary"
+            }
+          },
+          "required": [
+            "ref"
+          ],
+          "additionalProperties": false
+        },
+        "bg": {
+          "type": "object",
+          "properties": {
+            "ref": {
+              "const": "color.surface.primary"
+            }
+          },
+          "required": [
+            "ref"
+          ],
+          "additionalProperties": false
+        },
+        "focus": {
+          "type": "object",
+          "properties": {
+            "ref": {
+              "const": "color.focus.indicator"
+            }
+          },
+          "required": [
+            "ref"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "classification",
+        "fg",
+        "bg",
+        "focus"
+      ]
+    },
+    "card.default": {
+      "type": "object",
+      "properties": {
+        "classification": {
+          "const": "PROPOSED"
+        },
+        "fg": {
+          "type": "object",
+          "properties": {
+            "ref": {
+              "const": "color.text.primary"
+            }
+          },
+          "required": [
+            "ref"
+          ],
+          "additionalProperties": false
+        },
+        "bg": {
+          "type": "object",
+          "properties": {
+            "ref": {
+              "const": "color.surface.elevated"
+            }
+          },
+          "required": [
+            "ref"
+          ],
+          "additionalProperties": false
+        },
+        "separator": {
+          "type": "object",
+          "properties": {
+            "ref": {
+              "const": "color.border.subtle"
+            }
+          },
+          "required": [
+            "ref"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "classification",
+        "fg",
+        "bg"
+      ]
+    },
+    "input.default": {
+      "type": "object",
+      "properties": {
+        "classification": {
+          "const": "PROPOSED"
+        },
+        "fg": {
+          "type": "object",
+          "properties": {
+            "ref": {
+              "const": "color.text.primary"
+            }
+          },
+          "required": [
+            "ref"
+          ],
+          "additionalProperties": false
+        },
+        "bg": {
+          "type": "object",
+          "properties": {
+            "ref": {
+              "const": "color.surface.primary"
+            }
+          },
+          "required": [
+            "ref"
+          ],
+          "additionalProperties": false
+        },
+        "border": {
+          "type": "object",
+          "properties": {
+            "ref": {
+              "const": "color.border.control"
+            }
+          },
+          "required": [
+            "ref"
+          ],
+          "additionalProperties": false
+        },
+        "hint": {
+          "type": "object",
+          "properties": {
+            "ref": {
+              "const": "color.text.secondary"
+            }
+          },
+          "required": [
+            "ref"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "classification",
+        "fg",
+        "bg",
+        "border"
+      ]
+    },
+    "input.hover": {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "classification": {
+              "const": "PROPOSED"
+            },
+            "fg": {
+              "type": "object",
+              "properties": {
+                "ref": {
+                  "const": "color.text.primary"
+                }
+              },
+              "required": [
+                "ref"
+              ],
+              "additionalProperties": false
+            },
+            "bg": {
+              "type": "object",
+              "properties": {
+                "ref": {
+                  "const": "color.action.secondary.hover"
+                }
+              },
+              "required": [
+                "ref"
+              ],
+              "additionalProperties": false
+            },
+            "border": {
+              "type": "object",
+              "properties": {
+                "ref": {
+                  "const": "color.border.control"
+                }
+              },
+              "required": [
+                "ref"
+              ],
+              "additionalProperties": false
+            },
+            "hint": {
+              "type": "object",
+              "properties": {
+                "ref": {
+                  "const": "color.text.secondary"
+                }
+              },
+              "required": [
+                "ref"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "additionalProperties": false,
+          "required": [
+            "classification",
+            "fg",
+            "bg",
+            "border"
+          ]
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "classification": {
+              "const": "PROPOSED"
+            },
+            "componentRef": {
+              "enum": [
+                "secondaryButton.hover"
+              ]
+            }
+          },
+          "required": [
+            "classification",
+            "componentRef"
+          ]
+        }
+      ]
+    },
+    "input.active": {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "classification": {
+              "const": "PROPOSED"
+            },
+            "fg": {
+              "type": "object",
+              "properties": {
+                "ref": {
+                  "const": "color.text.primary"
+                }
+              },
+              "required": [
+                "ref"
+              ],
+              "additionalProperties": false
+            },
+            "bg": {
+              "type": "object",
+              "properties": {
+                "ref": {
+                  "const": "color.action.secondary.active"
+                }
+              },
+              "required": [
+                "ref"
+              ],
+              "additionalProperties": false
+            },
+            "border": {
+              "type": "object",
+              "properties": {
+                "ref": {
+                  "const": "color.border.control"
+                }
+              },
+              "required": [
+                "ref"
+              ],
+              "additionalProperties": false
+            },
+            "hint": {
+              "type": "object",
+              "properties": {
+                "ref": {
+                  "const": "color.text.secondary"
+                }
+              },
+              "required": [
+                "ref"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "additionalProperties": false,
+          "required": [
+            "classification",
+            "fg",
+            "bg",
+            "border"
+          ]
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "classification": {
+              "const": "PROPOSED"
+            },
+            "componentRef": {
+              "enum": [
+                "secondaryButton.active"
+              ]
+            }
+          },
+          "required": [
+            "classification",
+            "componentRef"
+          ]
+        }
+      ]
+    },
+    "input.focusVisible": {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "classification": {
+              "const": "PROPOSED"
+            },
+            "fg": {
+              "type": "object",
+              "properties": {
+                "ref": {
+                  "const": "color.text.primary"
+                }
+              },
+              "required": [
+                "ref"
+              ],
+              "additionalProperties": false
+            },
+            "bg": {
+              "type": "object",
+              "properties": {
+                "ref": {
+                  "const": "color.action.secondary.fill"
+                }
+              },
+              "required": [
+                "ref"
+              ],
+              "additionalProperties": false
+            },
+            "border": {
+              "type": "object",
+              "properties": {
+                "ref": {
+                  "const": "color.border.control"
+                }
+              },
+              "required": [
+                "ref"
+              ],
+              "additionalProperties": false
+            },
+            "focus": {
+              "type": "object",
+              "properties": {
+                "ref": {
+                  "const": "color.focus.indicator"
+                }
+              },
+              "required": [
+                "ref"
+              ],
+              "additionalProperties": false
+            },
+            "hint": {
+              "type": "object",
+              "properties": {
+                "ref": {
+                  "const": "color.text.secondary"
+                }
+              },
+              "required": [
+                "ref"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "additionalProperties": false,
+          "required": [
+            "classification",
+            "fg",
+            "bg",
+            "border",
+            "focus"
+          ]
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "classification": {
+              "const": "PROPOSED"
+            },
+            "componentRef": {
+              "enum": [
+                "secondaryButton.focusVisible"
+              ]
+            }
+          },
+          "required": [
+            "classification",
+            "componentRef"
+          ]
+        }
+      ]
+    },
+    "input.disabled": {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "classification": {
+              "const": "PROPOSED"
+            },
+            "fg": {
+              "type": "object",
+              "properties": {
+                "ref": {
+                  "const": "color.state.disabled.text"
+                }
+              },
+              "required": [
+                "ref"
+              ],
+              "additionalProperties": false
+            },
+            "bg": {
+              "type": "object",
+              "properties": {
+                "ref": {
+                  "const": "color.state.disabled.fill"
+                }
+              },
+              "required": [
+                "ref"
+              ],
+              "additionalProperties": false
+            },
+            "hint": {
+              "type": "object",
+              "properties": {
+                "ref": {
+                  "const": "color.text.secondary"
+                }
+              },
+              "required": [
+                "ref"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "additionalProperties": false,
+          "required": [
+            "classification",
+            "fg",
+            "bg"
+          ]
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "classification": {
+              "const": "PROPOSED"
+            },
+            "componentRef": {
+              "enum": [
+                "primaryButton.disabled"
+              ]
+            }
+          },
+          "required": [
+            "classification",
+            "componentRef"
+          ]
+        }
+      ]
+    },
+    "input.error": {
+      "type": "object",
+      "properties": {
+        "classification": {
+          "const": "PROPOSED"
+        },
+        "fg": {
+          "type": "object",
+          "properties": {
+            "ref": {
+              "const": "color.text.primary"
+            }
+          },
+          "required": [
+            "ref"
+          ],
+          "additionalProperties": false
+        },
+        "bg": {
+          "type": "object",
+          "properties": {
+            "ref": {
+              "const": "color.surface.primary"
+            }
+          },
+          "required": [
+            "ref"
+          ],
+          "additionalProperties": false
+        },
+        "border": {
+          "type": "object",
+          "properties": {
+            "ref": {
+              "const": "color.semantic.negative"
+            }
+          },
+          "required": [
+            "ref"
+          ],
+          "additionalProperties": false
+        },
+        "marker": {
+          "type": "object",
+          "properties": {
+            "ref": {
+              "const": "color.semantic.negative"
+            }
+          },
+          "required": [
+            "ref"
+          ],
+          "additionalProperties": false
+        },
+        "messageFg": {
+          "type": "object",
+          "properties": {
+            "ref": {
+              "const": "color.semantic.negative"
+            }
+          },
+          "required": [
+            "ref"
+          ],
+          "additionalProperties": false
+        },
+        "messageBg": {
+          "type": "object",
+          "properties": {
+            "ref": {
+              "const": "color.surface.primary"
+            }
+          },
+          "required": [
+            "ref"
+          ],
+          "additionalProperties": false
+        },
+        "hint": {
+          "type": "object",
+          "properties": {
+            "ref": {
+              "const": "color.text.secondary"
+            }
+          },
+          "required": [
+            "ref"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "classification",
+        "fg",
+        "bg",
+        "border",
+        "marker",
+        "messageFg"
+      ]
+    },
+    "input.errorFocusVisible": {
+      "type": "object",
+      "properties": {
+        "classification": {
+          "const": "PROPOSED"
+        },
+        "fg": {
+          "type": "object",
+          "properties": {
+            "ref": {
+              "const": "color.text.primary"
+            }
+          },
+          "required": [
+            "ref"
+          ],
+          "additionalProperties": false
+        },
+        "bg": {
+          "type": "object",
+          "properties": {
+            "ref": {
+              "const": "color.surface.primary"
+            }
+          },
+          "required": [
+            "ref"
+          ],
+          "additionalProperties": false
+        },
+        "border": {
+          "type": "object",
+          "properties": {
+            "ref": {
+              "const": "color.semantic.negative"
+            }
+          },
+          "required": [
+            "ref"
+          ],
+          "additionalProperties": false
+        },
+        "marker": {
+          "type": "object",
+          "properties": {
+            "ref": {
+              "const": "color.semantic.negative"
+            }
+          },
+          "required": [
+            "ref"
+          ],
+          "additionalProperties": false
+        },
+        "messageFg": {
+          "type": "object",
+          "properties": {
+            "ref": {
+              "const": "color.semantic.negative"
+            }
+          },
+          "required": [
+            "ref"
+          ],
+          "additionalProperties": false
+        },
+        "focus": {
+          "type": "object",
+          "properties": {
+            "ref": {
+              "const": "color.focus.indicator"
+            }
+          },
+          "required": [
+            "ref"
+          ],
+          "additionalProperties": false
+        },
+        "messageBg": {
+          "type": "object",
+          "properties": {
+            "ref": {
+              "const": "color.surface.primary"
+            }
+          },
+          "required": [
+            "ref"
+          ],
+          "additionalProperties": false
+        },
+        "hint": {
+          "type": "object",
+          "properties": {
+            "ref": {
+              "const": "color.text.secondary"
+            }
+          },
+          "required": [
+            "ref"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "classification",
+        "fg",
+        "bg",
+        "border",
+        "marker",
+        "messageFg",
+        "focus"
+      ]
+    },
+    "tab.default": {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "classification": {
+              "const": "PROPOSED"
+            },
+            "fg": {
+              "type": "object",
+              "properties": {
+                "ref": {
+                  "const": "color.text.primary"
+                }
+              },
+              "required": [
+                "ref"
+              ],
+              "additionalProperties": false
+            },
+            "bg": {
+              "type": "object",
+              "properties": {
+                "ref": {
+                  "const": "color.action.secondary.fill"
+                }
+              },
+              "required": [
+                "ref"
+              ],
+              "additionalProperties": false
+            },
+            "border": {
+              "type": "object",
+              "properties": {
+                "ref": {
+                  "const": "color.border.control"
+                }
+              },
+              "required": [
+                "ref"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "additionalProperties": false,
+          "required": [
+            "classification",
+            "fg",
+            "bg",
+            "border"
+          ]
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "classification": {
+              "const": "PROPOSED"
+            },
+            "componentRef": {
+              "enum": [
+                "secondaryButton.default"
+              ]
+            }
+          },
+          "required": [
+            "classification",
+            "componentRef"
+          ]
+        }
+      ]
+    },
+    "tab.hover": {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "classification": {
+              "const": "PROPOSED"
+            },
+            "fg": {
+              "type": "object",
+              "properties": {
+                "ref": {
+                  "const": "color.text.primary"
+                }
+              },
+              "required": [
+                "ref"
+              ],
+              "additionalProperties": false
+            },
+            "bg": {
+              "type": "object",
+              "properties": {
+                "ref": {
+                  "const": "color.action.secondary.hover"
+                }
+              },
+              "required": [
+                "ref"
+              ],
+              "additionalProperties": false
+            },
+            "border": {
+              "type": "object",
+              "properties": {
+                "ref": {
+                  "const": "color.border.control"
+                }
+              },
+              "required": [
+                "ref"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "additionalProperties": false,
+          "required": [
+            "classification",
+            "fg",
+            "bg",
+            "border"
+          ]
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "classification": {
+              "const": "PROPOSED"
+            },
+            "componentRef": {
+              "enum": [
+                "secondaryButton.hover"
+              ]
+            }
+          },
+          "required": [
+            "classification",
+            "componentRef"
+          ]
+        }
+      ]
+    },
+    "tab.active": {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "classification": {
+              "const": "PROPOSED"
+            },
+            "fg": {
+              "type": "object",
+              "properties": {
+                "ref": {
+                  "const": "color.text.primary"
+                }
+              },
+              "required": [
+                "ref"
+              ],
+              "additionalProperties": false
+            },
+            "bg": {
+              "type": "object",
+              "properties": {
+                "ref": {
+                  "const": "color.action.secondary.active"
+                }
+              },
+              "required": [
+                "ref"
+              ],
+              "additionalProperties": false
+            },
+            "border": {
+              "type": "object",
+              "properties": {
+                "ref": {
+                  "const": "color.border.control"
+                }
+              },
+              "required": [
+                "ref"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "additionalProperties": false,
+          "required": [
+            "classification",
+            "fg",
+            "bg",
+            "border"
+          ]
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "classification": {
+              "const": "PROPOSED"
+            },
+            "componentRef": {
+              "enum": [
+                "secondaryButton.active"
+              ]
+            }
+          },
+          "required": [
+            "classification",
+            "componentRef"
+          ]
+        }
+      ]
+    },
+    "tab.focusVisible": {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "classification": {
+              "const": "PROPOSED"
+            },
+            "fg": {
+              "type": "object",
+              "properties": {
+                "ref": {
+                  "const": "color.text.primary"
+                }
+              },
+              "required": [
+                "ref"
+              ],
+              "additionalProperties": false
+            },
+            "bg": {
+              "type": "object",
+              "properties": {
+                "ref": {
+                  "const": "color.action.secondary.fill"
+                }
+              },
+              "required": [
+                "ref"
+              ],
+              "additionalProperties": false
+            },
+            "border": {
+              "type": "object",
+              "properties": {
+                "ref": {
+                  "const": "color.border.control"
+                }
+              },
+              "required": [
+                "ref"
+              ],
+              "additionalProperties": false
+            },
+            "focus": {
+              "type": "object",
+              "properties": {
+                "ref": {
+                  "const": "color.focus.indicator"
+                }
+              },
+              "required": [
+                "ref"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "additionalProperties": false,
+          "required": [
+            "classification",
+            "fg",
+            "bg",
+            "border",
+            "focus"
+          ]
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "classification": {
+              "const": "PROPOSED"
+            },
+            "componentRef": {
+              "enum": [
+                "secondaryButton.focusVisible"
+              ]
+            }
+          },
+          "required": [
+            "classification",
+            "componentRef"
+          ]
+        }
+      ]
+    },
+    "tab.disabled": {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "classification": {
+              "const": "PROPOSED"
+            },
+            "fg": {
+              "type": "object",
+              "properties": {
+                "ref": {
+                  "const": "color.state.disabled.text"
+                }
+              },
+              "required": [
+                "ref"
+              ],
+              "additionalProperties": false
+            },
+            "bg": {
+              "type": "object",
+              "properties": {
+                "ref": {
+                  "const": "color.state.disabled.fill"
+                }
+              },
+              "required": [
+                "ref"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "additionalProperties": false,
+          "required": [
+            "classification",
+            "fg",
+            "bg"
+          ]
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "classification": {
+              "const": "PROPOSED"
+            },
+            "componentRef": {
+              "enum": [
+                "primaryButton.disabled"
+              ]
+            }
+          },
+          "required": [
+            "classification",
+            "componentRef"
+          ]
+        }
+      ]
+    },
+    "tab.selected": {
+      "type": "object",
+      "properties": {
+        "classification": {
+          "const": "PROPOSED"
+        },
+        "fg": {
+          "type": "object",
+          "properties": {
+            "ref": {
+              "const": "color.text.primary"
+            }
+          },
+          "required": [
+            "ref"
+          ],
+          "additionalProperties": false
+        },
+        "bg": {
+          "type": "object",
+          "properties": {
+            "ref": {
+              "const": "color.state.selected.fill"
+            }
+          },
+          "required": [
+            "ref"
+          ],
+          "additionalProperties": false
+        },
+        "marker": {
+          "type": "object",
+          "properties": {
+            "ref": {
+              "const": "color.focus.indicator"
+            }
+          },
+          "required": [
+            "ref"
+          ],
+          "additionalProperties": false
+        },
+        "border": {
+          "type": "object",
+          "properties": {
+            "ref": {
+              "const": "color.border.control"
+            }
+          },
+          "required": [
+            "ref"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "classification",
+        "fg",
+        "bg",
+        "marker",
+        "border"
+      ]
+    },
+    "badge.default": {
+      "type": "object",
+      "properties": {
+        "classification": {
+          "const": "PROPOSED"
+        },
+        "fg": {
+          "type": "object",
+          "properties": {
+            "ref": {
+              "const": "color.text.secondary"
+            }
+          },
+          "required": [
+            "ref"
+          ],
+          "additionalProperties": false
+        },
+        "bg": {
+          "type": "object",
+          "properties": {
+            "ref": {
+              "const": "color.surface.elevated"
+            }
+          },
+          "required": [
+            "ref"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "classification",
+        "fg",
+        "bg"
+      ]
+    },
+    "badge.positive": {
+      "type": "object",
+      "properties": {
+        "classification": {
+          "const": "PROPOSED"
+        },
+        "fg": {
+          "type": "object",
+          "properties": {
+            "ref": {
+              "const": "color.semantic.positive"
+            }
+          },
+          "required": [
+            "ref"
+          ],
+          "additionalProperties": false
+        },
+        "bg": {
+          "type": "object",
+          "properties": {
+            "ref": {
+              "const": "color.surface.elevated"
+            }
+          },
+          "required": [
+            "ref"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "classification",
+        "fg",
+        "bg"
+      ]
+    },
+    "badge.warning": {
+      "type": "object",
+      "properties": {
+        "classification": {
+          "const": "PROPOSED"
+        },
+        "fg": {
+          "type": "object",
+          "properties": {
+            "ref": {
+              "const": "color.semantic.warning"
+            }
+          },
+          "required": [
+            "ref"
+          ],
+          "additionalProperties": false
+        },
+        "bg": {
+          "type": "object",
+          "properties": {
+            "ref": {
+              "const": "color.surface.elevated"
+            }
+          },
+          "required": [
+            "ref"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "classification",
+        "fg",
+        "bg"
+      ]
+    },
+    "badge.negative": {
+      "type": "object",
+      "properties": {
+        "classification": {
+          "const": "PROPOSED"
+        },
+        "fg": {
+          "type": "object",
+          "properties": {
+            "ref": {
+              "const": "color.semantic.negative"
+            }
+          },
+          "required": [
+            "ref"
+          ],
+          "additionalProperties": false
+        },
+        "bg": {
+          "type": "object",
+          "properties": {
+            "ref": {
+              "const": "color.surface.elevated"
+            }
+          },
+          "required": [
+            "ref"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "classification",
+        "fg",
+        "bg"
+      ]
+    },
+    "badge.information": {
+      "type": "object",
+      "properties": {
+        "classification": {
+          "const": "PROPOSED"
+        },
+        "fg": {
+          "type": "object",
+          "properties": {
+            "ref": {
+              "const": "color.semantic.information"
+            }
+          },
+          "required": [
+            "ref"
+          ],
+          "additionalProperties": false
+        },
+        "bg": {
+          "type": "object",
+          "properties": {
+            "ref": {
+              "const": "color.surface.elevated"
+            }
+          },
+          "required": [
+            "ref"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "classification",
+        "fg",
+        "bg"
+      ]
+    },
+    "tooltip.default": {
+      "type": "object",
+      "properties": {
+        "classification": {
+          "const": "PROPOSED"
+        },
+        "fg": {
+          "type": "object",
+          "properties": {
+            "ref": {
+              "const": "color.tooltip.text"
+            }
+          },
+          "required": [
+            "ref"
+          ],
+          "additionalProperties": false
+        },
+        "bg": {
+          "type": "object",
+          "properties": {
+            "ref": {
+              "const": "color.tooltip.surface"
+            }
+          },
+          "required": [
+            "ref"
+          ],
+          "additionalProperties": false
+        },
+        "border": {
+          "type": "object",
+          "properties": {
+            "ref": {
+              "const": "color.tooltip.border"
+            }
+          },
+          "required": [
+            "ref"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "classification",
+        "fg",
+        "bg",
+        "border"
+      ]
+    },
+    "dataTable.default": {
+      "type": "object",
+      "properties": {
+        "classification": {
+          "const": "PROPOSED"
+        },
+        "fg": {
+          "type": "object",
+          "properties": {
+            "ref": {
+              "const": "color.text.primary"
+            }
+          },
+          "required": [
+            "ref"
+          ],
+          "additionalProperties": false
+        },
+        "bg": {
+          "type": "object",
+          "properties": {
+            "ref": {
+              "const": "color.surface.primary"
+            }
+          },
+          "required": [
+            "ref"
+          ],
+          "additionalProperties": false
+        },
+        "separator": {
+          "type": "object",
+          "properties": {
+            "ref": {
+              "const": "color.border.subtle"
+            }
+          },
+          "required": [
+            "ref"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "classification",
+        "fg",
+        "bg"
+      ]
+    },
+    "dataTable.hover": {
+      "type": "object",
+      "properties": {
+        "classification": {
+          "const": "PROPOSED"
+        },
+        "fg": {
+          "type": "object",
+          "properties": {
+            "ref": {
+              "const": "color.text.primary"
+            }
+          },
+          "required": [
+            "ref"
+          ],
+          "additionalProperties": false
+        },
+        "bg": {
+          "type": "object",
+          "properties": {
+            "ref": {
+              "const": "color.action.secondary.hover"
+            }
+          },
+          "required": [
+            "ref"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "classification",
+        "fg",
+        "bg"
+      ]
+    },
+    "dataTable.selected": {
+      "type": "object",
+      "properties": {
+        "classification": {
+          "const": "PROPOSED"
+        },
+        "fg": {
+          "type": "object",
+          "properties": {
+            "ref": {
+              "const": "color.text.primary"
+            }
+          },
+          "required": [
+            "ref"
+          ],
+          "additionalProperties": false
+        },
+        "bg": {
+          "type": "object",
+          "properties": {
+            "ref": {
+              "const": "color.state.selected.fill"
+            }
+          },
+          "required": [
+            "ref"
+          ],
+          "additionalProperties": false
+        },
+        "marker": {
+          "type": "object",
+          "properties": {
+            "ref": {
+              "const": "color.focus.indicator"
+            }
+          },
+          "required": [
+            "ref"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "classification",
+        "fg",
+        "bg",
+        "marker"
+      ]
+    },
+    "dataTable.focusVisible": {
+      "type": "object",
+      "properties": {
+        "classification": {
+          "const": "PROPOSED"
+        },
+        "fg": {
+          "type": "object",
+          "properties": {
+            "ref": {
+              "const": "color.text.primary"
+            }
+          },
+          "required": [
+            "ref"
+          ],
+          "additionalProperties": false
+        },
+        "bg": {
+          "type": "object",
+          "properties": {
+            "ref": {
+              "const": "color.surface.primary"
+            }
+          },
+          "required": [
+            "ref"
+          ],
+          "additionalProperties": false
+        },
+        "focus": {
+          "type": "object",
+          "properties": {
+            "ref": {
+              "const": "color.focus.indicator"
+            }
+          },
+          "required": [
+            "ref"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "classification",
+        "fg",
+        "bg",
+        "focus"
+      ]
+    },
+    "chartContainer.default": {
+      "type": "object",
+      "properties": {
+        "classification": {
+          "const": "PROPOSED"
+        },
+        "fg": {
+          "type": "object",
+          "properties": {
+            "ref": {
+              "const": "color.chart.text"
+            }
+          },
+          "required": [
+            "ref"
+          ],
+          "additionalProperties": false
+        },
+        "bg": {
+          "type": "object",
+          "properties": {
+            "ref": {
+              "const": "color.chart.surface"
+            }
+          },
+          "required": [
+            "ref"
+          ],
+          "additionalProperties": false
+        },
+        "grid": {
+          "type": "object",
+          "properties": {
+            "ref": {
+              "const": "color.chart.grid"
+            }
+          },
+          "required": [
+            "ref"
+          ],
+          "additionalProperties": false
+        },
+        "marker": {
+          "type": "object",
+          "properties": {
+            "ref": {
+              "const": "color.chart.reference"
+            }
+          },
+          "required": [
+            "ref"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "classification",
+        "fg",
+        "bg"
+      ]
+    }
+  },
+  "x-prism": {
+    "version": 1,
+    "sourceSchemaVersion": 2,
+    "themes": [
+      "light",
+      "dark"
+    ],
+    "locales": [
+      "en",
+      "zh-Hant",
+      "zh-Hant-HK",
+      "zh-Hans",
+      "ja",
+      "ko"
+    ],
+    "modes": [
+      "slide16x9",
+      "scrollingPresentation",
+      "interactiveReport"
+    ],
+    "families": {
+      "primaryButton": {
+        "hostProfile": "filledControl",
+        "states": {
+          "default": {
+            "required": {
+              "fg": "color.action.primary.text",
+              "bg": "color.action.primary.fill"
+            },
+            "optional": {},
+            "conditional": {}
+          },
+          "hover": {
+            "required": {
+              "fg": "color.action.primary.text",
+              "bg": "color.action.primary.hover"
+            },
+            "optional": {},
+            "conditional": {}
+          },
+          "active": {
+            "required": {
+              "fg": "color.action.primary.text",
+              "bg": "color.action.primary.active"
+            },
+            "optional": {},
+            "conditional": {}
+          },
+          "focusVisible": {
+            "required": {
+              "fg": "color.action.primary.text",
+              "bg": "color.action.primary.fill",
+              "focus": "color.focus.indicator"
+            },
+            "optional": {},
+            "conditional": {}
+          },
+          "disabled": {
+            "required": {
+              "fg": "color.state.disabled.text",
+              "bg": "color.state.disabled.fill"
+            },
+            "optional": {},
+            "conditional": {}
+          }
+        }
+      },
+      "secondaryButton": {
+        "hostProfile": "borderedControl",
+        "states": {
+          "default": {
+            "required": {
+              "fg": "color.text.primary",
+              "bg": "color.action.secondary.fill",
+              "border": "color.border.control"
+            },
+            "optional": {},
+            "conditional": {}
+          },
+          "hover": {
+            "required": {
+              "fg": "color.text.primary",
+              "bg": "color.action.secondary.hover",
+              "border": "color.border.control"
+            },
+            "optional": {},
+            "conditional": {}
+          },
+          "active": {
+            "required": {
+              "fg": "color.text.primary",
+              "bg": "color.action.secondary.active",
+              "border": "color.border.control"
+            },
+            "optional": {},
+            "conditional": {}
+          },
+          "focusVisible": {
+            "required": {
+              "fg": "color.text.primary",
+              "bg": "color.action.secondary.fill",
+              "border": "color.border.control",
+              "focus": "color.focus.indicator"
+            },
+            "optional": {},
+            "conditional": {}
+          },
+          "disabled": {
+            "required": {
+              "fg": "color.state.disabled.text",
+              "bg": "color.state.disabled.fill"
+            },
+            "optional": {},
+            "conditional": {}
+          }
+        }
+      },
+      "link": {
+        "hostProfile": "link",
+        "states": {
+          "default": {
+            "required": {
+              "fg": "color.accent.primary",
+              "bg": "color.surface.primary"
+            },
+            "optional": {},
+            "conditional": {}
+          },
+          "hover": {
+            "required": {
+              "fg": "color.accent.primary",
+              "bg": "color.surface.primary"
+            },
+            "optional": {},
+            "conditional": {}
+          },
+          "active": {
+            "required": {
+              "fg": "color.accent.primary",
+              "bg": "color.surface.primary"
+            },
+            "optional": {},
+            "conditional": {}
+          },
+          "focusVisible": {
+            "required": {
+              "fg": "color.accent.primary",
+              "bg": "color.surface.primary",
+              "focus": "color.focus.indicator"
+            },
+            "optional": {},
+            "conditional": {}
+          }
+        }
+      },
+      "card": {
+        "hostProfile": "group",
+        "states": {
+          "default": {
+            "required": {
+              "fg": "color.text.primary",
+              "bg": "color.surface.elevated"
+            },
+            "optional": {
+              "separator": "color.border.subtle"
+            },
+            "conditional": {}
+          }
+        }
+      },
+      "input": {
+        "hostProfile": "input",
+        "states": {
+          "default": {
+            "required": {
+              "fg": "color.text.primary",
+              "bg": "color.surface.primary",
+              "border": "color.border.control"
+            },
+            "optional": {},
+            "conditional": {
+              "hint": "color.text.secondary"
+            }
+          },
+          "hover": {
+            "required": {
+              "fg": "color.text.primary",
+              "bg": "color.action.secondary.hover",
+              "border": "color.border.control"
+            },
+            "optional": {},
+            "conditional": {
+              "hint": "color.text.secondary"
+            }
+          },
+          "active": {
+            "required": {
+              "fg": "color.text.primary",
+              "bg": "color.action.secondary.active",
+              "border": "color.border.control"
+            },
+            "optional": {},
+            "conditional": {
+              "hint": "color.text.secondary"
+            }
+          },
+          "focusVisible": {
+            "required": {
+              "fg": "color.text.primary",
+              "bg": "color.action.secondary.fill",
+              "border": "color.border.control",
+              "focus": "color.focus.indicator"
+            },
+            "optional": {},
+            "conditional": {
+              "hint": "color.text.secondary"
+            }
+          },
+          "disabled": {
+            "required": {
+              "fg": "color.state.disabled.text",
+              "bg": "color.state.disabled.fill"
+            },
+            "optional": {},
+            "conditional": {
+              "hint": "color.text.secondary"
+            }
+          },
+          "error": {
+            "required": {
+              "fg": "color.text.primary",
+              "bg": "color.surface.primary",
+              "border": "color.semantic.negative",
+              "marker": "color.semantic.negative",
+              "messageFg": "color.semantic.negative"
+            },
+            "optional": {
+              "messageBg": "color.surface.primary"
+            },
+            "conditional": {
+              "hint": "color.text.secondary"
+            }
+          },
+          "errorFocusVisible": {
+            "required": {
+              "fg": "color.text.primary",
+              "bg": "color.surface.primary",
+              "border": "color.semantic.negative",
+              "marker": "color.semantic.negative",
+              "messageFg": "color.semantic.negative",
+              "focus": "color.focus.indicator"
+            },
+            "optional": {
+              "messageBg": "color.surface.primary"
+            },
+            "conditional": {
+              "hint": "color.text.secondary"
+            }
+          }
+        }
+      },
+      "tab": {
+        "hostProfile": "borderedControl",
+        "states": {
+          "default": {
+            "required": {
+              "fg": "color.text.primary",
+              "bg": "color.action.secondary.fill",
+              "border": "color.border.control"
+            },
+            "optional": {},
+            "conditional": {}
+          },
+          "hover": {
+            "required": {
+              "fg": "color.text.primary",
+              "bg": "color.action.secondary.hover",
+              "border": "color.border.control"
+            },
+            "optional": {},
+            "conditional": {}
+          },
+          "active": {
+            "required": {
+              "fg": "color.text.primary",
+              "bg": "color.action.secondary.active",
+              "border": "color.border.control"
+            },
+            "optional": {},
+            "conditional": {}
+          },
+          "focusVisible": {
+            "required": {
+              "fg": "color.text.primary",
+              "bg": "color.action.secondary.fill",
+              "border": "color.border.control",
+              "focus": "color.focus.indicator"
+            },
+            "optional": {},
+            "conditional": {}
+          },
+          "disabled": {
+            "required": {
+              "fg": "color.state.disabled.text",
+              "bg": "color.state.disabled.fill"
+            },
+            "optional": {},
+            "conditional": {}
+          },
+          "selected": {
+            "required": {
+              "fg": "color.text.primary",
+              "bg": "color.state.selected.fill",
+              "marker": "color.focus.indicator",
+              "border": "color.border.control"
+            },
+            "optional": {},
+            "conditional": {}
+          }
+        }
+      },
+      "badge": {
+        "hostProfile": "group",
+        "states": {
+          "default": {
+            "required": {
+              "fg": "color.text.secondary",
+              "bg": "color.surface.elevated"
+            },
+            "optional": {},
+            "conditional": {}
+          },
+          "positive": {
+            "required": {
+              "fg": "color.semantic.positive",
+              "bg": "color.surface.elevated"
+            },
+            "optional": {},
+            "conditional": {}
+          },
+          "warning": {
+            "required": {
+              "fg": "color.semantic.warning",
+              "bg": "color.surface.elevated"
+            },
+            "optional": {},
+            "conditional": {}
+          },
+          "negative": {
+            "required": {
+              "fg": "color.semantic.negative",
+              "bg": "color.surface.elevated"
+            },
+            "optional": {},
+            "conditional": {}
+          },
+          "information": {
+            "required": {
+              "fg": "color.semantic.information",
+              "bg": "color.surface.elevated"
+            },
+            "optional": {},
+            "conditional": {}
+          }
+        }
+      },
+      "tooltip": {
+        "hostProfile": "tooltip",
+        "states": {
+          "default": {
+            "required": {
+              "fg": "color.tooltip.text",
+              "bg": "color.tooltip.surface",
+              "border": "color.tooltip.border"
+            },
+            "optional": {},
+            "conditional": {}
+          }
+        }
+      },
+      "dataTable": {
+        "hostProfile": "table",
+        "states": {
+          "default": {
+            "required": {
+              "fg": "color.text.primary",
+              "bg": "color.surface.primary"
+            },
+            "optional": {
+              "separator": "color.border.subtle"
+            },
+            "conditional": {}
+          },
+          "hover": {
+            "required": {
+              "fg": "color.text.primary",
+              "bg": "color.action.secondary.hover"
+            },
+            "optional": {},
+            "conditional": {}
+          },
+          "selected": {
+            "required": {
+              "fg": "color.text.primary",
+              "bg": "color.state.selected.fill",
+              "marker": "color.focus.indicator"
+            },
+            "optional": {},
+            "conditional": {}
+          },
+          "focusVisible": {
+            "required": {
+              "fg": "color.text.primary",
+              "bg": "color.surface.primary",
+              "focus": "color.focus.indicator"
+            },
+            "optional": {},
+            "conditional": {}
+          }
+        }
+      },
+      "chartContainer": {
+        "hostProfile": "chart",
+        "states": {
+          "default": {
+            "required": {
+              "fg": "color.chart.text",
+              "bg": "color.chart.surface"
+            },
+            "optional": {
+              "grid": "color.chart.grid"
+            },
+            "conditional": {
+              "marker": "color.chart.reference"
+            }
+          }
+        }
+      }
+    },
+    "sourceFamilyNames": {
+      "textLink": "link"
+    },
+    "hostProfiles": {
+      "filledControl": [
+        "color.background.primary",
+        "color.surface.primary",
+        "color.surface.elevated"
+      ],
+      "borderedControl": [
+        "color.background.primary",
+        "color.surface.primary",
+        "color.surface.elevated"
+      ],
+      "input": [
+        "color.background.primary",
+        "color.surface.primary",
+        "color.surface.elevated"
+      ],
+      "tooltip": [
+        "color.background.primary",
+        "color.surface.primary",
+        "color.surface.elevated"
+      ],
+      "group": [
+        "color.background.primary",
+        "color.surface.primary",
+        "color.surface.elevated"
+      ],
+      "table": [
+        "color.background.primary",
+        "color.surface.primary",
+        "color.surface.elevated"
+      ],
+      "chart": [
+        "color.background.primary",
+        "color.surface.primary",
+        "color.surface.elevated"
+      ],
+      "link": [
+        "color.surface.primary"
+      ]
+    },
+    "sceneOnly": [
+      "color.scene.safe",
+      "color.scene.text"
+    ],
+    "contrastThresholds": {
+      "text": 4.5,
+      "largeText": 3,
+      "meaningfulNonText": 3
+    },
+    "focus": {
+      "role": "color.focus.indicator",
+      "widthRole": "border.focus",
+      "gap": "sameOpaqueHostOnBothSides"
+    },
+    "tooltip": {
+      "conditional": true,
+      "opaque": true,
+      "hosts": [
+        "color.background.primary",
+        "color.surface.primary",
+        "color.surface.elevated"
+      ],
+      "trigger": [
+        "focus",
+        "hover",
+        "touchEquivalent"
+      ],
+      "dismissal": [
+        "Escape",
+        "leaveTriggerAndTooltip",
+        "blur"
+      ],
+      "focus": "staysOnTrigger",
+      "essentialContent": "persistentEquivalent",
+      "persistence": "whileFocusOrPointerOrTouchHolds",
+      "retrigger": "explicitEntryAfterDismissal",
+      "description": "triggerDescribesNonInteractiveTooltip"
+    },
+    "precedence": {
+      "interaction": [
+        "disabled",
+        "active",
+        "hover",
+        "default"
+      ],
+      "persistent": [
+        "error",
+        "selected"
+      ],
+      "focus": "overlayOnly",
+      "disabled": "suppressInteractionKeepEssentialContent"
+    },
+    "semantics": {
+      "error": {
+        "errorText": "visibleCorrectiveMessage",
+        "aria-invalid": true,
+        "aria-describedby": "referencesVisibleErrorAndRetainsHint"
+      },
+      "selected": {
+        "selectionState": "roleAppropriateProgrammaticState",
+        "selectionCue": "visibleNonColorCue"
+      },
+      "disabled": {
+        "activation": "blocked",
+        "opacityOnly": false,
+        "essentialText": "retainedReadable",
+        "programmatic": "nativeDisabledOrAriaDisabledWithBlockedActivation"
+      }
+    },
+    "composites": {
+      "selected+focusVisible": {
+        "families": [
+          "tab",
+          "dataTable"
+        ],
+        "base": "selected",
+        "overlay": "focusVisible",
+        "importSlots": [
+          "focus"
+        ],
+        "cue": "independentFocusRing",
+        "protect": [
+          "fg",
+          "bg",
+          "marker",
+          "border"
+        ],
+        "semantics": [
+          "selectionState",
+          "selectionCue"
+        ]
+      },
+      "hover+selected": {
+        "families": [
+          "tab",
+          "dataTable"
+        ],
+        "base": "selected",
+        "overlay": "hover",
+        "importSlots": [],
+        "cue": "nonColorHoverCue",
+        "protect": [
+          "fg",
+          "bg",
+          "marker",
+          "border"
+        ],
+        "semantics": [
+          "selectionState",
+          "selectionCue"
+        ]
+      },
+      "active+selected": {
+        "families": [
+          "tab"
+        ],
+        "base": "selected",
+        "overlay": "active",
+        "importSlots": [],
+        "cue": "nonColorPressCue",
+        "protect": [
+          "fg",
+          "bg",
+          "marker",
+          "border"
+        ],
+        "semantics": [
+          "selectionState",
+          "selectionCue"
+        ]
+      },
+      "error+focusVisible": {
+        "families": [
+          "input"
+        ],
+        "base": "error",
+        "overlay": "focusVisible",
+        "importSlots": [
+          "focus"
+        ],
+        "cue": "independentFocusRing",
+        "protect": [
+          "fg",
+          "bg",
+          "border",
+          "marker",
+          "messageFg",
+          "messageBg",
+          "hint"
+        ],
+        "semantics": [
+          "errorText",
+          "aria-invalid",
+          "aria-describedby"
+        ]
+      }
+    },
+    "aliases": {
+      "tab.default": [
+        "secondaryButton.default"
+      ],
+      "tab.hover": [
+        "secondaryButton.hover"
+      ],
+      "tab.active": [
+        "secondaryButton.active"
+      ],
+      "tab.focusVisible": [
+        "secondaryButton.focusVisible"
+      ],
+      "input.hover": [
+        "secondaryButton.hover"
+      ],
+      "input.active": [
+        "secondaryButton.active"
+      ],
+      "input.focusVisible": [
+        "secondaryButton.focusVisible"
+      ],
+      "secondaryButton.disabled": [
+        "primaryButton.disabled"
+      ],
+      "tab.disabled": [
+        "primaryButton.disabled"
+      ],
+      "input.disabled": [
+        "primaryButton.disabled"
+      ],
+      "textLink.hover": [
+        "textLink.default"
+      ],
+      "textLink.active": [
+        "textLink.default"
+      ]
+    },
+    "slotTypes": {
+      "fg": "TEXT_COLOR",
+      "bg": "OPAQUE_SURFACE_COLOR",
+      "border": "BOUNDARY_COLOR",
+      "marker": "SEMANTIC_MARK_COLOR",
+      "focus": "FOCUS_COLOR",
+      "hint": "TEXT_COLOR",
+      "messageFg": "ERROR_TEXT_COLOR",
+      "messageBg": "OPAQUE_SURFACE_COLOR",
+      "grid": "DECORATIVE_LINE_COLOR",
+      "separator": "DECORATIVE_LINE_COLOR"
+    }
+  }
+}

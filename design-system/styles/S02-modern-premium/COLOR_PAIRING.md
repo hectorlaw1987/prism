@@ -131,3 +131,14 @@
 | dark | `semantic.negative` | `surface.primary` | 輸入框錯誤邊界相鄰於欄位內部或同色宿主；錯誤圖示相鄰於訊息底 | 8.87:1 | 1.4.11 | PASS |
 | dark | `semantic.negative` | `surface.elevated` | 輸入框錯誤邊界相鄰於外側宿主 | 7.75:1 | 1.4.11 | PASS |
 | dark | `semantic.negative` | `background.primary` | 輸入框錯誤邊界相鄰於外側宿主 | 9.88:1 | 1.4.11 | PASS |
+
+## CP07 Input 移轉配對
+
+| 主題 | 前景 token | 背景 token | 用途 | 對比 | 準則 | 判定 |
+|---|---|---|---|---:|---|---|
+| light | `text.secondary` | `action.secondary.hover` | Input hover 提示 | 6.25:1 | 1.4.3 | PASS |
+| light | `text.secondary` | `action.secondary.active` | Input active 提示 | 5.59:1 | 1.4.3 | PASS |
+| light | `text.secondary` | `action.secondary.fill` | Input focusVisible 提示 | 7.36:1 | 1.4.3 | PASS |
+| dark | `text.secondary` | `action.secondary.hover` | Input hover 提示 | 8.10:1 | 1.4.3 | PASS |
+| dark | `text.secondary` | `action.secondary.active` | Input active 提示 | 6.81:1 | 1.4.3 | PASS |
+| dark | `text.secondary` | `action.secondary.fill` | Input focusVisible 提示 | 9.99:1 | 1.4.3 | PASS |

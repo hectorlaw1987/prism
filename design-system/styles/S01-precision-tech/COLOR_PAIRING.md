@@ -129,3 +129,18 @@
 |---|---|---|---|---|
 | light、dark | 必要文字 | glow.ambient 的座標依賴合成 | 需最終背景 | UNVERIFIED |
 | light、dark | 焦點／必要邊界 | 非核准外表面或浮層陰影的合成區 | 需最終相鄰背景 | UNVERIFIED |
+
+## CP07 Input 移轉配對
+
+| 主題 | 前景 token | 背景 token | 用途 | 對比 | 準則 | 判定 |
+|---|---|---|---|---:|---|---|
+| light | `text.secondary` | `action.secondary.hover` | Input hover 提示 | 6.14:1 | 1.4.3 | PASS |
+| light | `text.secondary` | `action.secondary.active` | Input active 提示 | 5.78:1 | 1.4.3 | PASS |
+| light | `text.secondary` | `action.secondary.fill` | Input focusVisible 提示 | 7.18:1 | 1.4.3 | PASS |
+| light | `semantic.negative` | `surface.primary` | Input 錯誤文字、標記與內外邊界 | 7.82:1 | 1.4.3／1.4.11 | PASS |
+| light | `semantic.negative` | `background.primary` | Input 錯誤外邊界 | 7.22:1 | 1.4.11 | PASS |
+| dark | `text.secondary` | `action.secondary.hover` | Input hover 提示 | 7.17:1 | 1.4.3 | PASS |
+| dark | `text.secondary` | `action.secondary.active` | Input active 提示 | 6.10:1 | 1.4.3 | PASS |
+| dark | `text.secondary` | `action.secondary.fill` | Input focusVisible 提示 | 9.22:1 | 1.4.3 | PASS |
+| dark | `semantic.negative` | `surface.primary` | Input 錯誤文字、標記與內外邊界 | 8.16:1 | 1.4.3／1.4.11 | PASS |
+| dark | `semantic.negative` | `background.primary` | Input 錯誤外邊界 | 9.15:1 | 1.4.11 | PASS |
