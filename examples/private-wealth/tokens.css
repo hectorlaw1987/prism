@@ -1,0 +1,108 @@
+/* S02 CP07 semantic and component-slot values, resolved for each theme. */
+:root {
+  color-scheme: light;
+  --canvas: #F9F4EC;
+  --surface: #FFFDFC;
+  --raised: #FFFDFC;
+  --text: #271F19;
+  --muted: #625245;
+  --line: #E1D5C8;
+  --link: #764327;
+  --focus-width: 2px;
+  --radius-control: 5px;
+  --radius-panel: 10px;
+  --motion-fast: 120ms;
+  --motion-reduced: 0ms;
+  --font-text: PingFang HK, Noto Sans HK, Noto Sans TC, Microsoft JhengHei, sans-serif;
+  --font-numeric: ui-monospace, monospace;
+  --font-latin: system-ui, sans-serif;
+  --font-display: Georgia, Times New Roman, serif;
+  --plot-bg: #FFFDFC;
+  --plot-fg: #625245;
+  --plot-grid: #E1D5C8;
+  --plot-ref: #806859;
+  --nav-fg: #271F19;
+  --nav-bg: #FFFDFC;
+  --nav-border: #806859;
+  --nav-hover: #F5E9DC;
+  --nav-active: #EEDCCA;
+  --focus: #764327;
+  --nav-disabled-fg: #786A5D;
+  --nav-disabled-bg: #F0E7DD;
+  --nav-selected: #EEDCCA;
+  --title-size: clamp(2.75rem,5vw,4rem);
+  --title-weight: 500;
+  --title-leading: 1.16;
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --canvas: #1D1815;
+  --surface: #29211D;
+  --raised: #352B24;
+  --text: #FBF2E3;
+  --muted: #DCCBB9;
+  --line: #57483D;
+  --link: #F3C69D;
+  --focus-width: 2px;
+  --radius-control: 5px;
+  --radius-panel: 10px;
+  --motion-fast: 120ms;
+  --motion-reduced: 0ms;
+  --font-text: PingFang HK, Noto Sans HK, Noto Sans TC, Microsoft JhengHei, sans-serif;
+  --font-numeric: ui-monospace, monospace;
+  --font-latin: system-ui, sans-serif;
+  --font-display: Georgia, Times New Roman, serif;
+  --plot-bg: #29211D;
+  --plot-fg: #DCCBB9;
+  --plot-grid: #57483D;
+  --plot-ref: #AE9580;
+  --nav-fg: #FBF2E3;
+  --nav-bg: #29211D;
+  --nav-border: #AE9580;
+  --nav-hover: #3B3029;
+  --nav-active: #493B30;
+  --focus: #F3C69D;
+  --nav-disabled-fg: #A3907F;
+  --nav-disabled-bg: #3B3029;
+  --nav-selected: #493B30;
+  --title-size: clamp(2.75rem,5vw,4rem);
+  --title-weight: 500;
+  --title-leading: 1.16;
+}
+@media print {
+  :root, :root[data-theme] {
+    color-scheme: light;
+    --canvas: #F9F4EC;
+    --surface: #FFFDFC;
+    --raised: #FFFDFC;
+    --text: #271F19;
+    --muted: #625245;
+    --line: #E1D5C8;
+    --link: #764327;
+    --focus-width: 2px;
+    --radius-control: 5px;
+    --radius-panel: 10px;
+    --motion-fast: 120ms;
+    --motion-reduced: 0ms;
+    --font-text: PingFang HK, Noto Sans HK, Noto Sans TC, Microsoft JhengHei, sans-serif;
+    --font-numeric: ui-monospace, monospace;
+    --font-latin: system-ui, sans-serif;
+    --font-display: Georgia, Times New Roman, serif;
+    --plot-bg: #FFFDFC;
+    --plot-fg: #625245;
+    --plot-grid: #E1D5C8;
+    --plot-ref: #806859;
+    --nav-fg: #271F19;
+    --nav-bg: #FFFDFC;
+    --nav-border: #806859;
+    --nav-hover: #F5E9DC;
+    --nav-active: #EEDCCA;
+    --focus: #764327;
+    --nav-disabled-fg: #786A5D;
+    --nav-disabled-bg: #F0E7DD;
+    --nav-selected: #EEDCCA;
+    --title-size: clamp(2.75rem,5vw,4rem);
+    --title-weight: 500;
+    --title-leading: 1.16;
+  }
+}

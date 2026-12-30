@@ -1,0 +1,102 @@
+/* S01 CP07 semantic and component-slot values, resolved for each theme. */
+:root {
+  color-scheme: dark;
+  --canvas: #101722;
+  --surface: #172231;
+  --raised: #223246;
+  --text: #EAF2FF;
+  --muted: #B6C6D9;
+  --line: #35475B;
+  --link: #78CBF2;
+  --focus-width: 2px;
+  --radius-control: 6px;
+  --radius-panel: 12px;
+  --motion-fast: 120ms;
+  --motion-reduced: 0ms;
+  --font-text: PingFang HK, Noto Sans HK, Noto Sans TC, Microsoft JhengHei, sans-serif;
+  --font-numeric: ui-monospace, monospace;
+  --font-latin: system-ui, sans-serif;
+  --plot-bg: #172231;
+  --plot-fg: #B6C6D9;
+  --plot-grid: #35475B;
+  --plot-ref: #748BA3;
+  --nav-fg: #EAF2FF;
+  --nav-bg: #172231;
+  --nav-border: #748BA3;
+  --nav-hover: #24354A;
+  --nav-active: #2C4057;
+  --focus: #78CBF2;
+  --nav-disabled-fg: #8496AA;
+  --nav-disabled-bg: #273445;
+  --nav-selected: #2C4057;
+  --title-weight: 650;
+  --title-leading: 1.2;
+}
+:root[data-theme="light"] {
+  color-scheme: light;
+  --canvas: #F3F6FA;
+  --surface: #FFFFFF;
+  --raised: #FFFFFF;
+  --text: #182536;
+  --muted: #465970;
+  --line: #C7D4E2;
+  --link: #12628A;
+  --focus-width: 2px;
+  --radius-control: 6px;
+  --radius-panel: 12px;
+  --motion-fast: 120ms;
+  --motion-reduced: 0ms;
+  --font-text: PingFang HK, Noto Sans HK, Noto Sans TC, Microsoft JhengHei, sans-serif;
+  --font-numeric: ui-monospace, monospace;
+  --font-latin: system-ui, sans-serif;
+  --plot-bg: #FFFFFF;
+  --plot-fg: #465970;
+  --plot-grid: #C7D4E2;
+  --plot-ref: #627A92;
+  --nav-fg: #182536;
+  --nav-bg: #FFFFFF;
+  --nav-border: #627A92;
+  --nav-hover: #E6EEF7;
+  --nav-active: #DCE8F4;
+  --focus: #12628A;
+  --nav-disabled-fg: #64778B;
+  --nav-disabled-bg: #E9EEF4;
+  --nav-selected: #DCE8F4;
+  --title-weight: 650;
+  --title-leading: 1.2;
+}
+@media print {
+  :root, :root[data-theme] {
+    color-scheme: light;
+    --canvas: #F3F6FA;
+    --surface: #FFFFFF;
+    --raised: #FFFFFF;
+    --text: #182536;
+    --muted: #465970;
+    --line: #C7D4E2;
+    --link: #12628A;
+    --focus-width: 2px;
+    --radius-control: 6px;
+    --radius-panel: 12px;
+    --motion-fast: 120ms;
+    --motion-reduced: 0ms;
+    --font-text: PingFang HK, Noto Sans HK, Noto Sans TC, Microsoft JhengHei, sans-serif;
+    --font-numeric: ui-monospace, monospace;
+    --font-latin: system-ui, sans-serif;
+    --plot-bg: #FFFFFF;
+    --plot-fg: #465970;
+    --plot-grid: #C7D4E2;
+    --plot-ref: #627A92;
+    --nav-fg: #182536;
+    --nav-bg: #FFFFFF;
+    --nav-border: #627A92;
+    --nav-hover: #E6EEF7;
+    --nav-active: #DCE8F4;
+    --focus: #12628A;
+    --nav-disabled-fg: #64778B;
+    --nav-disabled-bg: #E9EEF4;
+    --nav-selected: #DCE8F4;
+    --title-weight: 650;
+    --title-leading: 1.2;
+  }
+}
