@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="zh-Hant-HK" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="以 PRISM S06 比較 VOO 與 RSP 的加權、集中度、歷史績效與投資風險。">
+  <title>VOO vs RSP · PRISM</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="presentation.css">
+  <script src="presentation.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#deck">跳到簡報內容</a>
+  <nav class="static-nav" aria-label="簡報目錄">
+    <a href="#slide-1">摘要</a><a href="#slide-2">加權</a><a href="#slide-3">集中度</a>
+    <a href="#slide-4">績效</a><a href="#slide-5">輪動</a><a href="#slide-6">取捨</a>
+  </nav>
+
+  <main class="deck" id="deck" tabindex="-1">
+    <section class="slide cover" id="slide-1" aria-labelledby="title-1">
+      <header class="mast"><span>PRISM <span class="mast-divider"></span> ETF 研究</span><span>S06 · Visual Intelligence</span></header>
+      <div class="cover-grid">
+        <div class="cover-copy">
+          <h1 id="title-1" tabindex="-1"><span lang="en" class="cover-tickers">VOO <small>vs</small> RSP</span><span lang="en" class="cover-subtitle">Same Index,<br>Different Exposure</span></h1>
+          <p>兩檔 ETF 同源於 S&amp;P 500 成分池。<br class="wide-break">市值加權與等權重，改變每家公司對基準與基金報酬的影響。</p>
+        </div>
+        <figure class="panel index-map" aria-labelledby="map-title">
+          <figcaption id="map-title">同一成分池，兩種配置</figcaption>
+          <div class="map-root"><strong>S&amp;P 500</strong><span>美國大型股成分池</span></div>
+          <div class="map-branches">
+            <div class="map-card"><span class="series-symbol symbol-voo" aria-hidden="true"></span><strong>VOO</strong><span>按流通市值加權</span></div>
+            <div class="map-card"><span class="series-symbol symbol-rsp" aria-hidden="true"></span><strong>RSP</strong><span>按公司等權配置</span></div>
+          </div>
+          <p class="caption">兩檔分別追蹤 S&amp;P 500 Index 與其 Equal Weight 版本。</p>
+        </figure>
+      </div>
+      <footer class="slide-foot"><p>來源 <a href="https://advisors.vanguard.com/investments/products/voo/vanguard-sp-500-etf">Vanguard</a> · <a href="https://www.invesco.com/us/en/financial-products/etfs/invesco-sp-500-equal-weight-etf.html">Invesco</a> · <a href="https://www.spglobal.com/spdji/en/indices/equity/sp-500-equal-weight-index/">S&amp;P DJI</a></p><span class="folio">01 / 06</span></footer>
+    </section>
+
+    <section class="slide" id="slide-2" aria-labelledby="title-2">
+      <header class="mast"><span>PRISM <span class="mast-divider"></span> 加權機制</span><span class="status">示意模型</span></header>
+      <div class="heading"><h2 id="title-2" tabindex="-1">同四家公司，如何分配 100%？</h2><p>市值加權讓公司規模決定初始配置。等權重在再平衡時將每家公司的目標權重拉回一致。</p></div>
+      <div class="content-grid">
+        <figure class="panel weight-panel" aria-labelledby="weight-title">
+          <figcaption id="weight-title">四家公司權重 <span class="chart-note">示意 · 組合比例 %</span></figcaption>
+          <table class="weight-table">
+            <caption class="sr-only">四家虛構公司的市值加權與等權重配置</caption>
+            <thead><tr><th scope="col">公司</th><th scope="col"><span class="series-symbol symbol-voo" aria-hidden="true"></span> 市值加權</th><th scope="col"><span class="series-symbol symbol-rsp" aria-hidden="true"></span> 等權重</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">A</th><td><div class="bar-row"><span class="bar-track" aria-hidden="true"><i class="voo" style="--size:55%"></i></span><span>55%</span></div></td><td><div class="bar-row"><span class="bar-track" aria-hidden="true"><i class="rsp" style="--size:25%"></i></span><span>25%</span></div></td></tr>
+              <tr><th scope="row">B</th><td><div class="bar-row"><span class="bar-track" aria-hidden="true"><i class="voo" style="--size:25%"></i></span><span>25%</span></div></td><td><div class="bar-row"><span class="bar-track" aria-hidden="true"><i class="rsp" style="--size:25%"></i></span><span>25%</span></div></td></tr>
+              <tr><th scope="row">C</th><td><div class="bar-row"><span class="bar-track" aria-hidden="true"><i class="voo" style="--size:15%"></i></span><span>15%</span></div></td><td><div class="bar-row"><span class="bar-track" aria-hidden="true"><i class="rsp" style="--size:25%"></i></span><span>25%</span></div></td></tr>
+              <tr><th scope="row">D</th><td><div class="bar-row"><span class="bar-track" aria-hidden="true"><i class="voo" style="--size:5%"></i></span><span>5%</span></div></td><td><div class="bar-row"><span class="bar-track" aria-hidden="true"><i class="rsp" style="--size:25%"></i></span><span>25%</span></div></td></tr>
+            </tbody>
+            <tfoot><tr><th scope="row">合計</th><td>100%</td><td>100%</td></tr></tfoot>
+          </table>
+          <p class="caption">每條橫棒共用 0–100% 刻度。A–D 為虛構公司。</p>
+        </figure>
+        <aside class="panel insight">
+          <h3>再平衡是關鍵</h3>
+          <strong class="metric">約 0.2%</strong>
+          <p class="metric-label">S&amp;P 500 等權指數每家公司的季度目標權重</p>
+          <p>若某家公司在兩次再平衡之間跑贏同儕，其權重仍會上升。等權指數定期重設目標，並容許其間漂移。</p>
+        </aside>
+      </div>
+      <footer class="slide-foot"><p>方法來源 <a href="https://www.spglobal.com/spdji/en/indices/equity/sp-500-equal-weight-index/">S&amp;P DJI 等權指數</a> · 橫棒為示意配置，非基金持倉。</p><span class="folio">02 / 06</span></footer>
+    </section>
+
+    <section class="slide" id="slide-3" aria-labelledby="title-3">
+      <header class="mast"><span>PRISM <span class="mast-divider"></span> 集中度與 AI</span><span class="status">示意模型</span></header>
+      <div class="heading"><h2 id="title-3" tabindex="-1">大型股的權重，放大其漲跌影響</h2><p>如果領漲集中於少數 AI 相關龍頭，擁有較高權重的組合也會對這些公司的波動更敏感。</p></div>
+      <div class="content-grid">
+        <figure class="panel concentration" aria-labelledby="concentration-title">
+          <figcaption id="concentration-title">同一組五家大型公司的合計權重 <span class="chart-note">示意 · 權重 %</span></figcaption>
+          <div class="concentration-row">
+            <div><span class="series-symbol symbol-voo" aria-hidden="true"></span> 市值加權 <strong>30%</strong></div>
+            <span class="bar-track" aria-hidden="true"><i class="voo" style="--size:75%"></i></span>
+          </div>
+          <div class="concentration-row">
+            <div><span class="series-symbol symbol-rsp" aria-hidden="true"></span> 等權重 <strong>1%</strong></div>
+            <span class="bar-track" aria-hidden="true"><i class="rsp" style="--size:2.5%"></i></span>
+          </div>
+          <div class="axis-labels" aria-hidden="true"><span>0%</span><span>10%</span><span>20%</span><span>30%</span><span>40%</span></div>
+          <p class="caption">假設共 500 家公司，五家於市值組合佔 30%，於等權再平衡時佔 5 ÷ 500。</p>
+        </figure>
+        <aside class="panel insight">
+          <h3>權重衡量影響力</h3>
+          <strong class="metric">30×</strong>
+          <p class="metric-label">本示例中，同一組公司的權重倍數</p>
+          <p>衡量 AI 曝險還需界定公司名單及相關收入或業務。持倉權重無法直接換算為 AI 收入比例。</p>
+        </aside>
+      </div>
+      <footer class="slide-foot"><p>假設值，未量度實際持倉或 AI 曝險。指數權重方法見 <a href="https://www.spglobal.com/spdji/en/indices/equity/sp-500-equal-weight-index/">S&amp;P DJI</a>。</p><span class="folio">03 / 06</span></footer>
+    </section>
+
+    <section class="slide" id="slide-4" aria-labelledby="title-4">
+      <header class="mast"><span>PRISM <span class="mast-divider"></span> 歷史績效</span><span class="status observed">已觀測 · 截至 2025-12-31</span></header>
+      <div class="heading"><h2 id="title-4" tabindex="-1">VOO 在三個期間均領先</h2><p>同一截止日比較年化總回報。右欄以 VOO 減 RSP 顯示相對表現，單位為百分點。</p></div>
+      <div class="content-grid performance-grid">
+        <figure class="panel performance" aria-labelledby="performance-title">
+          <figcaption id="performance-title">年化 NAV 總回報 <span class="chart-note">美元 · %／年 · 已觀測</span></figcaption>
+          <div class="performance-chart" aria-hidden="true">
+            <div class="plot-line" style="--rsp:56.25%;--voo:89.2%"><strong>1 年</strong><div class="plot-track"><i></i><span class="plot-dot plot-rsp"><b><span class="point-ticker">RSP </span>11.25</b></span><span class="plot-dot plot-voo"><b><span class="point-ticker">VOO </span>17.84</b></span></div></div>
+            <div class="plot-line" style="--rsp:51.25%;--voo:71.9%"><strong>5 年</strong><div class="plot-track"><i></i><span class="plot-dot plot-rsp"><b>10.25</b></span><span class="plot-dot plot-voo"><b>14.38</b></span></div></div>
+            <div class="plot-line" style="--rsp:57.3%;--voo:73.9%"><strong>10 年</strong><div class="plot-track"><i></i><span class="plot-dot plot-rsp"><b>11.46</b></span><span class="plot-dot plot-voo"><b>14.78</b></span></div></div>
+            <div class="plot-axis"><span></span><div class="axis-labels"><span>0%</span><span>5%</span><span>10%</span><span>15%</span><span>20%</span></div></div>
+          </div>
+          <div class="legend"><span><i class="series-symbol symbol-voo" aria-hidden="true"></i> VOO</span><span><i class="series-symbol symbol-rsp" aria-hidden="true"></i> RSP</span></div>
+        </figure>
+        <div class="panel performance-table">
+          <table>
+            <caption>精確值與相對差</caption>
+            <thead><tr><th scope="col">期間</th><th scope="col">VOO</th><th scope="col">RSP</th><th scope="col">差<span class="sr-only">（百分點）</span></th></tr></thead>
+            <tbody>
+              <tr><th scope="row">1 年</th><td>17.84%</td><td>11.25%</td><td>+6.59</td></tr>
+              <tr><th scope="row">5 年</th><td>14.38%</td><td>10.25%</td><td>+4.13</td></tr>
+              <tr><th scope="row">10 年</th><td>14.78%</td><td>11.46%</td><td>+3.32</td></tr>
+            </tbody>
+          </table>
+          <p class="caption">期間重疊，各自以 2025-12-31 為終點。單一截止日無法呈現期間內的相對走勢。</p>
+        </div>
+      </div>
+      <footer class="slide-foot"><p>來源 <a href="https://www.sec.gov/Archives/edgar/data/36405/000110465926021519/R2.htm">Vanguard 股東年報</a> · <a href="https://market.sec.or.th/public/mrap/MRAPFile.aspx?FILESEQUENCE=1&amp;FUNDCOMPRUNCODE=MF09652567&amp;FUNDNAME=KKP_EWUS500-UH_FUND&amp;PERIOD=2026-02-27&amp;REPORTID=48#page=21">Invesco 資料表</a>。含再投資、基金費後、投資者稅前。RSP 十年期含前身基金。過去績效不保證未來結果。</p><span class="folio">04 / 06</span></footer>
+    </section>
+
+    <section class="slide" id="slide-5" aria-labelledby="title-5">
+      <header class="mast"><span>PRISM <span class="mast-divider"></span> 板塊輪動</span><span class="status">示意情境 · 假設推演</span></header>
+      <div class="heading"><h2 id="title-5" tabindex="-1">領漲範圍改變，相對優勢也會改變</h2><p>沿用第 3 頁的兩組權重。每個情境只改兩組股票的單期回報假設。</p></div>
+      <figure class="panel scenario-panel" aria-labelledby="scenario-title">
+        <figcaption id="scenario-title">輪動情境下的加權回報差 <span class="chart-note">示意 · 市值減等權 · 百分點</span></figcaption>
+        <table class="scenario-table">
+          <caption class="sr-only">假設五家大型公司與其餘公司的單期回報，及兩種組合的回報差</caption>
+          <thead><tr><th scope="col">情境</th><th scope="col">大型五家</th><th scope="col">其餘公司</th><th scope="col">相對回報差</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">大型科技續強</th><td>+20%</td><td>+5%</td><td><div class="scenario-value"><span class="delta-track" aria-hidden="true"><i class="delta-positive" style="--delta:43.5%"></i></span><span>+4.35</span></div></td></tr>
+            <tr><th scope="row">領漲擴散至其他板塊</th><td>+5%</td><td>+12%</td><td><div class="scenario-value"><span class="delta-track" aria-hidden="true"><i class="delta-negative" style="--delta:20.3%"></i></span><span>−2.03</span></div></td></tr>
+            <tr><th scope="row">全市場同幅下跌</th><td>−15%</td><td>−15%</td><td><div class="scenario-value"><span class="delta-track" aria-hidden="true"><i class="delta-zero"></i></span><span>0.00</span></div></td></tr>
+          </tbody>
+        </table>
+        <p class="caption">中線為 0，兩側刻度為 ±5 百分點。差值 = (30% − 1%) ×（大型五家回報 − 其餘回報）。</p>
+      </figure>
+      <footer class="slide-foot"><p>PRISM 示意模型。固定權重，未計成本及再平衡。情境機率未知，第三列的 0 是同幅下跌所導致的已知模型差值。</p><span class="folio">05 / 06</span></footer>
+    </section>
+
+    <section class="slide" id="slide-6" aria-labelledby="title-6">
+      <header class="mast"><span>PRISM <span class="mast-divider"></span> 投資取捨</span><span>S06 · 結論</span></header>
+      <div class="heading"><h2 id="title-6" tabindex="-1">選擇加權方式，也選擇承擔甚麼風險</h2><p>兩檔均保留美國大型股票市場曝險。比較的重點在集中度、風格偏移及持有成本。</p></div>
+      <div class="tradeoff-grid">
+        <article class="panel tradeoff">
+          <h3><i class="series-symbol symbol-voo" aria-hidden="true"></i> VOO <span>市值加權</span></h3>
+          <strong class="metric">0.03%</strong><p class="metric-label">公布年費率 · 2026-04-28</p>
+          <p>配置貼近 S&amp;P 500 市值基準。大型公司或少數板塊的波動可主導組合表現。</p>
+        </article>
+        <article class="panel tradeoff">
+          <h3><i class="series-symbol symbol-rsp" aria-hidden="true"></i> RSP <span>等權重</span></h3>
+          <strong class="metric">0.20%</strong><p class="metric-label">公布總年費率 · 2025-12-31</p>
+          <p>分散單一公司權重，增加相對較小成分股的影響。季度再平衡可增加換手與交易成本。</p>
+        </article>
+      </div>
+      <aside class="risk-band"><h3>共同風險</h3><p>本金可能損失。兩檔均有股票市場、指數追蹤差異及 ETF 價差風險。費率未涵蓋個人的買賣價差、稅務或匯兌影響。</p></aside>
+      <footer class="slide-foot"><p>費率及風險 <a href="https://www.sec.gov/Archives/edgar/data/36405/000003640526000183/f44783d1.htm">Vanguard 招股章程</a> · <a href="https://market.sec.or.th/public/mrap/MRAPFile.aspx?FILESEQUENCE=1&amp;FUNDCOMPRUNCODE=MF09652567&amp;FUNDNAME=KKP_EWUS500-UH_FUND&amp;PERIOD=2026-02-27&amp;REPORTID=48#page=21">Invesco 資料表</a>。</p><span class="folio">06 / 06</span></footer>
+    </section>
+  </main>
+
+  <nav class="controls" aria-label="簡報導覽" hidden>
+    <div class="controls-arrows">
+      <button type="button" id="prev" aria-label="上一頁" aria-keyshortcuts="ArrowLeft PageUp"><span aria-hidden="true">←</span><span>上一頁</span></button>
+      <button type="button" id="next" aria-label="下一頁" aria-keyshortcuts="ArrowRight PageDown"><span>下一頁</span><span aria-hidden="true">→</span></button>
+    </div>
+    <div class="controls-index">
+      <a href="#slide-1" aria-label="第 1 頁，摘要">1</a><a href="#slide-2" aria-label="第 2 頁，加權">2</a>
+      <a href="#slide-3" aria-label="第 3 頁，集中度">3</a><a href="#slide-4" aria-label="第 4 頁，績效">4</a>
+      <a href="#slide-5" aria-label="第 5 頁，輪動">5</a><a href="#slide-6" aria-label="第 6 頁，取捨">6</a>
+    </div>
+    <div class="controls-options"><span id="position" aria-live="polite" aria-atomic="true">01 / 06</span><button type="button" id="theme" aria-pressed="false">淺色</button></div>
+  </nav>
+</body>
+</html>
